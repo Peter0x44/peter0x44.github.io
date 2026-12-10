@@ -1,0 +1,759 @@
+{
+  "week": 2,
+  "unit": 1,
+  "title": "Tener and estar",
+  "grammar": "Tener (to have) and estar (to be: where and how)",
+  "goal": "Talk about your family, say how old people are, how you feel and where people are.",
+  "objective": "Talk about your family and say how and where you are.",
+  "successCriteria": [
+    "I can use tengo, tienes, tiene, tenemos and tienen for family, age and feelings like hunger",
+    "I can use estoy, estás, está, estamos and están to say where someone is and how they are",
+    "I can choose between ser and estar in simple sentences"
+  ],
+  "mission": "Ask one person about their family this week: ¿Tienes hermanos? or ¿Tiene hijos? Then tell them one thing about yours.",
+
+  "vocab": [
+    { "id": "w02-01", "es": "tener", "en": "to have", "ex": "Tengo una pregunta.", "exEn": "I have a question.", "pos": "verb", "region": "general" },
+    { "id": "w02-02", "es": "estar", "en": "to be (where you are, how you are)", "ex": "Estoy en casa.", "exEn": "I'm at home.", "pos": "verb", "region": "general" },
+    { "id": "w02-03", "es": "la familia", "en": "family", "ex": "Mi familia está en Inglaterra.", "exEn": "My family is in England.", "pos": "noun", "region": "general" },
+    { "id": "w02-04", "es": "la esposa", "en": "wife", "ex": "Su esposa es enfermera.", "exEn": "His wife is a nurse.", "pos": "noun", "region": "general" },
+    { "id": "w02-05", "es": "el esposo", "en": "husband", "ex": "Su esposo se llama Ramón.", "exEn": "Her husband's name is Ramón.", "pos": "noun", "region": "general" },
+    { "id": "w02-06", "es": "el hijo", "en": "son", "ex": "Javier tiene un hijo.", "exEn": "Javier has a son.", "pos": "noun", "region": "general" },
+    { "id": "w02-07", "es": "la hija", "en": "daughter", "ex": "Su hija tiene ocho años.", "exEn": "His daughter is eight.", "pos": "noun", "region": "general" },
+    { "id": "w02-08", "es": "los hijos", "en": "children (sons and daughters)", "ex": "¿Tienes hijos?", "exEn": "Do you have children?", "pos": "noun", "region": "general", "card": "listen", "note": "A mixed group takes the masculine word: un hijo + una hija = dos hijos." },
+    { "id": "w02-09", "es": "el hermano", "en": "brother", "ex": "Tengo un hermano.", "exEn": "I have a brother.", "pos": "noun", "region": "general", "card": "cloze" },
+    { "id": "w02-10", "es": "la hermana", "en": "sister", "ex": "Mi hermana está en Londres.", "exEn": "My sister is in London.", "pos": "noun", "region": "general" },
+    { "id": "w02-11", "es": "los papás", "en": "parents", "ex": "Mis papás están en Inglaterra.", "exEn": "My parents are in England.", "pos": "noun", "region": "mexico", "note": "The everyday word in Mexico. Los padres is more formal." },
+    { "id": "w02-12", "es": "la mamá", "en": "mum", "ex": "Mi mamá está bien.", "exEn": "My mum is well.", "pos": "noun", "region": "general" },
+    { "id": "w02-13", "es": "el papá", "en": "dad", "ex": "Su papá está en Pharr.", "exEn": "His dad is in Pharr.", "pos": "noun", "region": "general", "note": "The accent mark matters: papá is dad, papa is potato." },
+    { "id": "w02-14", "es": "el abuelo", "en": "grandfather", "ex": "Mi abuelo es muy amable.", "exEn": "My grandfather is very kind.", "pos": "noun", "region": "general", "note": "Grandmother: la abuela. Grandparents: los abuelos." },
+    { "id": "w02-15", "es": "la abuela", "en": "grandmother", "ex": "Su abuela está en Monterrey.", "exEn": "Her grandmother is in Monterrey.", "pos": "noun", "region": "general" },
+    { "id": "w02-16", "es": "el tío", "en": "uncle", "ex": "Mi tío está en Houston.", "exEn": "My uncle is in Houston.", "pos": "noun", "region": "general", "note": "Aunt: la tía." },
+    { "id": "w02-17", "es": "la tía", "en": "aunt", "ex": "Mi tía es maestra.", "exEn": "My aunt is a teacher.", "pos": "noun", "region": "general" },
+    { "id": "w02-18", "es": "el primo", "en": "cousin (a man)", "ex": "Tengo un primo en Texas.", "exEn": "I have a cousin in Texas.", "pos": "noun", "region": "general", "note": "A woman: la prima." },
+    { "id": "w02-19", "es": "el niño", "en": "child, boy", "ex": "El niño tiene sueño.", "exEn": "The boy is sleepy.", "pos": "noun", "region": "general", "note": "A girl: la niña. Children in general: los niños." },
+    { "id": "w02-20", "es": "el perro", "en": "dog", "ex": "Tenemos un perro.", "exEn": "We have a dog.", "pos": "noun", "region": "general" },
+    { "id": "w02-21", "es": "el gato", "en": "cat", "ex": "El gato está en la casa.", "exEn": "The cat is in the house.", "pos": "noun", "region": "general" },
+    { "id": "w02-22", "es": "un / una", "en": "a, one", "ex": "Tengo un hermano y una hermana.", "exEn": "I have a brother and a sister.", "pos": "word", "region": "general", "note": "Un with el words, una with la words. Next week explains why." },
+    { "id": "w02-23", "es": "tu", "en": "your (informal)", "ex": "¿Tu familia está aquí?", "exEn": "Is your family here?", "pos": "word", "region": "general", "note": "For more than one thing: tus. Tus papás = your parents." },
+    { "id": "w02-24", "es": "su", "en": "his / her / their / your (formal)", "ex": "Su esposo es de Monterrey.", "exEn": "Her husband is from Monterrey.", "pos": "word", "region": "general", "note": "One word for all of these. The conversation tells you whose. More than one thing: sus." },
+    { "id": "w02-25", "es": "¿Cuántos años tienes?", "en": "How old are you? (informal)", "ex": "Mateo, ¿cuántos años tienes?", "exEn": "Mateo, how old are you?", "pos": "phrase", "region": "general", "card": "listen", "note": "Literally: how many years do you have? Formal: ¿Cuántos años tiene usted?" },
+    { "id": "w02-26", "es": "Tengo … años.", "en": "I'm … years old.", "ex": "Tengo diez años.", "exEn": "I'm ten years old.", "pos": "phrase", "region": "general" },
+    { "id": "w02-27", "es": "tener hambre", "en": "to be hungry", "ex": "Tengo mucha hambre.", "exEn": "I'm very hungry.", "pos": "phrase", "region": "general", "card": "cloze" },
+    { "id": "w02-28", "es": "tener sed", "en": "to be thirsty", "ex": "¿Tienes sed?", "exEn": "Are you thirsty?", "pos": "phrase", "region": "general" },
+    { "id": "w02-29", "es": "tener calor", "en": "to be hot (to feel hot)", "ex": "Tengo mucho calor.", "exEn": "I'm very hot.", "pos": "phrase", "region": "general" },
+    { "id": "w02-30", "es": "tener frío", "en": "to be cold (to feel cold)", "ex": "No tengo frío.", "exEn": "I'm not cold.", "pos": "phrase", "region": "general" },
+    { "id": "w02-31", "es": "tener sueño", "en": "to be sleepy", "ex": "Mateo tiene sueño.", "exEn": "Mateo is sleepy.", "pos": "phrase", "region": "general" },
+    { "id": "w02-32", "es": "tener prisa", "en": "to be in a hurry", "ex": "Perdón, tengo prisa.", "exEn": "Sorry, I'm in a hurry.", "pos": "phrase", "region": "general" },
+    { "id": "w02-33", "es": "¿Cómo está tu familia?", "en": "How is your family?", "ex": "Hola, Javier. ¿Cómo está tu familia?", "exEn": "Hi, Javier. How's your family?", "pos": "phrase", "region": "general", "card": "listen" },
+    { "id": "w02-34", "es": "bien", "en": "well, fine", "ex": "Estoy bien, gracias.", "exEn": "I'm fine, thanks.", "pos": "word", "region": "general" },
+    { "id": "w02-35", "es": "mal", "en": "bad, unwell", "ex": "Hoy estoy mal.", "exEn": "I'm not well today.", "pos": "word", "region": "general" },
+    { "id": "w02-36", "es": "{cansado|cansada}", "en": "tired (said of you)", "ex": "Estoy {cansado|cansada}.", "exEn": "I'm tired.", "pos": "adjective", "region": "general", "note": "About a man: cansado. About a woman: cansada." },
+    { "id": "w02-37", "es": "{ocupado|ocupada}", "en": "busy (said of you)", "ex": "Hoy estoy muy {ocupado|ocupada}.", "exEn": "I'm very busy today.", "pos": "adjective", "region": "general" },
+    { "id": "w02-38", "es": "{contento|contenta}", "en": "happy, pleased (said of you)", "ex": "Estoy {contento|contenta}.", "exEn": "I'm happy.", "pos": "adjective", "region": "general" },
+    { "id": "w02-39", "es": "{enfermo|enferma}", "en": "ill (said of you)", "ex": "No estoy {enfermo|enferma}.", "exEn": "I'm not ill.", "pos": "adjective", "region": "general" },
+    { "id": "w02-40", "es": "{listo|lista}", "en": "ready (said of you)", "ex": "Estoy {listo|lista}.", "exEn": "I'm ready.", "pos": "adjective", "region": "general" },
+    { "id": "w02-41", "es": "¿Dónde estás?", "en": "Where are you? (informal)", "ex": "Hola, Javier. ¿Dónde estás?", "exEn": "Hi, Javier. Where are you?", "pos": "phrase", "region": "general", "card": "listen" },
+    { "id": "w02-42", "es": "en", "en": "in, at", "ex": "Estoy en el trabajo.", "exEn": "I'm at work.", "pos": "word", "region": "general" },
+    { "id": "w02-43", "es": "la casa", "en": "house, home", "ex": "Estoy en casa.", "exEn": "I'm at home.", "pos": "noun", "region": "general", "note": "En casa (no la) means at home." },
+    { "id": "w02-44", "es": "el trabajo", "en": "work, job", "ex": "Carla está en el trabajo.", "exEn": "Carla is at work.", "pos": "noun", "region": "general" },
+    { "id": "w02-45", "es": "la tienda", "en": "shop", "ex": "Doña Lupe está en la tienda.", "exEn": "Doña Lupe is at the shop.", "pos": "noun", "region": "general" },
+    { "id": "w02-46", "es": "la escuela", "en": "school", "ex": "Los niños están en la escuela.", "exEn": "The children are at school.", "pos": "noun", "region": "general" },
+    { "id": "w02-47", "es": "hoy", "en": "today", "ex": "Hoy estoy en casa.", "exEn": "Today I'm at home.", "pos": "word", "region": "general" },
+    { "id": "w02-48", "es": "un poco", "en": "a little", "ex": "Estoy un poco {cansado|cansada}.", "exEn": "I'm a little tired.", "pos": "phrase", "region": "general" },
+    { "id": "w02-49", "es": "mucho / mucha", "en": "a lot of, very (with tener)", "ex": "Tengo mucha sed.", "exEn": "I'm very thirsty.", "pos": "word", "region": "general", "note": "Mucho calor, mucho frío, mucho sueño. Mucha hambre, mucha sed, mucha prisa." },
+    { "id": "w02-50", "es": "con", "en": "with", "ex": "Estoy con mi familia.", "exEn": "I'm with my family.", "pos": "word", "region": "general" },
+    { "id": "w02-51", "es": "uno, dos, tres", "en": "one, two, three", "ex": "Tengo tres hermanos.", "exEn": "I have three brothers and sisters.", "pos": "number", "region": "general", "note": "Before a noun, uno becomes un or una: un hijo, una hija." },
+    { "id": "w02-52", "es": "cuatro, cinco, seis", "en": "four, five, six", "ex": "Mateo tiene cinco años.", "exEn": "Mateo is five.", "pos": "number", "region": "general" },
+    { "id": "w02-53", "es": "siete, ocho, nueve, diez", "en": "seven, eight, nine, ten", "ex": "Sofi tiene ocho años.", "exEn": "Sofi is eight.", "pos": "number", "region": "general" },
+    { "id": "w02-54", "es": "grande", "en": "big", "ex": "Tengo una familia grande.", "exEn": "I have a big family.", "pos": "adjective", "region": "general" },
+    { "id": "w02-55", "es": "¡Qué bueno!", "en": "That's great! / Good!", "ex": "¿Estás bien? ¡Qué bueno!", "exEn": "You're well? That's great!", "pos": "phrase", "region": "general" },
+    { "id": "w02-56", "es": "la enfermera", "en": "nurse (a woman)", "ex": "Carla es enfermera.", "exEn": "Carla is a nurse.", "pos": "noun", "region": "general", "note": "A man: el enfermero." }
+  ],
+
+  "lessons": {
+    "mon": {
+      "type": "presentation",
+      "objective": "Use tener and estar to say what you have, how you are and where you are.",
+      "criteria": [
+        "I can say what family I have with tengo, and ask ¿Tienes…?",
+        "I can say how I am and where I am with estoy",
+        "I can explain when Spanish uses estar and when it uses ser"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "What you need first: ser",
+            "body": "Last week's verb was *ser*, to be. You use it for **what someone is**: their name, where they're from, their job, who they are to you.\n\nTwo habits from last week carry straight over: you normally drop the subject pronoun (yo, tú…), and *no* goes before the verb.\n\nToday you meet two more verbs. They change form for each person in the same way *ser* does. That changing is called conjugation.",
+            "table": {
+              "rows": [
+                ["yo", "*soy*", "Soy {{name}}."],
+                ["tú", "*eres*", "¿Eres de aquí?"],
+                ["usted, él, ella", "*es*", "Lupe es mi vecina."],
+                ["nosotros", "*somos*", "Somos amigos."],
+                ["ustedes, ellos", "*son*", "Son de México."]
+              ]
+            }
+          }
+        ],
+        "checks": [
+          { "kind": "gapfill", "prompt": "Javier ___ mi compañero de trabajo.", "answers": ["es"], "en": "Javier is my coworker." },
+          { "kind": "mcq", "q": "How do you say “I'm not from here”?", "options": ["Soy no de aquí.", "No soy de aquí.", "No es de aquí."], "answer": 1, "say": "No soy de aquí." }
+        ],
+        "longer": [
+          {
+            "title": "Ser, once more",
+            "body": "Think of *ser* as an equals sign. On one side a person, on the other what they are.\n\n- *Soy {{name}}.* I = {{name}}.\n- *Javier es mi amigo.* Javier = my friend.\n- *Somos de Inglaterra.* We = from England.\n\nThe form depends on who is on the left: *soy* for me, *eres* for you (a friend), *es* for one other person or usted, *somos* for us, *son* for several people.\n\nTo make it negative, put *no* first: *No soy maestro.*",
+            "examples": [
+              { "es": "No soy de aquí.", "en": "I'm not from here." },
+              { "es": "Doña Lupe y don Ramón son mis vecinos.", "en": "Doña Lupe and don Ramón are my neighbours." }
+            ]
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "gapfill", "prompt": "Nosotros ___ vecinos.", "answers": ["somos"], "en": "We are neighbours." },
+        { "kind": "mcq", "q": "Don Ramón, ¿usted ___ de Monterrey?", "options": ["eres", "es", "soy"], "answer": 1, "say": "Don Ramón, ¿usted es de Monterrey?" },
+        { "kind": "tr-es", "en": "I'm from England.", "answers": ["Soy de Inglaterra.", "Yo soy de Inglaterra."] },
+        { "kind": "mcq", "q": "Where is the stress in *usted*?", "options": ["US-ted", "us-TED"], "answer": 1, "say": "usted" },
+        { "kind": "builder", "en": "Nice to meet you, doña Lupe.", "answer": "Mucho gusto, doña Lupe" }
+      ],
+      "hook": {
+        "title": "A quick call",
+        "setting": "It's nearly lunchtime. Javier phones you from the taquería.",
+        "role": "Tú",
+        "lines": [
+          { "speaker": "Javier", "es": "¡Hola, {{name}}! ¿Cómo estás?", "en": "Hi, {{name}}! How are you?" },
+          { "speaker": "Tú", "es": "Estoy bien, gracias. ¿Y tú?", "en": "I'm fine, thanks. And you?" },
+          { "speaker": "Javier", "es": "Bien, pero tengo mucha hambre. ¿Dónde estás?", "en": "Fine, but I'm very hungry. Where are you?" },
+          { "speaker": "Tú", "es": "Estoy en el trabajo. ¿Tienes prisa?", "en": "I'm at work. Are you in a hurry?" },
+          { "speaker": "Javier", "es": "No, no tengo prisa. Estoy en la taquería de don Chuy.", "en": "No, I'm not in a hurry. I'm at don Chuy's taquería." },
+          { "speaker": "Tú", "es": "¡Qué bueno! Yo también tengo hambre.", "en": "Great! I'm hungry too." }
+        ]
+      },
+      "notice": {
+        "kind": "notice",
+        "examples": [
+          { "es": "Soy {{name}}.", "en": "I'm {{name}}." },
+          { "es": "Soy de Inglaterra.", "en": "I'm from England." },
+          { "es": "Estoy bien.", "en": "I'm fine." },
+          { "es": "Estoy en el trabajo.", "en": "I'm at work." },
+          { "es": "Javier está en la taquería.", "en": "Javier is at the taquería." }
+        ],
+        "q": "English uses “am” and “is” in all five. Spanish switches to a second verb, *estar* (*estoy*, *está*). When?",
+        "options": ["For how someone is right now and where they are", "For names and where someone is from", "Only when talking about other people"],
+        "answer": 0,
+        "explain": "*Ser* says what someone is. *Estar* says how they are at the moment and where they are."
+      },
+      "teach": [
+        {
+          "title": "Tener: to have",
+          "body": "*tener* means **to have**. Like *ser*, it has one form for each person, and you usually drop the subject pronoun.\n\nIts first job is the obvious one: saying what you have. Family is the classic case.\n\nNotice *tengo*: the yo form has a g that the others don't. *Tienes* and *tiene* have an extra i. Those are the only surprises.",
+          "table": {
+            "head": ["Who", "tener", "English"],
+            "rows": [
+              ["yo", "*tengo*", "I have"],
+              ["tú", "*tienes*", "you have (informal)"],
+              ["usted, él, ella", "*tiene*", "you have (formal), he has, she has"],
+              ["nosotros", "*tenemos*", "we have"],
+              ["ustedes, ellos", "*tienen*", "you all have, they have"]
+            ]
+          },
+          "examples": [
+            { "es": "Tengo un hermano y una hermana.", "en": "I have a brother and a sister." },
+            { "es": "¿Tienes hijos?", "en": "Do you have children?" },
+            { "es": "Javier tiene dos hijos.", "en": "Javier has two children." },
+            { "es": "No tenemos perro.", "en": "We don't have a dog." },
+            { "es": "Mis vecinos tienen un gato.", "en": "My neighbours have a cat." }
+          ],
+          "bridge": { "text": "Bulgarian имам changes for each person in the same way, and drops the pronoun in the same way.", "bg": "имам, имаш, има, имаме, имате, имат", "translit": "imam, imash, ima, imame, imate, imat" },
+          "hinge": { "kind": "mcq", "q": "Which is the right way to say “I have two brothers”?", "options": ["Tengo dos hermanos.", "Tiene dos hermanos.", "Tienes dos hermanos."], "answer": 0, "explain": "*Tengo* is the yo form. *Tiene* would be he or she has; *tienes* would be you have." },
+          "again": "Line the forms up with last week's and the pattern shows:\n\n- I: *soy* / *tengo* (both end in a way that's just for me)\n- you, a friend: *eres* / *tienes* (both end in **-es**)\n- he, she, usted: *es* / *tiene*\n- we: *somos* / *tenemos* (both end in **-mos**)\n- they, you all: *son* / *tienen* (both end in **-n**)\n\nSo for “I have”, it's the form that belongs only to me: *tengo*."
+        },
+        {
+          "title": "Tener for age",
+          "body": "English says “I **am** ten years old”. Spanish says “I **have** ten years”: *Tengo diez años.*\n\nSo age always uses *tener*, never *ser*.\n\nTo ask a friend or a child: *¿Cuántos años tienes?* To ask politely: *¿Cuántos años tiene usted?* (With adults you don't know well, it's kinder not to ask at all.)\n\nYou'll learn all the numbers in week 4. For now, learn one to ten, and look up your own age so you can say it.",
+          "table": {
+            "rows": [
+              ["1 *uno*", "2 *dos*", "3 *tres*", "4 *cuatro*", "5 *cinco*"],
+              ["6 *seis*", "7 *siete*", "8 *ocho*", "9 *nueve*", "10 *diez*"]
+            ]
+          },
+          "examples": [
+            { "es": "¿Cuántos años tienes?", "en": "How old are you?" },
+            { "es": "Tengo diez años.", "en": "I'm ten." },
+            { "es": "Mateo tiene cinco años.", "en": "Mateo is five." },
+            { "es": "Sofi tiene ocho años.", "en": "Sofi is eight." }
+          ],
+          "bridge": { "text": "Here Bulgarian sides with English: both use “to be” for age. Spanish is the odd one out, with “to have”.", "bg": "На десет години съм.", "translit": "Na deset godini sam. = Tengo diez años." },
+          "hinge": { "kind": "mcq", "q": "Javier's son is five. How do you say it?", "options": ["Mateo es cinco años.", "Mateo tiene cinco años.", "Mateo está cinco años."], "answer": 1, "explain": "Age is something you have in Spanish: *tiene cinco años*." },
+          "again": "Picture years as things you collect. A five-year-old has collected five of them, so he **has** five years: *tiene cinco años*. The word *años* (years) is always there. Just *Tiene cinco* sounds unfinished."
+        },
+        {
+          "title": "Tener for what your body feels",
+          "body": "Spanish also uses *tener* for feelings your body has. Where English says “I **am** hungry”, Spanish says “I **have** hunger”.\n\nThese six are worth learning as whole chunks. In the Valley you'll want *Tengo calor* for about nine months of the year.\n\nTo say “very”, use *mucho* or *mucha* (literally “a lot of”), not *muy*: *Tengo mucha hambre.*",
+          "table": {
+            "head": ["Spanish", "Literally", "Means"],
+            "rows": [
+              ["*Tengo hambre.*", "I have hunger", "I'm hungry"],
+              ["*Tengo sed.*", "I have thirst", "I'm thirsty"],
+              ["*Tengo calor.*", "I have heat", "I'm hot"],
+              ["*Tengo frío.*", "I have cold", "I'm cold"],
+              ["*Tengo sueño.*", "I have sleepiness", "I'm sleepy"],
+              ["*Tengo prisa.*", "I have hurry", "I'm in a hurry"]
+            ]
+          },
+          "examples": [
+            { "es": "Tengo mucha hambre.", "en": "I'm very hungry." },
+            { "es": "¿Tienes sed?", "en": "Are you thirsty?" },
+            { "es": "Tenemos mucho calor.", "en": "We're very hot." },
+            { "es": "No tengo prisa.", "en": "I'm not in a hurry." }
+          ],
+          "hinge": { "kind": "mcq", "q": "It's August in McAllen and you're melting. What do you say?", "options": ["Estoy calor.", "Soy calor.", "Tengo calor."], "answer": 2, "explain": "Heat is something you have: *Tengo calor.*" },
+          "again": "A test that works: can you put “a lot of” in front of it? A lot of hunger, a lot of thirst, a lot of heat. If yes, Spanish treats it as a thing you **have**: *tengo hambre*, *tengo sed*, *tengo calor*. That's also why “very hungry” is *mucha hambre*: a lot of hunger."
+        },
+        {
+          "title": "Estar: your second “to be”",
+          "body": "Spanish has two verbs where English has one. *Ser* you know. The other is *estar*.\n\nIts first job is **where someone or something is**: *estar en* + a place.\n\nThe written accents on *estás*, *está* and *están* tell you to stress the last syllable: es-TÁS, es-TÁ, es-TÁN.",
+          "table": {
+            "head": ["Who", "estar", "English"],
+            "rows": [
+              ["yo", "*estoy*", "I am"],
+              ["tú", "*estás*", "you are (informal)"],
+              ["usted, él, ella", "*está*", "you are (formal), he is, she is"],
+              ["nosotros", "*estamos*", "we are"],
+              ["ustedes, ellos", "*están*", "you all are, they are"]
+            ]
+          },
+          "examples": [
+            { "es": "Estoy en casa.", "en": "I'm at home." },
+            { "es": "¿Dónde estás?", "en": "Where are you?" },
+            { "es": "Carla está en el trabajo.", "en": "Carla is at work." },
+            { "es": "Estamos en la taquería.", "en": "We're at the taquería." },
+            { "es": "Mis papás están en Inglaterra.", "en": "My parents are in England." }
+          ],
+          "hinge": { "kind": "mcq", "q": "Your parents are in England. Which sentence says so?", "options": ["Mis papás son en Inglaterra.", "Mis papás están en Inglaterra.", "Mis papás tienen en Inglaterra."], "answer": 1, "explain": "Where someone is takes *estar*. Two people, so *están*." },
+          "again": "Compare two sentences about the same people.\n\n- *Mis papás **son** de Inglaterra.* They're **from** England. That's what they are: English. *Ser*.\n- *Mis papás **están** en Inglaterra.* They're **in** England. That's where they are today. *Estar*.\n\n*De* (from) goes with *ser*. *En* (in, at) goes with *estar*."
+        },
+        {
+          "title": "Estar for how you are right now",
+          "body": "The second job of *estar* is **how someone is at the moment**: fine, tired, busy, ill, ready, pleased.\n\nThat's why the greeting is *¿Cómo estás?* It asks how you are today, not what kind of person you are.\n\nOne detail: several of these words end in **-o** when they describe a man and **-a** when they describe a woman. You say *Estoy {cansado|cansada}*. About {a woman|a man} it would be *{cansada|cansado}*. Next week explains this properly. *Bien* and *mal* never change.",
+          "examples": [
+            { "es": "¿Cómo estás?", "en": "How are you? (informal)" },
+            { "es": "¿Cómo está usted?", "en": "How are you? (formal)" },
+            { "es": "Estoy bien, gracias.", "en": "I'm fine, thanks." },
+            { "es": "Estoy un poco {cansado|cansada}.", "en": "I'm a little tired." },
+            { "es": "Hoy estoy muy {ocupado|ocupada}.", "en": "I'm very busy today." },
+            { "es": "Javier está contento.", "en": "Javier is happy." },
+            { "es": "Carla está cansada.", "en": "Carla is tired." }
+          ],
+          "hinge": { "kind": "mcq", "q": "Doña Lupe asks how you are. You're fine. What do you say?", "options": ["Soy bien, gracias.", "Tengo bien, gracias.", "Estoy bien, gracias."], "answer": 2, "explain": "How you are right now is *estar*: *Estoy bien.*" },
+          "again": "Ask yourself: could this be different tomorrow? Tired, busy, ill, fine, ready: all of these come and go. Things that come and go use *estar*. Compare *Soy {inglés|inglesa}*: that's not changing tomorrow, so it's *ser*."
+        },
+        {
+          "title": "Ser or estar?",
+          "body": "This is the choice you'll make thousands of times, so here is the whole rule for now.\n\n- **Ser: what something is.** Name, origin, job, relationship.\n- **Estar: where it is, and how it is right now.**\n\nA rhyme that Spanish teachers have used for generations: *how you feel and where you are, always use the verb estar.*\n\nYou'll refine this later in the year. For this month, it covers nearly everything.",
+          "table": {
+            "head": ["Ser", "Estar"],
+            "rows": [
+              ["*Soy {{name}}.* (name)", "*Estoy en casa.* (where)"],
+              ["*Soy de Inglaterra.* (origin)", "*Estoy en Texas.* (where)"],
+              ["*Carla es enfermera.* (job)", "*Carla está en el trabajo.* (where)"],
+              ["*Javier es mi amigo.* (relationship)", "*Javier está contento.* (how, right now)"]
+            ]
+          },
+          "examples": [
+            { "es": "Soy de Inglaterra, pero estoy en Texas.", "en": "I'm from England, but I'm in Texas." },
+            { "es": "Carla es enfermera. Hoy está muy ocupada.", "en": "Carla is a nurse. Today she's very busy." }
+          ],
+          "hinge": { "kind": "mcq", "q": "Choose the pair that fits: Javier ___ de Reynosa, pero hoy ___ en McAllen.", "options": ["es … está", "está … es", "es … es"], "answer": 0, "say": "Javier es de Reynosa, pero hoy está en McAllen.", "explain": "From Reynosa is what he is (*ser*). In McAllen today is where he is (*estar*)." },
+          "again": "Try swapping in a question. If the sentence answers **“What is he?”** or **“Who is he?”**, use *ser*. If it answers **“Where is he?”** or **“How is he doing?”**, use *estar*.\n\n*Javier ___ de Reynosa.* What is he? From Reynosa. *Es.*\n*Hoy ___ en McAllen.* Where is he? *Está.*"
+        }
+      ],
+      "mistakes": [
+        { "wrong": "Mateo es cinco años.", "right": "Mateo tiene cinco años.", "why": "English says “is five”. In Spanish you **have** your years: *tener*." },
+        { "wrong": "Estoy hambre.", "right": "Tengo hambre.", "why": "Hunger, thirst, heat, cold, sleepiness and hurry are all things you have." },
+        { "wrong": "Soy en casa.", "right": "Estoy en casa.", "why": "Where you are is always *estar*." },
+        { "wrong": "Soy bien.", "right": "Estoy bien.", "why": "How you are right now is *estar*." },
+        { "wrong": "Estoy de Inglaterra.", "right": "Soy de Inglaterra.", "why": "Where you're **from** is part of what you are, so it stays with *ser*." }
+      ],
+      "guided": [
+        { "kind": "mcq", "q": "___ dos hermanas. (I have two sisters.)", "options": ["Tengo", "Tiene", "Estoy"], "answer": 0, "say": "Tengo dos hermanas." },
+        { "kind": "mcq", "q": "¿Cómo ___ usted, doña Lupe?", "options": ["estás", "está", "es"], "answer": 1, "say": "¿Cómo está usted, doña Lupe?" },
+        { "kind": "mcq", "q": "Mis papás ___ en Inglaterra.", "options": ["son", "tienen", "están"], "answer": 2, "say": "Mis papás están en Inglaterra." },
+        { "kind": "mcq", "q": "Carla ___ enfermera.", "options": ["es", "está", "tiene"], "answer": 0, "say": "Carla es enfermera.", "explain": "A job is what someone is: *ser*." },
+        { "kind": "gapfill", "prompt": "Javier ___ dos hijos.", "answers": ["tiene"], "en": "Javier has two children." },
+        { "kind": "gapfill", "prompt": "Nosotros ___ en la taquería.", "answers": ["estamos"], "en": "We're at the taquería." },
+        { "kind": "gapfill", "prompt": "¿___ sed, Javier?", "answers": ["Tienes"], "en": "Are you thirsty, Javier?" },
+        { "kind": "builder", "en": "I'm very hungry.", "answer": "Tengo mucha hambre", "extra": ["Estoy"] },
+        { "kind": "builder", "en": "Where are you? I'm at home.", "answer": "¿Dónde estás? Estoy en casa", "extra": ["Soy"] },
+        { "kind": "tr-es", "en": "I'm fine, thanks. And you? (to a friend)", "answers": ["Estoy bien, gracias. ¿Y tú?", "Bien, gracias. ¿Y tú?", "Yo estoy bien, gracias. ¿Y tú?"] }
+      ],
+      "pronunciation": {
+        "title": "Pronunciation focus: two vowels, one beat",
+        "body": "When **i** or **u** sits next to another vowel, the two glide together into a single syllable. English speakers tend to split them into two beats, which sounds heavy.\n\n*tienes* is two beats, not three: **TIE**-nes. *bueno* is two: **BUE**-no.\n\nSay each one after the audio. Clap the beats if it helps.",
+        "examples": [
+          { "es": "tie-nes, tie-ne", "en": "you have, he has (two beats each)" },
+          { "es": "bien", "en": "fine (one beat)" },
+          { "es": "sie-te", "en": "seven (two beats)" },
+          { "es": "bue-no", "en": "good (two beats)" },
+          { "es": "a-bue-la", "en": "grandmother (three beats)" },
+          { "es": "¿Cuántos años tienes?", "en": "How old are you? CUÁN-tos A-ños TIE-nes." }
+        ],
+        "bridge": { "text": "Bulgarian has the same glide: бял and твой are one beat each, like Spanish bien.", "bg": "бял, твой", "translit": "byal, tvoy" }
+      },
+      "exit": [
+        { "kind": "gapfill", "prompt": "Yo ___ un hermano.", "answers": ["tengo"], "en": "I have a brother." },
+        { "kind": "mcq", "q": "Estoy ___.", "options": ["de Inglaterra", "en casa", "{{name}}"], "answer": 1, "say": "Estoy en casa.", "explain": "*Estoy* goes with where you are. The other two need *soy*." },
+        { "kind": "tr-es", "en": "I'm hot.", "answers": ["Tengo calor.", "Yo tengo calor."] }
+      ],
+      "homework": "Three times today, stop and say out loud how you are: one sentence with *Estoy…* and one with *Tengo…* For example: *Estoy bien. Tengo sed.*"
+    },
+
+    "tue": {
+      "type": "input",
+      "objective": "Follow a conversation about someone's family, and talk about your own.",
+      "criteria": [
+        "I can understand who is in someone's family and how old the children are",
+        "I can catch where people are when I hear está en…",
+        "I can say my part of the conversation aloud"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "Yesterday in one screen",
+            "body": "**Tener**, to have: *tengo, tienes, tiene, tenemos, tienen*. Use it for family, for age (*Tengo … años*) and for hunger, thirst, heat, cold, sleepiness and hurry.\n\n**Estar**, to be: *estoy, estás, está, estamos, están*. Use it for where someone is and how they are right now.\n\n**Ser** is still for what someone is: name, origin, job, relationship.",
+            "examples": [
+              { "es": "Tengo un hermano. Tiene diez años.", "en": "I have a brother. He's ten." },
+              { "es": "Estoy en casa. Estoy bien.", "en": "I'm at home. I'm fine." },
+              { "es": "Soy de Inglaterra.", "en": "I'm from England." }
+            ]
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "Sofi ___ ocho años.", "options": ["es", "está", "tiene"], "answer": 2, "say": "Sofi tiene ocho años." },
+          { "kind": "gapfill", "prompt": "¿Dónde ___ tú?", "answers": ["estás"], "en": "Where are you?" }
+        ],
+        "longer": [
+          {
+            "title": "Three verbs, three jobs",
+            "body": "Sort what you want to say into one of three boxes.\n\n- **What is it?** → *ser*. *Carla es enfermera.*\n- **Where is it, or how is it right now?** → *estar*. *Carla está en el trabajo. Está cansada.*\n- **What does it have?** (including years, hunger and thirst) → *tener*. *Carla tiene dos hijos. Tiene hambre.*\n\nThe forms follow the same pattern across all three: the tú form ends in **-s**, the nosotros form in **-mos**, the ustedes and ellos form in **-n**.",
+            "table": {
+              "head": ["", "ser", "estar", "tener"],
+              "rows": [
+                ["yo", "soy", "estoy", "tengo"],
+                ["tú", "eres", "estás", "tienes"],
+                ["él, ella, usted", "es", "está", "tiene"],
+                ["nosotros", "somos", "estamos", "tenemos"],
+                ["ellos, ustedes", "son", "están", "tienen"]
+              ]
+            }
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "gapfill", "prompt": "Yo ___ mucha sed.", "answers": ["tengo"], "en": "I'm very thirsty." },
+        { "kind": "mcq", "q": "Carla ___ en el trabajo.", "options": ["es", "está", "tiene"], "answer": 1, "say": "Carla está en el trabajo." },
+        { "kind": "tr-es", "en": "We are neighbours.", "answers": ["Somos vecinos.", "Nosotros somos vecinos."] },
+        { "kind": "mcq", "skill": "vocab", "q": "Someone says *Mucho gusto*. You reply…", "options": ["Igualmente.", "De nada.", "Con permiso."], "answer": 0, "say": "Igualmente." },
+        { "kind": "mcq", "q": "Which sound does **ll** make in *me llamo*?", "options": ["l, as in “lamp”", "y, as in “yes”", "It's silent"], "answer": 1, "say": "Me llamo." }
+      ],
+      "preteach": [
+        { "es": "la taquería", "en": "taco restaurant" },
+        { "es": "¿Cuántos años tienen?", "en": "How old are they?" },
+        { "es": "Se llama Carla.", "en": "Her name is Carla. (literally: she calls herself Carla)" },
+        { "es": "una familia grande", "en": "a big family" },
+        { "es": "Oye…", "en": "Hey… / Listen… (to a friend)" },
+        { "es": "¡Órale!", "en": "All right! / Let's go! (Mexican)" },
+        { "es": "Los tacos están listos.", "en": "The tacos are ready." }
+      ],
+      "dialogue": {
+        "title": "La familia de Javier",
+        "setting": "Lunch at don Chuy's taquería. You and Javier are waiting for your order.",
+        "role": "Tú",
+        "lines": [
+          { "speaker": "Javier", "es": "¿Tienes hambre?", "en": "Are you hungry?" },
+          { "speaker": "Tú", "es": "Sí, tengo mucha hambre. Y tengo calor.", "en": "Yes, I'm very hungry. And I'm hot." },
+          { "speaker": "Javier", "es": "¡{Bienvenido|Bienvenida} al Valle! Oye, ¿tienes familia aquí?", "en": "Welcome to the Valley! Hey, do you have family here?" },
+          { "speaker": "Tú", "es": "No. Mi familia está en Inglaterra. Tengo un hermano y una hermana. ¿Y tú?", "en": "No. My family is in England. I have a brother and a sister. And you?" },
+          { "speaker": "Javier", "es": "Yo tengo una familia grande. Tengo tres hermanos y dos hijos.", "en": "I have a big family. I have three brothers and sisters and two children." },
+          { "speaker": "Tú", "es": "¿Dos hijos? ¿Cuántos años tienen?", "en": "Two children? How old are they?" },
+          { "speaker": "Javier", "es": "Sofi tiene ocho años y Mateo tiene cinco.", "en": "Sofi is eight and Mateo is five." },
+          { "speaker": "Tú", "es": "¿Y tu esposa?", "en": "And your wife?" },
+          { "speaker": "Javier", "es": "Se llama Carla. Es enfermera. Hoy está en el trabajo.", "en": "Her name is Carla. She's a nurse. She's at work today." },
+          { "speaker": "Tú", "es": "¿Tus papás están en Reynosa?", "en": "Are your parents in Reynosa?" },
+          { "speaker": "Javier", "es": "Mi mamá sí, está en Reynosa. Mi papá está aquí, en Pharr. Oye, ¿estás {cansado|cansada}?", "en": "My mum is, yes, she's in Reynosa. My dad is here, in Pharr. Hey, are you tired?" },
+          { "speaker": "Tú", "es": "Un poco, pero estoy {contento|contenta}.", "en": "A little, but I'm happy." },
+          { "speaker": "Javier", "es": "¡Qué bueno! ¡Órale, los tacos están listos!", "en": "Great! All right, the tacos are ready!" }
+        ]
+      },
+      "gist": [
+        { "kind": "mcq", "skill": "listening", "q": "What are you and Javier mostly talking about?", "options": ["Work", "Your families", "The menu"], "answer": 1 },
+        { "kind": "mcq", "skill": "listening", "q": "Where does the conversation take place?", "options": ["At a taquería", "At Javier's house", "On the phone"], "answer": 0 }
+      ],
+      "detail": [
+        { "kind": "mcq", "skill": "listening", "q": "Javier has two children.", "options": ["True", "False", "Not mentioned"], "answer": 0, "say": "Tengo tres hermanos y dos hijos." },
+        { "kind": "mcq", "skill": "listening", "q": "Mateo is eight years old.", "options": ["True", "False", "Not mentioned"], "answer": 1, "say": "Sofi tiene ocho años y Mateo tiene cinco.", "explain": "Sofi is eight. Mateo is five." },
+        { "kind": "mcq", "skill": "listening", "q": "Carla is at home today.", "options": ["True", "False", "Not mentioned"], "answer": 1, "say": "Hoy está en el trabajo.", "explain": "She's at work." },
+        { "kind": "mcq", "skill": "listening", "q": "Javier's dad lives in Pharr.", "options": ["True", "False", "Not mentioned"], "answer": 0, "say": "Mi papá está aquí, en Pharr." },
+        { "kind": "mcq", "skill": "listening", "q": "Javier has a dog.", "options": ["True", "False", "Not mentioned"], "answer": 2, "explain": "No pets come up in this conversation." }
+      ],
+      "find": [
+        { "kind": "tr-es", "en": "Find the Spanish in the conversation for: “I'm very hungry.”", "answers": ["Tengo mucha hambre.", "Sí, tengo mucha hambre."] },
+        { "kind": "tr-es", "en": "Find the Spanish for: “How old are they?”", "answers": ["¿Cuántos años tienen?"] },
+        { "kind": "tr-es", "en": "Find the Spanish for: “She's at work today.”", "answers": ["Hoy está en el trabajo.", "Está en el trabajo hoy."] },
+        { "kind": "tr-es", "en": "Find the Spanish for: “The tacos are ready.”", "answers": ["Los tacos están listos.", "¡Los tacos están listos!"] }
+      ],
+      "reading": {
+        "title": "Un mensaje de Mariana",
+        "es": "Hola, {{name}}. Soy Mariana, tu maestra de español. Soy de Monterrey, pero ahora estoy en Guadalajara con mi esposo. Se llama Diego y es ingeniero.\n\nNo tenemos hijos, pero tenemos dos perros y un gato. Mis papás están en Monterrey. Tengo una hermana, Paola. Ella tiene tres hijos, y yo soy la tía favorita.\n\nHoy estoy muy contenta porque tengo {un estudiante nuevo|una estudiante nueva}: ¡tú! ¿Cómo está tu familia?",
+        "en": "Hello, {{name}}. I'm Mariana, your Spanish teacher. I'm from Monterrey, but now I'm in Guadalajara with my husband. His name is Diego and he's an engineer.\n\nWe don't have children, but we have two dogs and a cat. My parents are in Monterrey. I have a sister, Paola. She has three children, and I'm the favourite aunt.\n\nToday I'm very happy because I have a new student: you! How is your family?",
+        "glosses": [
+          { "es": "un mensaje", "en": "a message" },
+          { "es": "favorita", "en": "favourite" },
+          { "es": "porque", "en": "because" },
+          { "es": "nuevo / nueva", "en": "new" }
+        ],
+        "questions": [
+          { "kind": "mcq", "q": "Where is Mariana now?", "options": ["Monterrey", "Guadalajara", "Reynosa"], "answer": 1, "say": "Ahora estoy en Guadalajara con mi esposo." },
+          { "kind": "mcq", "q": "How many pets do Mariana and Diego have?", "options": ["Two", "Three", "None"], "answer": 1, "say": "Tenemos dos perros y un gato.", "explain": "Two dogs and a cat." },
+          { "kind": "mcq", "q": "Who has three children?", "options": ["Mariana", "Her sister Paola", "Her parents"], "answer": 1, "say": "Ella tiene tres hijos." },
+          { "kind": "mcq", "q": "Why does Mariana write *soy de Monterrey* but *estoy en Guadalajara*?", "options": ["Origin uses ser; where she is now uses estar", "Monterrey is bigger", "One is formal, one is informal"], "answer": 0 }
+        ]
+      },
+      "culture": {
+        "title": "Family first, and everyone has a nickname",
+        "body": "Asking about someone's family is ordinary small talk here, not prying. *¿Cómo está tu familia?* is as normal as asking about the weather in England, and people remember what you tell them. If a coworker's mother was ill last week, ask after her this week.\n\nFamilies are often large and close. Grandparents, aunts, uncles and cousins may all live within a few streets, and weekends revolve around them.\n\nYou'll also notice that hardly anyone goes by their full name. A few you'll meet constantly:\n\n- **Chuy** is Jesús\n- **Lupe** is Guadalupe\n- **Beto** is Alberto or Roberto\n- **Pepe** is José\n- **Paco** or **Pancho** is Francisco\n- **Nacho** is Ignacio\n\nIf someone introduces themselves with a nickname, use it. With older people, add *don* or *doña*: *don Chuy*, *doña Lupe*."
+      },
+      "exit": [
+        { "kind": "listen", "audio": "Tengo dos hijos. Sofi tiene ocho años y Mateo tiene cinco.", "q": "How old is Mateo?", "options": ["Two", "Five", "Eight"], "answer": 1 },
+        { "kind": "gapfill", "prompt": "Mi familia ___ en Inglaterra.", "answers": ["está"], "en": "My family is in England." },
+        { "kind": "mcq", "skill": "vocab", "q": "*Se llama Carla* means…", "options": ["Her name is Carla", "She is calling Carla", "I'm called Carla"], "answer": 0, "say": "Se llama Carla." }
+      ],
+      "homework": "Work out three true sentences about your own family and say them aloud until they're easy. For example: *Tengo un hermano. Mi mamá está en Inglaterra. No tengo hijos.*"
+    },
+
+    "wed": {
+      "type": "practice",
+      "objective": "Use tener, estar and ser quickly, and pick the right one.",
+      "criteria": [
+        "I can fill in tener and estar from memory",
+        "I can choose between ser, estar and tener without translating word for word",
+        "I can fix the mistakes English speakers make with age, hunger and location"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "Before you practise",
+            "body": "Three questions decide the verb.\n\n- **What is it?** *ser*\n- **Where is it? How is it right now?** *estar*\n- **What does it have?** *tener*, and remember that in Spanish you *have* years, hunger, thirst, heat, cold, sleepiness and hurry.\n\nThen match the form to the person. A name is *él* or *ella*. Two names are *ellos*. A name plus *yo* is *nosotros*.",
+            "table": {
+              "head": ["", "ser", "estar", "tener"],
+              "rows": [
+                ["yo", "soy", "estoy", "tengo"],
+                ["tú", "eres", "estás", "tienes"],
+                ["él, ella, usted", "es", "está", "tiene"],
+                ["nosotros", "somos", "estamos", "tenemos"],
+                ["ellos, ustedes", "son", "están", "tienen"]
+              ]
+            }
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "Javier y yo ___ hambre.", "options": ["tenemos", "estamos", "somos"], "answer": 0, "say": "Javier y yo tenemos hambre." },
+          { "kind": "mcq", "q": "Mis papás ___ en Inglaterra.", "options": ["son", "están", "tienen"], "answer": 1, "say": "Mis papás están en Inglaterra." }
+        ],
+        "longer": [
+          {
+            "title": "The English trap",
+            "body": "English uses “to be” for nearly everything, so the temptation is to reach for *ser* or *estar* every time you'd say “am” or “is”. Check for these before you speak:\n\n- “is five **years old**” → *tiene cinco años*\n- “am **hungry / thirsty / hot / cold / sleepy**” → *tengo hambre / sed / calor / frío / sueño*\n- “am **in a hurry**” → *tengo prisa*\n- “is **at / in** a place” → *está en…*\n- “am **fine / tired / busy**” → *estoy bien / {cansado|cansada} / {ocupado|ocupada}*\n\nEverything else you know so far is *ser*."
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "tr-en", "es": "¿Cuántos años tienen tus hijos?", "model": "How old are your children?" },
+        { "kind": "gapfill", "prompt": "Mateo ___ cinco años.", "answers": ["tiene"], "en": "Mateo is five." },
+        { "kind": "mcq", "skill": "vocab", "q": "Who is *la tía*?", "options": ["Your aunt", "Your grandmother", "Your cousin"], "answer": 0, "say": "la tía" },
+        { "kind": "fix", "wrong": "Yo es de Inglaterra.", "answers": ["Yo soy de Inglaterra.", "Soy de Inglaterra."], "en": "I'm from England.", "explain": "*Yo* goes with *soy*." },
+        { "kind": "listen", "audio": "Buenas noches, don Ramón.", "q": "What time of day is it?", "options": ["Morning", "Afternoon", "Evening"], "answer": 2 }
+      ],
+      "items": [
+        { "kind": "mcq", "q": "Yo ___ una hermana.", "options": ["tengo", "tiene", "estoy"], "answer": 0, "say": "Yo tengo una hermana." },
+        { "kind": "mcq", "q": "¿Dónde ___ los niños?", "options": ["está", "están", "son"], "answer": 1, "say": "¿Dónde están los niños?" },
+        { "kind": "mcq", "q": "Doña Lupe ___ mi vecina.", "options": ["está", "tiene", "es"], "answer": 2, "say": "Doña Lupe es mi vecina.", "explain": "Who she is to you: *ser*." },
+        { "kind": "mcq", "q": "¿___ frío, don Ramón?", "options": ["Tienes", "Tiene", "Está"], "answer": 1, "say": "¿Tiene frío, don Ramón?", "explain": "With *don Ramón* you use the usted form: *tiene*." },
+        { "kind": "mcq", "q": "Nosotros ___ en el trabajo.", "options": ["somos", "tenemos", "estamos"], "answer": 2, "say": "Nosotros estamos en el trabajo." },
+        { "kind": "mcq", "q": "Carla ___ enfermera y hoy ___ en el trabajo.", "options": ["es … está", "está … es", "es … es"], "answer": 0, "say": "Carla es enfermera y hoy está en el trabajo." },
+        { "kind": "mcq", "q": "How do you say “I'm sleepy”?", "options": ["Estoy sueño.", "Soy sueño.", "Tengo sueño."], "answer": 2, "say": "Tengo sueño." },
+        { "kind": "match", "pairs": [["la esposa", "wife"], ["el hijo", "son"], ["la hermana", "sister"], ["los papás", "parents"], ["el abuelo", "grandfather"], ["la tía", "aunt"]] },
+        { "kind": "match", "pairs": [["Tengo hambre.", "I'm hungry."], ["Tengo sed.", "I'm thirsty."], ["Tengo calor.", "I'm hot."], ["Tengo frío.", "I'm cold."], ["Tengo sueño.", "I'm sleepy."], ["Tengo prisa.", "I'm in a hurry."]] },
+        { "kind": "grid", "title": "tener (to have), present tense", "rows": [["yo", "tengo"], ["tú", "tienes"], ["usted", "tiene"], ["él / ella", "tiene"], ["nosotros", "tenemos"], ["ustedes", "tienen"], ["ellos / ellas", "tienen"]] },
+        { "kind": "grid", "title": "estar (to be), present tense", "rows": [["yo", "estoy"], ["tú", "estás"], ["usted", "está"], ["él / ella", "está"], ["nosotros", "estamos"], ["ustedes", "están"], ["ellos / ellas", "están"]] },
+        { "kind": "gapfill", "prompt": "Mi hermano ___ en Londres.", "answers": ["está"], "en": "My brother is in London." },
+        { "kind": "gapfill", "prompt": "Nosotros no ___ hijos.", "answers": ["tenemos"], "en": "We don't have children." },
+        { "kind": "gapfill", "prompt": "¿Cómo ___, Javier?", "answers": ["estás"], "en": "How are you, Javier?" },
+        { "kind": "gapfill", "prompt": "Sofi y Mateo ___ en la escuela.", "answers": ["están"], "en": "Sofi and Mateo are at school." },
+        { "kind": "gapfill", "prompt": "Yo ___ un poco {cansado|cansada}.", "answers": ["estoy"], "en": "I'm a little tired." },
+        { "kind": "gapfill", "prompt": "Mis vecinos ___ un perro.", "answers": ["tienen"], "en": "My neighbours have a dog." },
+        { "kind": "gapfill", "prompt": "¿Usted ___ hermanos, doña Lupe?", "answers": ["tiene"], "en": "Do you have brothers and sisters, doña Lupe?" },
+        { "kind": "gapfill", "prompt": "Javier ___ de Reynosa.", "answers": ["es"], "en": "Javier is from Reynosa.", "explain": "Origin is *ser*, as last week." },
+        { "kind": "builder", "en": "My parents are in England.", "answer": "Mis papás están en Inglaterra", "extra": ["son"] },
+        { "kind": "builder", "en": "Do you have children? (informal)", "answer": "¿Tienes hijos?", "extra": ["Estás", "Eres"] },
+        { "kind": "builder", "en": "Sofi is eight years old.", "answer": "Sofi tiene ocho años", "extra": ["es"] },
+        { "kind": "builder", "en": "We are not in a hurry.", "answer": "No tenemos prisa", "extra": ["estamos"] },
+        { "kind": "dictation", "es": "Tengo dos hermanos y una hermana.", "en": "I have two brothers and a sister." },
+        { "kind": "fix", "wrong": "Estoy mucha hambre.", "answers": ["Tengo mucha hambre."], "en": "I'm very hungry.", "explain": "Hunger is something you have: *tengo*." },
+        { "kind": "fix", "wrong": "Mi mamá es en Inglaterra.", "answers": ["Mi mamá está en Inglaterra."], "en": "My mum is in England.", "explain": "Where someone is: *estar*." },
+        { "kind": "fix", "wrong": "Mateo es cinco años.", "answers": ["Mateo tiene cinco años."], "en": "Mateo is five.", "explain": "Age uses *tener*." },
+        { "kind": "fix", "wrong": "Soy bien, gracias.", "answers": ["Estoy bien, gracias."], "en": "I'm fine, thanks.", "explain": "How you are right now: *estar*." },
+        { "kind": "tr-es", "en": "I'm at work.", "answers": ["Estoy en el trabajo.", "Yo estoy en el trabajo."] },
+        { "kind": "tr-es", "en": "I have a brother.", "answers": ["Tengo un hermano.", "Yo tengo un hermano."] },
+        { "kind": "tr-es", "en": "How are you? (formal)", "answers": ["¿Cómo está usted?", "¿Cómo está?", "¿Usted cómo está?"] },
+        { "kind": "tr-en", "es": "Mi esposa está en casa con los niños.", "model": "My wife is at home with the children." },
+        { "kind": "tr-en", "es": "No tengo hambre, pero tengo mucha sed.", "model": "I'm not hungry, but I'm very thirsty." }
+      ],
+      "exit": [
+        { "kind": "gapfill", "prompt": "Mis hijos ___ sueño.", "answers": ["tienen"], "en": "My children are sleepy." },
+        { "kind": "fix", "wrong": "Soy en casa.", "answers": ["Estoy en casa."], "en": "I'm at home.", "explain": "Where you are: *estar*." },
+        { "kind": "tr-es", "en": "She is tired.", "answers": ["Está cansada.", "Ella está cansada."] }
+      ],
+      "homework": "Look up your own age in Spanish and save it with the + button as a full sentence: *Tengo … años.* You'll need it tomorrow."
+    },
+
+    "thu": {
+      "type": "production",
+      "objective": "Talk and write about your family, and how and where you are.",
+      "criteria": [
+        "I can answer five questions about myself and my family aloud",
+        "I can describe someone else's family from notes",
+        "I can write a short message about my family"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "Your family kit",
+            "body": "Everything for today's speaking and writing. Swap in your own people.",
+            "examples": [
+              { "es": "Tengo un hermano y dos hermanas.", "en": "I have a brother and two sisters." },
+              { "es": "No tengo hijos.", "en": "I don't have children." },
+              { "es": "Mi hermano se llama …", "en": "My brother's name is …" },
+              { "es": "Tiene … años.", "en": "He or she is … years old." },
+              { "es": "Mis papás están en Inglaterra.", "en": "My parents are in England." },
+              { "es": "Mi hermana es maestra.", "en": "My sister is a teacher." },
+              { "es": "Estoy bien. Estoy un poco {cansado|cansada}.", "en": "I'm fine. I'm a little tired." }
+            ]
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "How do you say “I don't have children”?", "options": ["No tengo hijos.", "Tengo no hijos.", "No estoy hijos."], "answer": 0, "say": "No tengo hijos." },
+          { "kind": "gapfill", "prompt": "Mi hermana ___ Paola.", "answers": ["se llama", "es"], "en": "My sister's name is Paola.", "explain": "*Se llama Paola* is the usual way. *Es Paola* also works." }
+        ],
+        "longer": [
+          {
+            "title": "Saying more about each person",
+            "body": "One sentence per fact, then join two with *y* or *pero*. For each person you can say four things with the three verbs you know:\n\n- who they are: *Paola es mi hermana.*\n- their age: *Tiene … años.*\n- their job: *Es maestra.*\n- where they are: *Está en Londres.*\n\nJoined up: *Paola es mi hermana y es maestra. Está en Londres.*\n\nWhen you don't know a word (a job, a place), say it in English and keep going, or ask: *¿Cómo se dice … en español?*"
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "gapfill", "prompt": "Carla ___ en el trabajo.", "answers": ["está"], "en": "Carla is at work." },
+        { "kind": "mcq", "q": "*Tenemos dos perros y un gato.* Who has the pets?", "options": ["I do", "We do", "They do"], "answer": 1, "say": "Tenemos dos perros y un gato." },
+        { "kind": "tr-es", "en": "Where are you from? (formal)", "answers": ["¿De dónde es usted?", "¿De dónde es?", "¿Usted de dónde es?"] },
+        { "kind": "dictation", "es": "¿Cómo está tu familia?", "en": "How is your family?" },
+        { "kind": "mcq", "q": "Which is correct for “My sister is a nurse”?", "options": ["Mi hermana es una enfermera.", "Mi hermana es enfermera.", "Mi hermana está enfermera."], "answer": 1, "say": "Mi hermana es enfermera.", "explain": "A job takes *ser*, with no *una*." }
+      ],
+      "speaking": [
+        { "kind": "speak", "prompt": "Question 1 of 5. Answer truthfully, in a full sentence.", "es": "¿Cómo estás hoy?", "model": "Estoy bien, gracias. Estoy un poco {cansado|cansada}.", "modelEn": "I'm fine, thanks. I'm a little tired." },
+        { "kind": "speak", "prompt": "Question 2 of 5.", "es": "¿Tienes hermanos?", "model": "Sí, tengo un hermano y una hermana.", "modelEn": "Yes, I have a brother and a sister. (If you have none: No, no tengo hermanos.)" },
+        { "kind": "speak", "prompt": "Question 3 of 5.", "es": "¿Dónde está tu familia?", "model": "Mi familia está en Inglaterra. Mis papás están en Londres.", "modelEn": "My family is in England. My parents are in London." },
+        { "kind": "speak", "prompt": "Question 4 of 5.", "es": "¿Tienes un perro o un gato?", "model": "No, no tengo perro, pero mis vecinos tienen un gato.", "modelEn": "No, I don't have a dog, but my neighbours have a cat." },
+        { "kind": "speak", "prompt": "Question 5 of 5. Use the age you looked up.", "es": "¿Cuántos años tienes?", "model": "Tengo treinta y cinco años.", "modelEn": "I'm thirty-five. (Say your own age. The full number system comes in week 4.)" },
+        { "kind": "speak", "prompt": "Describe Javier's family from these notes:\n\n- wife: Carla, nurse, at work today\n- children: Sofi (8) and Mateo (5), at school\n- mum in Reynosa, dad in Pharr\n- three brothers and sisters", "model": "Javier tiene una familia grande. Su esposa se llama Carla. Es enfermera y hoy está en el trabajo. Tienen dos hijos. Sofi tiene ocho años y Mateo tiene cinco. Están en la escuela. Su mamá está en Reynosa y su papá está en Pharr. Javier también tiene tres hermanos.", "modelEn": "Javier has a big family. His wife's name is Carla. She's a nurse and today she's at work. They have two children. Sofi is eight and Mateo is five. They're at school. His mum is in Reynosa and his dad is in Pharr. Javier also has three brothers and sisters." },
+        { "kind": "speak", "prompt": "Monologue. Talk about your own family for up to a minute: who you have, their names, where they are, one job, and how you are today. You have 60 seconds to plan. No writing.", "plan": 60, "model": "No tengo una familia grande. Tengo un hermano. Se llama Daniel y es ingeniero. Está en Londres con su esposa. No tienen hijos. Mis papás están en Inglaterra también. Mi mamá es maestra. Yo estoy en {{town}}. No tengo hijos, pero tengo un gato. Hoy estoy bien, pero tengo mucho calor.", "modelEn": "I don't have a big family. I have a brother. His name is Daniel and he's an engineer. He's in London with his wife. They don't have children. My parents are in England too. My mum is a teacher. I'm in {{town}}. I don't have children, but I have a cat. Today I'm fine, but I'm very hot. (This is only an example. Yours should be true.)" }
+      ],
+      "writing": {
+        "kind": "writing",
+        "task": "Mariana asked *¿Cómo está tu familia?* Write back. Tell her who is in your family, where they are, one person's job or age, and how you are today. End with a question for her.",
+        "checklist": [
+          "I used tengo or tiene at least twice",
+          "I used está or están for where someone is",
+          "Ages use tener, not ser",
+          "I said how I am with estoy",
+          "I ended with a question, with ¿ and ?"
+        ],
+        "model": "Hola, Mariana. Mi familia está bien, gracias. Tengo un hermano y una hermana. Mi hermano se llama Daniel y está en Londres. Es ingeniero. Mi hermana tiene dos hijos. Mis papás están en Inglaterra. Yo no tengo hijos, pero tengo un gato. Hoy estoy {contento|contenta}, pero estoy un poco {cansado|cansada} y tengo mucho calor. ¿Tú tienes calor en Guadalajara? ¿Cómo están tus perros?",
+        "modelEn": "Hello, Mariana. My family is well, thanks. I have a brother and a sister. My brother's name is Daniel and he's in London. He's an engineer. My sister has two children. My parents are in England. I don't have children, but I have a cat. Today I'm happy, but I'm a little tired and I'm very hot. Are you hot in Guadalajara? How are your dogs?",
+        "min": 45,
+        "max": 90
+      },
+      "mixing": [
+        { "kind": "mcq", "q": "Javier ___ mi amigo.", "options": ["es", "está", "tiene"], "answer": 0, "say": "Javier es mi amigo.", "explain": "Last week's point: who someone is to you takes *ser*." },
+        { "kind": "mcq", "q": "Javier ___ en la taquería.", "options": ["es", "está", "tiene"], "answer": 1, "say": "Javier está en la taquería." },
+        { "kind": "gapfill", "prompt": "Soy de Inglaterra, pero ahora ___ en Texas.", "answers": ["estoy"], "en": "I'm from England, but now I'm in Texas." },
+        { "kind": "fix", "wrong": "Mis hijos son en la escuela.", "answers": ["Mis hijos están en la escuela."], "en": "My children are at school.", "explain": "Where they are: *estar*." },
+        { "kind": "tr-es", "en": "She is my sister. She's in London.", "answers": ["Es mi hermana. Está en Londres.", "Ella es mi hermana. Está en Londres.", "Es mi hermana, está en Londres."] }
+      ],
+      "exit": [
+        { "kind": "tr-es", "en": "I don't have children.", "answers": ["No tengo hijos.", "Yo no tengo hijos."] },
+        { "kind": "gapfill", "prompt": "Mis papás ___ en Inglaterra.", "answers": ["están"], "en": "My parents are in England." },
+        { "kind": "builder", "en": "I'm fine, but I'm a little tired.", "answer": "Estoy bien, pero estoy un poco {cansado|cansada}" }
+      ],
+      "homework": "Ask someone today how they are, in Spanish, and listen for the answer: *¿Cómo estás?* to a friend, *¿Cómo está?* to someone older."
+    },
+
+    "fri": {
+      "type": "assessment",
+      "objective": "Show what you can do with tener, estar and ser after two weeks.",
+      "criteria": [
+        "I can use tener and estar without looking them up",
+        "I can understand short spoken sentences about family, age and place",
+        "I can put simple sentences about family into Spanish"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "The week on one screen",
+            "body": "**Tener** (*tengo, tienes, tiene, tenemos, tienen*): what you have, your age, and hunger, thirst, heat, cold, sleepiness, hurry.\n\n**Estar** (*estoy, estás, está, estamos, están*): where someone is, and how they are right now.\n\n**Ser**: what someone is. Name, origin, job, relationship.\n\nTwenty questions. Wrong answers become flashcards, so nothing is lost by getting one wrong."
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "Which is correct?", "options": ["Tengo diez años.", "Soy diez años."], "answer": 0, "say": "Tengo diez años." },
+          { "kind": "mcq", "q": "Which is correct?", "options": ["Soy en casa.", "Estoy en casa."], "answer": 1, "say": "Estoy en casa." }
+        ],
+        "longer": [
+          {
+            "title": "Two last reminders",
+            "body": "**Years are had.** *Tengo diez años. Mateo tiene cinco años.* Never *soy* or *es*.\n\n**Places are estar.** *Estoy en casa. Mis papás están en Inglaterra.* The only place idea that uses *ser* is where you're **from**: *Soy de Inglaterra.*"
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "mcq", "skill": "vocab", "q": "Who are *los papás*?", "options": ["The potatoes", "Your parents", "Your grandparents"], "answer": 1, "say": "los papás" },
+        { "kind": "gapfill", "prompt": "Yo ___ bien, gracias.", "answers": ["estoy"], "en": "I'm fine, thanks." },
+        { "kind": "mcq", "q": "How many beats are there in *tienes*?", "options": ["Two: TIE-nes", "Three: ti-E-nes"], "answer": 0, "say": "tienes" },
+        { "kind": "builder", "en": "We have two dogs.", "answer": "Tenemos dos perros", "extra": ["Estamos"] },
+        { "kind": "tr-en", "es": "¿Tiene hijos, doña Lupe?", "model": "Do you have children, doña Lupe?" }
+      ],
+      "items": [
+        { "kind": "gapfill", "skill": "grammar", "prompt": "Yo ___ dos hermanos.", "answers": ["tengo"], "en": "I have two brothers." },
+        { "kind": "gapfill", "skill": "grammar", "prompt": "Mi familia ___ en Inglaterra.", "answers": ["está"], "en": "My family is in England." },
+        { "kind": "gapfill", "skill": "grammar", "prompt": "Sofi y Mateo ___ en la escuela.", "answers": ["están"], "en": "Sofi and Mateo are at school." },
+        { "kind": "gapfill", "skill": "grammar", "prompt": "¿Cuántos años ___ tú?", "answers": ["tienes"], "en": "How old are you?" },
+        { "kind": "mcq", "skill": "grammar", "q": "Carla ___ enfermera.", "options": ["está", "es", "tiene"], "answer": 1, "say": "Carla es enfermera." },
+        { "kind": "mcq", "skill": "grammar", "q": "How do you say “We're thirsty”?", "options": ["Estamos sed.", "Somos sed.", "Tenemos sed."], "answer": 2, "say": "Tenemos sed." },
+        { "kind": "fix", "skill": "grammar", "wrong": "Mi abuela es en Monterrey.", "answers": ["Mi abuela está en Monterrey."], "en": "My grandmother is in Monterrey.", "explain": "Where she is: *estar*." },
+        { "kind": "grid", "skill": "grammar", "title": "estar (to be), present tense", "rows": [["yo", "estoy"], ["tú", "estás"], ["él / ella", "está"], ["nosotros", "estamos"], ["ellos", "están"]] },
+
+        { "kind": "mcq", "skill": "vocab", "q": "What does *tener prisa* mean?", "options": ["to be sleepy", "to be in a hurry", "to be right"], "answer": 1, "say": "Tengo prisa." },
+        { "kind": "mcq", "skill": "vocab", "q": "How do you say “my grandmother”?", "options": ["mi abuela", "mi tía", "mi hermana"], "answer": 0, "say": "mi abuela" },
+        { "kind": "match", "skill": "vocab", "pairs": [["el esposo", "husband"], ["la hija", "daughter"], ["el primo", "cousin"], ["hoy", "today"], ["con", "with"]] },
+        { "kind": "gapfill", "skill": "vocab", "prompt": "Estoy en ___. (I'm at home.)", "answers": ["casa"], "en": "I'm at home." },
+
+        { "kind": "listen", "skill": "listening", "audio": "Mi esposa se llama Carla. Hoy está en el trabajo.", "q": "Where is Carla today?", "options": ["At home", "At work", "At school"], "answer": 1 },
+        { "kind": "listen", "skill": "listening", "audio": "Tengo tres hermanos y dos hijos.", "q": "How many children does the speaker have?", "options": ["Two", "Three", "Five"], "answer": 0 },
+        { "kind": "dictation", "skill": "listening", "es": "Tengo mucha hambre.", "en": "I'm very hungry." },
+        { "kind": "dictation", "skill": "listening", "es": "¿Dónde están tus papás?", "en": "Where are your parents?" },
+
+        { "kind": "tr-es", "skill": "translation", "en": "I have a brother and a sister.", "answers": ["Tengo un hermano y una hermana.", "Yo tengo un hermano y una hermana.", "Tengo una hermana y un hermano."] },
+        { "kind": "tr-es", "skill": "translation", "en": "My parents are in England.", "answers": ["Mis papás están en Inglaterra.", "Mis padres están en Inglaterra."] },
+        { "kind": "tr-es", "skill": "translation", "en": "I'm fine, but I'm thirsty.", "answers": ["Estoy bien, pero tengo sed.", "Yo estoy bien, pero tengo sed."] },
+        { "kind": "tr-en", "skill": "translation", "es": "Javier es de Reynosa, pero su papá está en Pharr.", "model": "Javier is from Reynosa, but his dad is in Pharr." }
+      ],
+      "targets": {
+        "grammar": "Repeat Wednesday's lesson and do both grids, tener and estar, until neither needs thought.",
+        "vocab": "Say the family words aloud while pointing at photos of your own family: mi hermano, mi mamá, mi tía.",
+        "listening": "Replay Tuesday's conversation at Natural speed with the text hidden, and note each age and place you hear.",
+        "translation": "Run the week 2 Build drill in Speak again, pausing to say each sentence before you hear it."
+      },
+      "exit": [
+        { "kind": "mcq", "q": "*¿Cómo está usted?* is asked to…", "options": ["a friend", "an older person or a stranger", "a group"], "answer": 1, "say": "¿Cómo está usted?" },
+        { "kind": "gapfill", "prompt": "Nosotros ___ un gato.", "answers": ["tenemos"], "en": "We have a cat." },
+        { "kind": "tr-es", "en": "Are you hungry? (informal)", "answers": ["¿Tienes hambre?", "¿Tú tienes hambre?"] }
+      ],
+      "homework": "This week's mission, if it's still open: ask one person *¿Tienes hermanos?* or *¿Tiene hijos?* and tell them one thing about your own family."
+    }
+  },
+
+  "speak": [
+    { "en": "How are you? (informal)", "es": "¿Cómo estás?" },
+    { "en": "I'm fine, thanks.", "es": "Estoy bien, gracias." },
+    { "en": "I'm a little tired.", "es": "Estoy un poco {cansado|cansada}." },
+    { "en": "I'm very busy today.", "es": "Hoy estoy muy {ocupado|ocupada}." },
+    { "en": "Where are you? (informal)", "es": "¿Dónde estás?" },
+    { "en": "I'm at home.", "es": "Estoy en casa." },
+    { "en": "I'm at work.", "es": "Estoy en el trabajo." },
+    { "en": "My family is in England.", "es": "Mi familia está en Inglaterra." },
+    { "en": "My parents are in England.", "es": "Mis papás están en Inglaterra." },
+    { "en": "I have a brother.", "es": "Tengo un hermano." },
+    { "en": "I have a sister.", "es": "Tengo una hermana." },
+    { "en": "I don't have children.", "es": "No tengo hijos." },
+    { "en": "Do you have children? (informal)", "es": "¿Tienes hijos?" },
+    { "en": "Do you have brothers and sisters? (informal)", "es": "¿Tienes hermanos?" },
+    { "en": "How old are you? (informal)", "es": "¿Cuántos años tienes?" },
+    { "en": "He is five years old.", "es": "Tiene cinco años." },
+    { "en": "I'm hungry.", "es": "Tengo hambre." },
+    { "en": "I'm very thirsty.", "es": "Tengo mucha sed." },
+    { "en": "I'm hot.", "es": "Tengo calor." },
+    { "en": "I'm not in a hurry.", "es": "No tengo prisa." },
+    { "en": "We have a dog.", "es": "Tenemos un perro." },
+    { "en": "His wife is a nurse.", "es": "Su esposa es enfermera." },
+    { "en": "She is at work today.", "es": "Hoy está en el trabajo." },
+    { "en": "How is your family?", "es": "¿Cómo está tu familia?" },
+    { "en": "I'm from England, but I'm in Texas.", "es": "Soy de Inglaterra, pero estoy en Texas." }
+  ],
+
+  "saturday": {
+    "topic": "Families: who you have and where they are",
+    "questions": [
+      { "es": "¿Cómo estás hoy?", "en": "How are you today?" },
+      { "es": "¿Tienes hermanos?", "en": "Do you have brothers and sisters?" },
+      { "es": "¿Tienes hijos?", "en": "Do you have children?" },
+      { "es": "¿Dónde está tu familia?", "en": "Where is your family?" },
+      { "es": "¿Cuántos años tienen tus hijos?", "en": "How old are your children?" }
+    ],
+    "phrases": [
+      { "es": "Estoy bien, gracias. ¿Y tú?", "en": "I'm fine, thanks. And you?" },
+      { "es": "Tengo un hermano y una hermana.", "en": "I have a brother and a sister." },
+      { "es": "No tengo hijos.", "en": "I don't have children." },
+      { "es": "Mi familia está en Inglaterra.", "en": "My family is in England." },
+      { "es": "Se llama …", "en": "His or her name is …" },
+      { "es": "Tiene … años.", "en": "He or she is … years old." },
+      { "es": "¿Cómo está tu familia?", "en": "How is your family?" },
+      { "es": "¡Qué bueno!", "en": "That's great!" },
+      { "es": "Tengo mucho calor.", "en": "I'm very hot." },
+      { "es": "Estoy {contento|contenta}.", "en": "I'm happy." }
+    ],
+    "rescue": [
+      { "es": "¿Cómo se dice … en español?", "en": "How do you say … in Spanish?" },
+      { "es": "Más despacio, por favor.", "en": "Slower, please." },
+      { "es": "¿Mande?", "en": "Sorry? Pardon?" },
+      { "es": "No entiendo.", "en": "I don't understand." },
+      { "es": "Otra vez, por favor.", "en": "Again, please." }
+    ]
+  },
+
+  "pool": [
+    { "kind": "mcq", "q": "Mi tío ___ en Houston.", "options": ["es", "está", "tiene"], "answer": 1, "say": "Mi tío está en Houston." },
+    { "kind": "mcq", "q": "¿Ustedes ___ hambre?", "options": ["tienen", "están", "son"], "answer": 0, "say": "¿Ustedes tienen hambre?" },
+    { "kind": "mcq", "q": "Mi primo ___ maestro.", "options": ["está", "tiene", "es"], "answer": 2, "say": "Mi primo es maestro." },
+    { "kind": "mcq", "q": "Tú ___ un poco cansado, ¿verdad?", "options": ["eres", "estás", "tienes"], "answer": 1, "say": "Tú estás un poco cansado, ¿verdad?" },
+    { "kind": "match", "pairs": [["la casa", "house"], ["el trabajo", "work"], ["la tienda", "shop"], ["la escuela", "school"], ["el perro", "dog"], ["el gato", "cat"]] },
+    { "kind": "gapfill", "prompt": "Mi abuelo ___ en casa.", "answers": ["está"], "en": "My grandfather is at home." },
+    { "kind": "gapfill", "prompt": "Mis hermanas ___ en Londres.", "answers": ["están"], "en": "My sisters are in London." },
+    { "kind": "gapfill", "prompt": "Doña Lupe ___ tres hijos.", "answers": ["tiene"], "en": "Doña Lupe has three children." },
+    { "kind": "gapfill", "prompt": "Javier y yo ___ sed.", "answers": ["tenemos"], "en": "Javier and I are thirsty." },
+    { "kind": "gapfill", "prompt": "¿Tú ___ frío?", "answers": ["tienes"], "en": "Are you cold?" },
+    { "kind": "gapfill", "prompt": "Yo ___ en la tienda.", "answers": ["estoy"], "en": "I'm at the shop." },
+    { "kind": "builder", "en": "My sister has three children.", "answer": "Mi hermana tiene tres hijos", "extra": ["está"] },
+    { "kind": "builder", "en": "Are you tired, Javier?", "answer": "¿Estás cansado, Javier?", "extra": ["Eres"] },
+    { "kind": "builder", "en": "The children are at school.", "answer": "Los niños están en la escuela", "extra": ["son"] },
+    { "kind": "builder", "en": "I'm not cold.", "answer": "No tengo frío", "extra": ["estoy"] },
+    { "kind": "fix", "wrong": "Estoy calor.", "answers": ["Tengo calor."], "en": "I'm hot.", "explain": "Heat is something you have." },
+    { "kind": "fix", "wrong": "Mi hermano es en Londres.", "answers": ["Mi hermano está en Londres."], "en": "My brother is in London.", "explain": "Where he is: *estar*." },
+    { "kind": "fix", "wrong": "Sofi es ocho años.", "answers": ["Sofi tiene ocho años."], "en": "Sofi is eight.", "explain": "Age uses *tener*." },
+    { "kind": "tr-es", "en": "We're at home.", "answers": ["Estamos en casa.", "Nosotros estamos en casa."] },
+    { "kind": "tr-es", "en": "Do you have a dog? (informal)", "answers": ["¿Tienes perro?", "¿Tienes un perro?", "¿Tú tienes perro?", "¿Tú tienes un perro?"] },
+    { "kind": "tr-es", "en": "My aunt is a teacher.", "answers": ["Mi tía es maestra."] },
+    { "kind": "tr-en", "es": "Mis hijos tienen sueño.", "model": "My children are sleepy." },
+    { "kind": "dictation", "es": "Estoy en casa con mi familia.", "en": "I'm at home with my family." }
+  ]
+}

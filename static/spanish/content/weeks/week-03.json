@@ -1,0 +1,733 @@
+{
+  "week": 3,
+  "unit": 1,
+  "title": "Gender, articles and agreement",
+  "grammar": "El and la, un and una, plurals, and adjectives that match",
+  "goal": "Describe people, places and things: your house, your street, the people you know.",
+  "objective": "Describe people and things with the right el or la and matching endings.",
+  "successCriteria": [
+    "I can choose el or la, and un or una, for common nouns",
+    "I can make nouns and adjectives plural",
+    "I can describe a person or a place with adjectives that match"
+  ],
+  "mission": "Describe one thing you can see to someone in Spanish this week: your car, your house, your dog. At least two describing words, with the right endings.",
+
+  "vocab": [
+    { "id": "w03-01", "es": "el / la", "en": "the (one thing)", "ex": "El carro es rojo. La casa es blanca.", "exEn": "The car is red. The house is white.", "pos": "article", "region": "general", "note": "El with masculine nouns, la with feminine ones." },
+    { "id": "w03-02", "es": "los / las", "en": "the (more than one)", "ex": "Los carros son nuevos. Las casas son viejas.", "exEn": "The cars are new. The houses are old.", "pos": "article", "region": "general" },
+    { "id": "w03-03", "es": "unos / unas", "en": "some, a few", "ex": "Tengo unos amigos en Mission.", "exEn": "I have some friends in Mission.", "pos": "article", "region": "general" },
+    { "id": "w03-04", "es": "este / esta", "en": "this", "ex": "Esta casa es muy bonita.", "exEn": "This house is very pretty.", "pos": "word", "region": "general", "note": "Este with el words, esta with la words: este carro, esta calle." },
+    { "id": "w03-05", "es": "hay", "en": "there is, there are", "ex": "Hay un parque en mi calle.", "exEn": "There's a park on my street.", "pos": "verb", "region": "general", "card": "listen", "note": "One form for one thing or many. Said like the English word “eye”." },
+    { "id": "w03-06", "es": "el carro", "en": "car", "ex": "Mi carro es viejo.", "exEn": "My car is old.", "pos": "noun", "region": "mexico", "note": "The word in Mexico and Texas. In Spain it's el coche." },
+    { "id": "w03-07", "es": "la troca", "en": "pickup truck", "ex": "Javier tiene una troca nueva.", "exEn": "Javier has a new truck.", "pos": "noun", "region": "mexico", "note": "Border Spanish, from English “truck”. Elsewhere in Mexico: la camioneta." },
+    { "id": "w03-08", "es": "la calle", "en": "street", "ex": "Mi calle es tranquila.", "exEn": "My street is quiet.", "pos": "noun", "region": "general", "card": "cloze" },
+    { "id": "w03-09", "es": "la ciudad", "en": "city, town", "ex": "{{town}} es una ciudad bonita.", "exEn": "{{town}} is a pretty town.", "pos": "noun", "region": "general", "note": "Words ending in -dad are feminine." },
+    { "id": "w03-10", "es": "el parque", "en": "park", "ex": "Hay un parque grande aquí.", "exEn": "There's a big park here.", "pos": "noun", "region": "general" },
+    { "id": "w03-11", "es": "la puerta", "en": "door", "ex": "La puerta es roja.", "exEn": "The door is red.", "pos": "noun", "region": "general" },
+    { "id": "w03-12", "es": "la ventana", "en": "window", "ex": "La casa tiene ventanas grandes.", "exEn": "The house has big windows.", "pos": "noun", "region": "general" },
+    { "id": "w03-13", "es": "la mesa", "en": "table", "ex": "La mesa es nueva.", "exEn": "The table is new.", "pos": "noun", "region": "general" },
+    { "id": "w03-14", "es": "la silla", "en": "chair", "ex": "Tengo cuatro sillas.", "exEn": "I have four chairs.", "pos": "noun", "region": "general" },
+    { "id": "w03-15", "es": "la cocina", "en": "kitchen", "ex": "La cocina es pequeña.", "exEn": "The kitchen is small.", "pos": "noun", "region": "general" },
+    { "id": "w03-16", "es": "el baño", "en": "bathroom, toilet", "ex": "La casa tiene dos baños.", "exEn": "The house has two bathrooms.", "pos": "noun", "region": "general" },
+    { "id": "w03-17", "es": "el cuarto", "en": "room, bedroom", "ex": "Mi cuarto es pequeño.", "exEn": "My room is small.", "pos": "noun", "region": "mexico", "note": "In Mexico you'll also hear la recámara for a bedroom." },
+    { "id": "w03-18", "es": "la sala", "en": "living room", "ex": "Estamos en la sala.", "exEn": "We're in the living room.", "pos": "noun", "region": "general" },
+    { "id": "w03-19", "es": "el patio", "en": "yard, patio", "ex": "El perro está en el patio.", "exEn": "The dog is in the yard.", "pos": "noun", "region": "general", "note": "Around here many people say la yarda, from English “yard”." },
+    { "id": "w03-20", "es": "el árbol", "en": "tree", "ex": "Hay dos árboles en el patio.", "exEn": "There are two trees in the yard.", "pos": "noun", "region": "general", "note": "Plural: los árboles." },
+    { "id": "w03-21", "es": "el celular", "en": "mobile phone", "ex": "¿Dónde está mi celular?", "exEn": "Where's my phone?", "pos": "noun", "region": "mexico", "note": "In Spain: el móvil." },
+    { "id": "w03-22", "es": "el problema", "en": "problem", "ex": "No hay problema.", "exEn": "There's no problem.", "pos": "noun", "region": "general", "note": "Ends in -a but is masculine: el problema." },
+    { "id": "w03-23", "es": "el día", "en": "day", "ex": "Hoy es un día bonito.", "exEn": "Today is a lovely day.", "pos": "noun", "region": "general", "note": "Ends in -a but is masculine. That's why it's buenos días." },
+    { "id": "w03-24", "es": "la mano", "en": "hand", "ex": "Tengo las manos sucias.", "exEn": "My hands are dirty.", "pos": "noun", "region": "general", "note": "Ends in -o but is feminine: la mano." },
+    { "id": "w03-25", "es": "la gente", "en": "people", "ex": "La gente aquí es muy amable.", "exEn": "People here are very kind.", "pos": "noun", "region": "general", "note": "One group, so the verb and adjective are singular: la gente es simpática." },
+    { "id": "w03-26", "es": "el hombre", "en": "man", "ex": "El hombre alto es mi tío.", "exEn": "The tall man is my uncle.", "pos": "noun", "region": "general" },
+    { "id": "w03-27", "es": "la mujer", "en": "woman", "ex": "La mujer es maestra.", "exEn": "The woman is a teacher.", "pos": "noun", "region": "general", "note": "Plural: las mujeres." },
+    { "id": "w03-28", "es": "el muchacho", "en": "young man, lad", "ex": "Los muchachos son mis primos.", "exEn": "The lads are my cousins.", "pos": "noun", "region": "mexico", "note": "A young woman: la muchacha." },
+    { "id": "w03-29", "es": "la comida", "en": "food, meal", "ex": "La comida está lista.", "exEn": "The food is ready.", "pos": "noun", "region": "general" },
+    { "id": "w03-30", "es": "pequeño", "en": "small", "ex": "Tengo un carro pequeño.", "exEn": "I have a small car.", "pos": "adjective", "region": "general", "note": "In Mexico you'll also hear chico and chiquito." },
+    { "id": "w03-31", "es": "bonito", "en": "pretty, nice", "ex": "Tienes una casa muy bonita.", "exEn": "You have a very nice house.", "pos": "adjective", "region": "general", "card": "cloze" },
+    { "id": "w03-32", "es": "feo", "en": "ugly", "ex": "El carro es feo, pero es bueno.", "exEn": "The car is ugly, but it's good.", "pos": "adjective", "region": "general" },
+    { "id": "w03-33", "es": "nuevo", "en": "new", "ex": "La cocina es nueva.", "exEn": "The kitchen is new.", "pos": "adjective", "region": "general" },
+    { "id": "w03-34", "es": "viejo", "en": "old", "ex": "Mi perro es viejo.", "exEn": "My dog is old.", "pos": "adjective", "region": "general", "note": "Fine for things and pets. For people, mayor is kinder." },
+    { "id": "w03-35", "es": "bueno", "en": "good", "ex": "Es una escuela buena.", "exEn": "It's a good school.", "pos": "adjective", "region": "general" },
+    { "id": "w03-36", "es": "malo", "en": "bad", "ex": "El perro no es malo.", "exEn": "The dog isn't bad.", "pos": "adjective", "region": "general" },
+    { "id": "w03-37", "es": "alto", "en": "tall", "ex": "Mi hermano es alto.", "exEn": "My brother is tall.", "pos": "adjective", "region": "general" },
+    { "id": "w03-38", "es": "bajo", "en": "short (not tall)", "ex": "Mi tía es baja.", "exEn": "My aunt is short.", "pos": "adjective", "region": "general", "note": "In Mexico chaparro is a friendly everyday word for the same thing." },
+    { "id": "w03-39", "es": "joven", "en": "young", "ex": "Mis primas son jóvenes.", "exEn": "My cousins are young.", "pos": "adjective", "region": "general", "note": "Same for a man or a woman. Plural: jóvenes." },
+    { "id": "w03-40", "es": "simpático", "en": "nice, friendly", "ex": "Tus vecinos son muy simpáticos.", "exEn": "Your neighbours are very nice.", "pos": "adjective", "region": "general" },
+    { "id": "w03-41", "es": "trabajador", "en": "hard-working", "ex": "Carla es muy trabajadora.", "exEn": "Carla is very hard-working.", "pos": "adjective", "region": "general", "note": "About a woman: trabajadora." },
+    { "id": "w03-42", "es": "tranquilo", "en": "quiet, calm", "ex": "Es una calle tranquila.", "exEn": "It's a quiet street.", "pos": "adjective", "region": "general" },
+    { "id": "w03-43", "es": "caro", "en": "expensive", "ex": "Las trocas nuevas son caras.", "exEn": "New trucks are expensive.", "pos": "adjective", "region": "general" },
+    { "id": "w03-44", "es": "barato", "en": "cheap", "ex": "Los tacos son baratos.", "exEn": "The tacos are cheap.", "pos": "adjective", "region": "general" },
+    { "id": "w03-45", "es": "limpio", "en": "clean", "ex": "La casa está limpia.", "exEn": "The house is clean.", "pos": "adjective", "region": "general" },
+    { "id": "w03-46", "es": "sucio", "en": "dirty", "ex": "El carro está sucio.", "exEn": "The car is dirty.", "pos": "adjective", "region": "general" },
+    { "id": "w03-47", "es": "fácil", "en": "easy", "ex": "El español no es fácil.", "exEn": "Spanish isn't easy.", "pos": "adjective", "region": "general", "note": "Same for el and la words. Plural: fáciles." },
+    { "id": "w03-48", "es": "difícil", "en": "difficult", "ex": "No es difícil.", "exEn": "It's not difficult.", "pos": "adjective", "region": "general" },
+    { "id": "w03-49", "es": "rojo", "en": "red", "ex": "Tengo un carro rojo.", "exEn": "I have a red car.", "pos": "adjective", "region": "general" },
+    { "id": "w03-50", "es": "azul", "en": "blue", "ex": "La puerta es azul.", "exEn": "The door is blue.", "pos": "adjective", "region": "general", "note": "Same for el and la words. Plural: azules." },
+    { "id": "w03-51", "es": "verde", "en": "green", "ex": "El parque es muy verde.", "exEn": "The park is very green.", "pos": "adjective", "region": "general" },
+    { "id": "w03-52", "es": "blanco", "en": "white", "ex": "Es una casa blanca.", "exEn": "It's a white house.", "pos": "adjective", "region": "general" },
+    { "id": "w03-53", "es": "negro", "en": "black", "ex": "Tienen un perro negro.", "exEn": "They have a black dog.", "pos": "adjective", "region": "general" },
+    { "id": "w03-54", "es": "amarillo", "en": "yellow", "ex": "La cocina es amarilla.", "exEn": "The kitchen is yellow.", "pos": "adjective", "region": "general" },
+    { "id": "w03-55", "es": "¿Cómo es?", "en": "What's he, she or it like?", "ex": "¿Cómo es tu casa?", "exEn": "What's your house like?", "pos": "phrase", "region": "general", "card": "listen", "note": "With ser it asks for a description. ¿Cómo está? asks how someone is today." },
+    { "id": "w03-56", "es": "muy", "en": "very", "ex": "La casa es muy grande.", "exEn": "The house is very big.", "pos": "word", "region": "general" },
+    { "id": "w03-57", "es": "mira", "en": "look (to a friend)", "ex": "Mira, esta es mi casa.", "exEn": "Look, this is my house.", "pos": "phrase", "region": "general" }
+  ],
+
+  "lessons": {
+    "mon": {
+      "type": "presentation",
+      "objective": "Use el, la, un and una correctly, and make describing words match.",
+      "criteria": [
+        "I can tell whether a common noun is el or la",
+        "I can make a noun plural and change its article",
+        "I can put an adjective after a noun with the right ending"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "You've already been doing this",
+            "body": "Three things from the last two weeks were pointing at today's lesson.\n\n- People came in pairs: *el hermano* and *la hermana*, *el vecino* and *la vecina*.\n- “A” had two forms: *un hermano*, but *una hermana*.\n- Words like tired changed their ending: you say *Estoy {cansado|cansada}*.\n\nAll three are the same idea. Every noun in Spanish belongs to one of two groups, and the small words around it change to match. The grammar name for the groups is gender, and the matching is called agreement. Today you learn the system.",
+            "examples": [
+              { "es": "Tengo un hermano y una hermana.", "en": "I have a brother and a sister." },
+              { "es": "Javier está cansado. Carla está cansada.", "en": "Javier is tired. Carla is tired." }
+            ]
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "Tengo ___ hermana.", "options": ["un", "una"], "answer": 1, "say": "Tengo una hermana." },
+          { "kind": "mcq", "q": "Carla está ___.", "options": ["cansado", "cansada"], "answer": 1, "say": "Carla está cansada.", "explain": "Carla is a woman, so the ending is -a." }
+        ],
+        "longer": [
+          {
+            "title": "The idea in English first",
+            "body": "English has a trace of this. You say **he** for a man and **she** for a woman, and a few words come in pairs: actor and actress, waiter and waitress.\n\nSpanish does it for every noun, including things. A table is *la mesa*; a car is *el carro*. There's nothing female about a table. *La* and *el* are just two labels, and every noun carries one.\n\nOnce you know a noun's label, the words around it follow: *un carro*, *una mesa*; *el carro rojo*, *la mesa roja*."
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "gapfill", "prompt": "Mis papás ___ en Inglaterra.", "answers": ["están"], "en": "My parents are in England." },
+        { "kind": "mcq", "q": "How do you say “I'm thirsty”?", "options": ["Estoy sed.", "Tengo sed.", "Soy sed."], "answer": 1, "say": "Tengo sed." },
+        { "kind": "tr-es", "en": "Where are you from? (informal)", "answers": ["¿De dónde eres?", "¿De dónde eres tú?", "¿Tú de dónde eres?"] },
+        { "kind": "gapfill", "prompt": "Doña Lupe ___ mi vecina.", "answers": ["es"], "en": "Doña Lupe is my neighbour." },
+        { "kind": "mcq", "skill": "vocab", "q": "What does *Tengo prisa* mean?", "options": ["I'm in a hurry", "I'm sleepy", "I'm cold"], "answer": 0, "say": "Tengo prisa." }
+      ],
+      "hook": {
+        "title": "Javier's new truck",
+        "setting": "In the car park at work, Javier is standing proudly next to a pickup.",
+        "role": "Tú",
+        "lines": [
+          { "speaker": "Javier", "es": "Mira, tengo una troca nueva.", "en": "Look, I have a new truck." },
+          { "speaker": "Tú", "es": "¡Qué bonita! Es muy grande. ¿Es cara?", "en": "How nice! It's very big. Is it expensive?" },
+          { "speaker": "Javier", "es": "Un poco. Las trocas buenas son caras.", "en": "A bit. Good trucks are expensive." },
+          { "speaker": "Tú", "es": "¿Y tu carro rojo?", "en": "And your red car?" },
+          { "speaker": "Javier", "es": "Es viejo, pero es bueno. Ahora es el carro de Carla.", "en": "It's old, but it's good. Now it's Carla's car." },
+          { "speaker": "Tú", "es": "Mi carro es pequeño y feo, pero no tengo problemas.", "en": "My car is small and ugly, but I don't have any problems." }
+        ]
+      },
+      "notice": {
+        "kind": "notice",
+        "examples": [
+          { "es": "una troca nueva", "en": "a new truck" },
+          { "es": "un carro rojo", "en": "a red car" },
+          { "es": "La troca es cara.", "en": "The truck is expensive." },
+          { "es": "El carro es viejo.", "en": "The car is old." },
+          { "es": "Las trocas buenas son caras.", "en": "Good trucks are expensive." }
+        ],
+        "q": "Look at the describing words: *nueva*, *rojo*, *cara*, *viejo*, *buenas*, *caras*. What decides whether they end in -o, -a or -as?",
+        "options": ["The noun they describe: they copy its ending", "Whether the sentence is positive or negative", "Who is speaking"],
+        "answer": 0,
+        "explain": "*Troca* is a *la* word, so its describing words end in -a. *Carro* is an *el* word, so they end in -o. More than one adds -s."
+      },
+      "teach": [
+        {
+          "title": "Every noun is el or la",
+          "body": "A noun is a word for a person, place or thing. In Spanish every noun has a gender: it is either **masculine** or **feminine**. These are grammar labels. They tell you which form of “the” to use.\n\n- Masculine nouns take *el*. Most end in **-o**.\n- Feminine nouns take *la*. Most end in **-a**.\n\nFor people, it usually follows the person: *el hermano*, *la hermana*. For things, it's simply part of the word. Learn every new noun with its *el* or *la* attached, as one piece.",
+          "table": {
+            "head": ["el (masculine)", "la (feminine)"],
+            "rows": [
+              ["*el carro*, the car", "*la casa*, the house"],
+              ["*el perro*, the dog", "*la mesa*, the table"],
+              ["*el baño*, the bathroom", "*la cocina*, the kitchen"],
+              ["*el hermano*, the brother", "*la hermana*, the sister"]
+            ]
+          },
+          "examples": [
+            { "es": "El carro es de Javier.", "en": "The car is Javier's." },
+            { "es": "La casa es de doña Lupe.", "en": "The house is doña Lupe's." }
+          ],
+          "bridge": { "text": "You already think this way: Bulgarian nouns have gender too, and you never stop to wonder why a table is “she”. Spanish is simpler, with two genders and no neuter. One difference: the Bulgarian article goes on the end of the word, the Spanish one in front.", "bg": "стол (той), маса (тя); масата", "translit": "stol (toy), masa (tya); masata = la mesa" },
+          "hinge": { "kind": "mcq", "q": "A new word: *libro* (book). Which is most likely?", "options": ["el libro", "la libro"], "answer": 0, "explain": "It ends in -o, so it's almost certainly masculine: *el libro*." },
+          "again": "Don't look for a reason why a table is feminine. There isn't one. Treat *el* or *la* as the first syllable of the word. You wouldn't learn half a phone number, so don't learn *mesa* on its own. Learn *la-mesa*. For a word ending in **-o** you haven't met, guess *el*. For one ending in **-a**, guess *la*. You'll be right about nine times in ten."
+        },
+        {
+          "title": "Other endings, and four rebels",
+          "body": "Not every noun ends in -o or -a. Some endings are reliable.\n\n- **-ción, -dad** are feminine: *la información*, *la ciudad*, *la universidad*.\n- **-ma** is often masculine, especially in words English shares: *el problema*, *el sistema*, *el programa*.\n\nNouns ending in **-e** or a consonant can go either way, so these you simply learn with the article: *la calle*, *la gente*, *el parque*, *el árbol*.\n\nAnd four everyday words break the -o / -a rule. They're so common that they're worth memorising now.",
+          "table": {
+            "head": ["Rebel", "Meaning", "You already say"],
+            "rows": [
+              ["*el día*", "the day", "*buenos días* (not buenas)"],
+              ["*el problema*", "the problem", "*No hay problema.*"],
+              ["*el mapa*", "the map", ""],
+              ["*la mano*", "the hand", ""]
+            ]
+          },
+          "examples": [
+            { "es": "{{town}} es una ciudad bonita.", "en": "{{town}} is a pretty town." },
+            { "es": "Tengo un problema.", "en": "I have a problem." },
+            { "es": "Hoy es un día bonito.", "en": "Today is a lovely day." }
+          ],
+          "hinge": { "kind": "mcq", "q": "Which is right?", "options": ["la problema", "el problema"], "answer": 1, "say": "el problema", "explain": "*Problema* ends in -a but is masculine, like many -ma words." },
+          "again": "A way to hold on to *el problema*: you already know the phrase *No hay problema*, and you know *buenos días*. Both show masculine words that happen to end in -a. If *día* were feminine, the greeting would be *buenas días*, and nobody says that."
+        },
+        {
+          "title": "A and some: un, una, unos, unas",
+          "body": "*El* and *la* mean **the**. For **a** or **an**, use *un* with masculine nouns and *una* with feminine ones. These small words are called articles.\n\nTheir plural forms, *unos* and *unas*, mean **some** or **a few**.\n\nOne reminder from week 1: with jobs you leave the article out altogether. *Soy maestro*, not *soy un maestro*.",
+          "table": {
+            "head": ["", "masculine", "feminine"],
+            "rows": [
+              ["the", "*el carro*", "*la casa*"],
+              ["a", "*un carro*", "*una casa*"],
+              ["some", "*unos carros*", "*unas casas*"]
+            ]
+          },
+          "examples": [
+            { "es": "Tengo un carro y una troca.", "en": "I have a car and a truck." },
+            { "es": "Hay una tienda en mi calle.", "en": "There's a shop on my street." },
+            { "es": "Tengo unos amigos en Mission.", "en": "I have some friends in Mission." }
+          ],
+          "hinge": { "kind": "mcq", "q": "Hay ___ parque en mi calle. (*el parque*)", "options": ["un", "una"], "answer": 0, "say": "Hay un parque en mi calle.", "explain": "*Parque* is an *el* word, so “a park” is *un parque*." },
+          "again": "*Un* and *una* are tied to *el* and *la*. If you know one, you know the other.\n\n- *el* → *un*: el parque, un parque\n- *la* → *una*: la tienda, una tienda\n\nThat's one more reason to learn each noun with its article: *el parque* tells you everything."
+        },
+        {
+          "title": "More than one: plurals",
+          "body": "Singular means one; plural means more than one. Making a plural is close to English.\n\n- Ends in a vowel: add **-s**. *casa* → *casas*, *carro* → *carros*.\n- Ends in a consonant: add **-es**. *ciudad* → *ciudades*, *árbol* → *árboles*, *mujer* → *mujeres*.\n\nThe articles change too: *el* → *los*, *la* → *las*.\n\nA mixed group takes the masculine form. *Los hijos* can be sons, or sons and daughters. *Los papás* is mum and dad together.",
+          "table": {
+            "head": ["One", "More than one"],
+            "rows": [
+              ["*el carro*", "*los carros*"],
+              ["*la casa*", "*las casas*"],
+              ["*el árbol*", "*los árboles*"],
+              ["*la ciudad*", "*las ciudades*"]
+            ]
+          },
+          "examples": [
+            { "es": "Los niños están en la escuela.", "en": "The children are at school." },
+            { "es": "Las casas aquí son grandes.", "en": "The houses here are big." },
+            { "es": "Hay dos árboles en el patio.", "en": "There are two trees in the yard." }
+          ],
+          "hinge": { "kind": "mcq", "q": "What is the plural of *la mujer* (the woman)?", "options": ["las mujers", "las mujeres", "los mujeres"], "answer": 1, "say": "las mujeres", "explain": "It ends in a consonant, so add -es. It's a *la* word, so the article is *las*." },
+          "again": "Say the word and listen to its last sound. If your mouth ends open on a vowel (*casa*, *carro*, *calle*), an **s** slides straight on. If it ends closed on a consonant (*mujer*, *ciudad*, *árbol*), Spanish needs a vowel to carry the s, so it adds **-es**: *mujer-es*."
+        },
+        {
+          "title": "Describing words match the noun",
+          "body": "An adjective is a describing word: red, big, new. In Spanish it does two things English doesn't.\n\n**It comes after the noun.** A red car is *un carro rojo*, “a car red”.\n\n**It copies the noun's gender and number.** This matching is called agreement.\n\nAdjectives ending in **-o** have four forms. Adjectives ending in **-e** or a consonant only change for the plural.",
+          "table": {
+            "head": ["", "rojo (red)", "grande (big)", "azul (blue)"],
+            "rows": [
+              ["el carro", "*rojo*", "*grande*", "*azul*"],
+              ["la casa", "*roja*", "*grande*", "*azul*"],
+              ["los carros", "*rojos*", "*grandes*", "*azules*"],
+              ["las casas", "*rojas*", "*grandes*", "*azules*"]
+            ]
+          },
+          "examples": [
+            { "es": "Tengo un carro blanco.", "en": "I have a white car." },
+            { "es": "Es una casa blanca.", "en": "It's a white house." },
+            { "es": "Los tacos son baratos.", "en": "The tacos are cheap." },
+            { "es": "Las trocas nuevas son caras.", "en": "New trucks are expensive." },
+            { "es": "La puerta es azul.", "en": "The door is blue." }
+          ],
+          "bridge": { "text": "Bulgarian adjectives agree in exactly this way, so the idea is already yours. The difference is position: Bulgarian puts the adjective before the noun, Spanish puts it after.", "bg": "нов дом, нова къща, нови къщи", "translit": "nov dom, nova kashta, novi kashti = una casa nueva, casas nuevas" },
+          "hinge": { "kind": "mcq", "q": "Javier tiene una troca ___. (red)", "options": ["rojo", "roja", "rojas"], "answer": 1, "say": "Javier tiene una troca roja.", "explain": "*Troca* is feminine and there's one of them, so *roja*." },
+          "again": "Think of the adjective as an echo of the noun. The noun says its ending, and the adjective repeats it.\n\n- *carr**o** roj**o***\n- *cas**a** roj**a***\n- *carr**os** roj**os***\n- *cas**as** roj**as***\n\nWhen the adjective ends in -e or a consonant there's no -o to swap, so it only echoes the plural: *casa grande*, *casas grandes*."
+        },
+        {
+          "title": "Describing people, and hay",
+          "body": "To say what someone is like, use *ser* + an adjective that agrees with the person. The question is *¿Cómo es?*\n\n- *Mi tío es alto.* My uncle is tall.\n- *Mi tía es baja.* My aunt is short.\n- *Mis primas son simpáticas.* My cousins are nice.\n\nKeep last week's difference in mind. *Ser* describes what someone is like in general. *Estar* describes how they are today: *Mi tía es simpática, pero hoy está cansada.*\n\nOne more tool for describing places: *hay* means **there is** or **there are**. It never changes.",
+          "examples": [
+            { "es": "¿Cómo es tu vecina?", "en": "What's your neighbour like?" },
+            { "es": "Es muy amable y trabajadora.", "en": "She's very kind and hard-working." },
+            { "es": "Mis vecinos son simpáticos.", "en": "My neighbours are nice." },
+            { "es": "Hay un parque en mi calle.", "en": "There's a park on my street." },
+            { "es": "Hay dos baños.", "en": "There are two bathrooms." },
+            { "es": "No hay problema.", "en": "There's no problem." }
+          ],
+          "hinge": { "kind": "mcq", "q": "Mis vecinas son muy ___. (nice)", "options": ["simpático", "simpáticas", "simpáticos"], "answer": 1, "say": "Mis vecinas son muy simpáticas.", "explain": "*Vecinas* is feminine and plural, so the adjective is too." },
+          "again": "Go in two steps. First, who are you describing? *Mis vecinas*: women, more than one. Second, give the adjective the same two features: feminine (**-a**) and plural (**-s**) → *simpáticas*.\n\nIf it were one male neighbour: *Mi vecino es simpático.* A mixed group takes the masculine plural: *Mis vecinos son simpáticos.*"
+        }
+      ],
+      "mistakes": [
+        { "wrong": "Tengo un rojo carro.", "right": "Tengo un carro rojo.", "why": "English puts the describing word first. Spanish puts it after the noun." },
+        { "wrong": "Es una casa blanco.", "right": "Es una casa blanca.", "why": "*Casa* is feminine, so the adjective must end in -a too." },
+        { "wrong": "Tengo una problema.", "right": "Tengo un problema.", "why": "*Problema* is masculine even though it ends in -a." },
+        { "wrong": "Los carro son nuevo.", "right": "Los carros son nuevos.", "why": "Plural shows on every word: the article, the noun and the adjective." },
+        { "wrong": "La gente son simpáticas.", "right": "La gente es simpática.", "why": "*La gente* is one group, so everything stays singular." }
+      ],
+      "guided": [
+        { "kind": "mcq", "q": "___ cocina es nueva.", "options": ["El", "La"], "answer": 1, "say": "La cocina es nueva." },
+        { "kind": "mcq", "q": "Tengo ___ perro negro.", "options": ["un", "una"], "answer": 0, "say": "Tengo un perro negro." },
+        { "kind": "mcq", "q": "Mi casa es ___.", "options": ["pequeño", "pequeña", "pequeños"], "answer": 1, "say": "Mi casa es pequeña." },
+        { "kind": "mcq", "q": "Los tacos son ___.", "options": ["barato", "baratas", "baratos"], "answer": 2, "say": "Los tacos son baratos." },
+        { "kind": "gapfill", "prompt": "___ niños están en el patio. (the)", "answers": ["Los"], "en": "The children are in the yard." },
+        { "kind": "gapfill", "prompt": "Hay dos ___ en mi calle. (parque)", "answers": ["parques"], "en": "There are two parks on my street." },
+        { "kind": "gapfill", "prompt": "Mi vecina es muy ___. (simpático)", "answers": ["simpática"], "en": "My neighbour is very nice." },
+        { "kind": "builder", "en": "I have a white car.", "answer": "Tengo un carro blanco", "extra": ["blanca"] },
+        { "kind": "builder", "en": "The houses are big.", "answer": "Las casas son grandes", "extra": ["grande"] },
+        { "kind": "tr-es", "en": "It's a new truck.", "answers": ["Es una troca nueva.", "Es una camioneta nueva."] }
+      ],
+      "pronunciation": {
+        "title": "Pronunciation focus: the last vowel does the work",
+        "body": "In English the ends of words fade. In Spanish the last vowel carries the grammar, so it has to be as clear as the first.\n\n*Amigo* and *amiga* differ only in the final sound. If it blurs into “uh”, nobody can tell which you meant.\n\nSay each pair slowly, landing firmly on the last vowel. Then add the plural **s** and keep the vowel just as clear: *amigos*, *amigas*.",
+        "examples": [
+          { "es": "amigo, amiga", "en": "friend (man), friend (woman)" },
+          { "es": "niño, niña", "en": "boy, girl" },
+          { "es": "rojo, roja", "en": "red" },
+          { "es": "cansado, cansada", "en": "tired" },
+          { "es": "los carros rojos", "en": "the red cars" },
+          { "es": "las casas blancas", "en": "the white houses" }
+        ],
+        "bridge": { "text": "Bulgarian weakens unstressed о and а, so they drift towards у and ъ. Resist that habit in Spanish: a final -o must stay a clear o, and a final -a a clear a." }
+      },
+      "exit": [
+        { "kind": "mcq", "q": "___ ciudad es bonita.", "options": ["El", "La"], "answer": 1, "say": "La ciudad es bonita.", "explain": "Words ending in -dad are feminine." },
+        { "kind": "gapfill", "prompt": "Tengo dos ___. (hermana)", "answers": ["hermanas"], "en": "I have two sisters." },
+        { "kind": "mcq", "q": "Which is right for “a black dog”?", "options": ["un negro perro", "un perro negro", "un perro negra"], "answer": 1, "say": "un perro negro" }
+      ],
+      "homework": "Name five things you can see right now, each with *el* or *la*: *la mesa, el celular, la puerta…* If you don't know a word, look it up and save it with the + button, article included."
+    },
+
+    "tue": {
+      "type": "input",
+      "objective": "Follow descriptions of people at a family gathering, and describe people yourself.",
+      "criteria": [
+        "I can work out who is who from a description",
+        "I can hear whether an adjective describes a man, a woman or a group",
+        "I can say my part of the conversation aloud"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "Yesterday in one screen",
+            "body": "Every noun has a gender: masculine (*el*, *un*) or feminine (*la*, *una*). Most -o nouns are masculine, most -a nouns feminine.\n\nPlural: add **-s** after a vowel, **-es** after a consonant. *El* → *los*, *la* → *las*.\n\nAn adjective comes after its noun and agrees with it: *un carro rojo*, *una casa roja*, *dos carros rojos*.\n\n*Hay* means there is or there are.",
+            "examples": [
+              { "es": "El perro negro es viejo.", "en": "The black dog is old." },
+              { "es": "Las muchachas son jóvenes.", "en": "The girls are young." },
+              { "es": "Hay mucha gente.", "en": "There are a lot of people." }
+            ]
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "La casa es ___.", "options": ["bonito", "bonita"], "answer": 1, "say": "La casa es bonita." },
+          { "kind": "gapfill", "prompt": "Tengo dos ___. (carro)", "answers": ["carros"], "en": "I have two cars." }
+        ],
+        "longer": [
+          {
+            "title": "Agreement, step by step",
+            "body": "Take *the tall man* and *the tall women*.\n\n1. Find the noun and its article: *el hombre*; *las mujeres*.\n2. Put the adjective after it: *el hombre alto*; *las mujeres alt…*\n3. Give the adjective the noun's gender: *alto* stays for *hombre*; it becomes *alta* for a woman.\n4. Give it the noun's number: more than one adds **-s** → *altas*.\n\n*El hombre alto. Las mujeres altas.*\n\nWith *ser* in between, nothing changes: *El hombre es alto. Las mujeres son altas.*"
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "mcq", "q": "Tengo ___ problema.", "options": ["un", "una"], "answer": 0, "say": "Tengo un problema.", "explain": "*El problema*: masculine, despite the -a." },
+        { "kind": "gapfill", "prompt": "Las trocas nuevas son ___. (caro)", "answers": ["caras"], "en": "New trucks are expensive." },
+        { "kind": "tr-es", "en": "I'm very hungry.", "answers": ["Tengo mucha hambre.", "Yo tengo mucha hambre."] },
+        { "kind": "mcq", "q": "Carla ___ en el trabajo.", "options": ["es", "está", "tiene"], "answer": 1, "say": "Carla está en el trabajo." },
+        { "kind": "builder", "en": "What's your name? (formal)", "answer": "¿Cómo se llama usted?", "extra": ["llamas"] }
+      ],
+      "preteach": [
+        { "es": "la carne asada", "en": "grilled meat; also the get-together where it's cooked" },
+        { "es": "Esta es la casa de mis tíos.", "en": "This is my aunt and uncle's house." },
+        { "es": "enorme", "en": "huge" },
+        { "es": "mucha gente", "en": "a lot of people" },
+        { "es": "las primas", "en": "cousins (women)" },
+        { "es": "caliente", "en": "hot (to the touch)", "note": "For food and things. A person who feels hot says Tengo calor." },
+        { "es": "las tortillas", "en": "tortillas" }
+      ],
+      "dialogue": {
+        "title": "La carne asada",
+        "setting": "Saturday afternoon. Javier has brought you to a family cookout at his aunt and uncle's house in Pharr.",
+        "role": "Tú",
+        "lines": [
+          { "speaker": "Javier", "es": "Mira, {{name}}. Esta es la casa de mis tíos.", "en": "Look, {{name}}. This is my aunt and uncle's house." },
+          { "speaker": "Tú", "es": "¡Qué bonita! Es muy grande, y el patio es enorme.", "en": "How nice! It's very big, and the yard is huge." },
+          { "speaker": "Javier", "es": "Sí. Hoy hay mucha gente.", "en": "Yes. There are a lot of people today." },
+          { "speaker": "Tú", "es": "¿Quién es el señor alto?", "en": "Who's the tall man?" },
+          { "speaker": "Javier", "es": "Es mi tío Beto. Es muy simpático. La señora baja es mi tía Elena.", "en": "That's my uncle Beto. He's very nice. The short lady is my aunt Elena." },
+          { "speaker": "Tú", "es": "¿Y las muchachas?", "en": "And the young women?" },
+          { "speaker": "Javier", "es": "Son mis primas, Dani y Vale. Son jóvenes, pero son muy trabajadoras.", "en": "They're my cousins, Dani and Vale. They're young, but they're very hard-working." },
+          { "speaker": "Tú", "es": "¿Los niños pequeños son tus hijos?", "en": "Are the little children yours?" },
+          { "speaker": "Javier", "es": "Sí, son Sofi y Mateo. Hoy están muy contentos.", "en": "Yes, that's Sofi and Mateo. They're very happy today." },
+          { "speaker": "Tú", "es": "¿Y el perro negro?", "en": "And the black dog?" },
+          { "speaker": "Javier", "es": "Es Canelo. Es viejo y tranquilo. No es malo.", "en": "That's Canelo. He's old and calm. He's not a bad dog." },
+          { "speaker": "Beto", "es": "¡{Bienvenido|Bienvenida}! ¿Tienes hambre? La carne está lista y las tortillas están calientes.", "en": "Welcome! Are you hungry? The meat is ready and the tortillas are hot." },
+          { "speaker": "Tú", "es": "Muchas gracias, don Beto. Tengo mucha hambre.", "en": "Thank you very much, don Beto. I'm very hungry." }
+        ]
+      },
+      "gist": [
+        { "kind": "mcq", "skill": "listening", "q": "Where are you?", "options": ["At a family cookout", "At a restaurant", "At work"], "answer": 0 },
+        { "kind": "mcq", "skill": "listening", "q": "What is Javier mostly doing?", "options": ["Ordering food", "Telling you who everyone is", "Describing his truck"], "answer": 1 }
+      ],
+      "detail": [
+        { "kind": "mcq", "skill": "listening", "q": "Javier's uncle Beto is tall.", "options": ["True", "False", "Not mentioned"], "answer": 0, "say": "¿Quién es el señor alto? Es mi tío Beto." },
+        { "kind": "mcq", "skill": "listening", "q": "Aunt Elena is tall too.", "options": ["True", "False", "Not mentioned"], "answer": 1, "say": "La señora baja es mi tía Elena.", "explain": "She is *baja*: short." },
+        { "kind": "mcq", "skill": "listening", "q": "Dani and Vale are Javier's sisters.", "options": ["True", "False", "Not mentioned"], "answer": 1, "say": "Son mis primas, Dani y Vale.", "explain": "They're his cousins." },
+        { "kind": "mcq", "skill": "listening", "q": "The dog is young.", "options": ["True", "False", "Not mentioned"], "answer": 1, "say": "Es viejo y tranquilo.", "explain": "Canelo is old and calm." },
+        { "kind": "mcq", "skill": "listening", "q": "Aunt Elena is a teacher.", "options": ["True", "False", "Not mentioned"], "answer": 2, "explain": "Her job doesn't come up." }
+      ],
+      "find": [
+        { "kind": "tr-es", "en": "Find the Spanish in the conversation for: “Who's the tall man?”", "answers": ["¿Quién es el señor alto?"] },
+        { "kind": "tr-es", "en": "Find the Spanish for: “There are a lot of people today.”", "answers": ["Hoy hay mucha gente.", "Hay mucha gente hoy.", "Sí. Hoy hay mucha gente."] },
+        { "kind": "tr-es", "en": "Find the Spanish for: “He's old and calm.”", "answers": ["Es viejo y tranquilo."] },
+        { "kind": "tr-es", "en": "Find the Spanish for: “The tortillas are hot.”", "answers": ["Las tortillas están calientes."] }
+      ],
+      "reading": {
+        "title": "Se renta casa",
+        "es": "SE RENTA CASA BONITA EN MISSION\n\nCasa limpia y tranquila en una calle bonita. Tiene tres cuartos grandes, dos baños, una cocina nueva y una sala pequeña. El patio es grande y tiene dos árboles viejos.\n\nHay un parque y una escuela buena en la calle. La casa no es cara. No hay problema con perros pequeños.",
+        "en": "PRETTY HOUSE FOR RENT IN MISSION\n\nClean, quiet house on a nice street. It has three big bedrooms, two bathrooms, a new kitchen and a small living room. The yard is big and has two old trees.\n\nThere's a park and a good school on the street. The house isn't expensive. Small dogs are no problem.",
+        "glosses": [
+          { "es": "se renta", "en": "for rent" },
+          { "es": "con", "en": "with" }
+        ],
+        "questions": [
+          { "kind": "mcq", "q": "How many bedrooms does the house have?", "options": ["Two", "Three", "Four"], "answer": 1, "say": "Tiene tres cuartos grandes." },
+          { "kind": "mcq", "q": "Which room is small?", "options": ["The kitchen", "The living room", "The bathroom"], "answer": 1, "say": "una sala pequeña" },
+          { "kind": "mcq", "q": "What is on the same street?", "options": ["A park and a school", "A shop and a taquería", "Nothing"], "answer": 0, "say": "Hay un parque y una escuela buena en la calle." },
+          { "kind": "mcq", "q": "Why is it *una cocina nueva* but *dos árboles viejos*?", "options": ["Cocina is feminine and singular; árboles is masculine and plural", "Kitchens are always nueva", "It's a printing mistake"], "answer": 0 }
+        ]
+      },
+      "culture": {
+        "title": "Valley Spanish: troca, parquear, lonche",
+        "body": "Spanish along the border has soaked up English for generations, and the result has its own everyday vocabulary. You'll hear these constantly, from people who speak excellent Spanish:\n\n- *la troca*: a pickup truck (elsewhere *la camioneta*)\n- *parquear*: to park (elsewhere *estacionar*)\n- *el lonche*: lunch, or a packed lunch\n- *la yarda*: the yard (elsewhere *el patio* or *el jardín*)\n- *la pulga*: the flea market\n- *wachar*: to look or watch (elsewhere *mirar*)\n\nNone of this is “bad Spanish”. It's how a bilingual region talks, and using a word like *troca* will make you sound at home here.\n\nTwo things are worth knowing. These words are informal, so with someone from Monterrey or Mexico City the standard word is safer. And people here often switch languages mid-sentence. If you follow the Spanish half and the English half, you've understood."
+      },
+      "exit": [
+        { "kind": "listen", "audio": "La señora baja es mi tía Elena.", "q": "What does Javier say about his aunt?", "options": ["She's tall", "She's short", "She's young"], "answer": 1 },
+        { "kind": "gapfill", "prompt": "Mis primas son muy ___. (trabajador)", "answers": ["trabajadoras"], "en": "My cousins are very hard-working." },
+        { "kind": "mcq", "skill": "vocab", "q": "*Hay mucha gente* means…", "options": ["There are a lot of people", "The people are nice", "He has a lot of people"], "answer": 0, "say": "Hay mucha gente." }
+      ],
+      "homework": "Describe three people you know, one sentence each, out loud: *Mi vecino es alto. Mi hermana es muy trabajadora. Mis compañeros de trabajo son simpáticos.*"
+    },
+
+    "wed": {
+      "type": "practice",
+      "objective": "Get el and la, plurals and adjective endings right without stopping to think.",
+      "criteria": [
+        "I can choose el, la, un or una for the nouns I've learned",
+        "I can make nouns and adjectives plural",
+        "I can spot and fix a describing word that doesn't match"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "Before you practise",
+            "body": "Run three checks on every noun phrase.\n\n1. **Gender.** Is the noun *el* or *la*? (-o usually *el*, -a usually *la*; -ción and -dad are *la*; remember *el día*, *el problema*, *la mano*.)\n2. **Number.** One or more? More than one adds **-s** or **-es**, and the article becomes *los* or *las*.\n3. **Agreement.** The adjective goes after the noun and copies both.\n\nAdjectives ending in -e or a consonant (*grande*, *verde*, *azul*, *joven*, *fácil*) don't change for gender, only for plural.",
+            "table": {
+              "head": ["", "one", "more than one"],
+              "rows": [
+                ["masculine", "*el carro nuevo*", "*los carros nuevos*"],
+                ["feminine", "*la casa nueva*", "*las casas nuevas*"],
+                ["-e / consonant", "*el carro azul*", "*los carros azules*"]
+              ]
+            }
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "Las ventanas son ___.", "options": ["grande", "grandes", "grandas"], "answer": 1, "say": "Las ventanas son grandes.", "explain": "*Grande* has no feminine form. It only adds -s for the plural." },
+          { "kind": "mcq", "q": "___ mano", "options": ["el", "la"], "answer": 1, "say": "la mano", "explain": "One of the rebels: it ends in -o but is feminine." }
+        ],
+        "longer": [
+          {
+            "title": "Which adjectives change, and how much",
+            "body": "Sort adjectives by their last letter.\n\n- **Ends in -o** (*rojo, alto, nuevo, bonito*): four forms. *rojo, roja, rojos, rojas.*\n- **Ends in -e** (*grande, verde, amable*): two forms. *grande, grandes.*\n- **Ends in a consonant** (*azul, joven, fácil*): two forms, adding -es. *azul, azules; joven, jóvenes; fácil, fáciles.*\n\nOne exception you've met: *trabajador* adds an -a for a woman. *Javier es trabajador. Carla es trabajadora.*",
+            "examples": [
+              { "es": "Los carros son azules.", "en": "The cars are blue." },
+              { "es": "Mis hijos son jóvenes.", "en": "My children are young." },
+              { "es": "Carla es trabajadora.", "en": "Carla is hard-working." }
+            ]
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "tr-en", "es": "¿Quién es la señora baja?", "model": "Who's the short lady?" },
+        { "kind": "gapfill", "prompt": "Hoy ___ mucha gente.", "answers": ["hay"], "en": "There are a lot of people today." },
+        { "kind": "mcq", "q": "Sofi ___ ocho años.", "options": ["es", "está", "tiene"], "answer": 2, "say": "Sofi tiene ocho años." },
+        { "kind": "listen", "audio": "Estoy en casa con mis papás.", "q": "Where is the speaker?", "options": ["At work", "At home", "At school"], "answer": 1 },
+        { "kind": "fix", "wrong": "Soy no de aquí.", "answers": ["No soy de aquí.", "Yo no soy de aquí."], "en": "I'm not from here.", "explain": "*No* goes before the verb." }
+      ],
+      "items": [
+        { "kind": "mcq", "q": "___ puerta es azul.", "options": ["El", "La"], "answer": 1, "say": "La puerta es azul." },
+        { "kind": "mcq", "q": "___ parque es grande.", "options": ["El", "La"], "answer": 0, "say": "El parque es grande." },
+        { "kind": "mcq", "q": "Hoy es ___ día bonito.", "options": ["un", "una"], "answer": 0, "say": "Hoy es un día bonito.", "explain": "*El día* is masculine." },
+        { "kind": "mcq", "q": "Hay ___ tienda en mi calle.", "options": ["un", "una"], "answer": 1, "say": "Hay una tienda en mi calle." },
+        { "kind": "mcq", "q": "Tengo una mesa ___.", "options": ["blanco", "blanca", "blancos"], "answer": 1, "say": "Tengo una mesa blanca." },
+        { "kind": "mcq", "q": "Los árboles son ___.", "options": ["verdes", "verde", "verdas"], "answer": 0, "say": "Los árboles son verdes." },
+        { "kind": "mcq", "q": "La gente aquí ___ muy amable.", "options": ["son", "es", "están"], "answer": 1, "say": "La gente aquí es muy amable.", "explain": "*La gente* is singular." },
+        { "kind": "match", "pairs": [["grande", "big"], ["pequeño", "small"], ["nuevo", "new"], ["viejo", "old"], ["caro", "expensive"], ["barato", "cheap"]] },
+        { "kind": "match", "pairs": [["rojo", "red"], ["azul", "blue"], ["verde", "green"], ["blanco", "white"], ["negro", "black"], ["amarillo", "yellow"]] },
+        { "kind": "grid", "title": "rojo (red): make it match each noun", "rows": [["el carro", "rojo"], ["la casa", "roja"], ["los carros", "rojos"], ["las casas", "rojas"]] },
+        { "kind": "grid", "title": "Make each one plural, with its article", "rows": [["el perro", "los perros"], ["la silla", "las sillas"], ["el árbol", "los árboles"], ["la ciudad", "las ciudades"], ["la mujer", "las mujeres"]] },
+        { "kind": "gapfill", "prompt": "Mi calle es muy ___. (tranquilo)", "answers": ["tranquila"], "en": "My street is very quiet." },
+        { "kind": "gapfill", "prompt": "Tengo dos perros ___. (negro)", "answers": ["negros"], "en": "I have two black dogs." },
+        { "kind": "gapfill", "prompt": "Las sillas son ___. (nuevo)", "answers": ["nuevas"], "en": "The chairs are new." },
+        { "kind": "gapfill", "prompt": "El baño es ___. (pequeño)", "answers": ["pequeño"], "en": "The bathroom is small." },
+        { "kind": "gapfill", "prompt": "Mis vecinos son muy ___. (amable)", "answers": ["amables"], "en": "My neighbours are very kind." },
+        { "kind": "gapfill", "prompt": "___ ventanas están limpias. (the)", "answers": ["Las"], "en": "The windows are clean." },
+        { "kind": "gapfill", "prompt": "Tengo ___ amigas en Edinburg. (some)", "answers": ["unas"], "en": "I have some friends in Edinburg.", "explain": "*Amigas* is feminine and plural, so “some” is *unas*." },
+        { "kind": "gapfill", "prompt": "Mi hermana es ___ y muy simpática. (alto)", "answers": ["alta"], "en": "My sister is tall and very nice." },
+        { "kind": "builder", "en": "The kitchen is small, but it's new.", "answer": "La cocina es pequeña, pero es nueva", "extra": ["nuevo"] },
+        { "kind": "builder", "en": "There are two parks in the city.", "answer": "Hay dos parques en la ciudad", "extra": ["el"] },
+        { "kind": "builder", "en": "My neighbours have a big white dog.", "answer": "Mis vecinos tienen un perro blanco grande", "alts": ["Mis vecinos tienen un perro grande blanco", "Mis vecinos tienen un perro grande y blanco"] },
+        { "kind": "builder", "en": "The young women are my cousins.", "answer": "Las muchachas son mis primas", "extra": ["Los"] },
+        { "kind": "dictation", "es": "Tengo una casa pequeña y un carro viejo.", "en": "I have a small house and an old car." },
+        { "kind": "fix", "wrong": "Tengo una troca rojo.", "answers": ["Tengo una troca roja."], "en": "I have a red truck.", "explain": "*Troca* is feminine: *roja*." },
+        { "kind": "fix", "wrong": "Es un blanco carro.", "answers": ["Es un carro blanco."], "en": "It's a white car.", "explain": "The adjective goes after the noun." },
+        { "kind": "fix", "wrong": "Los niño están contentos.", "answers": ["Los niños están contentos."], "en": "The children are happy.", "explain": "The noun needs its plural -s too." },
+        { "kind": "fix", "wrong": "La problema es grande.", "answers": ["El problema es grande."], "en": "The problem is big.", "explain": "*Problema* is masculine." },
+        { "kind": "tr-es", "en": "My house is small.", "answers": ["Mi casa es pequeña.", "Mi casa es chica."] },
+        { "kind": "tr-es", "en": "The tacos are cheap.", "answers": ["Los tacos son baratos."] },
+        { "kind": "tr-es", "en": "There's a park on my street.", "answers": ["Hay un parque en mi calle.", "En mi calle hay un parque."] },
+        { "kind": "tr-en", "es": "Mis compañeros de trabajo son jóvenes y simpáticos.", "model": "My coworkers are young and nice." },
+        { "kind": "tr-en", "es": "La casa tiene tres cuartos y un patio grande.", "model": "The house has three bedrooms and a big yard." }
+      ],
+      "exit": [
+        { "kind": "gapfill", "prompt": "Las tortillas están ___. (caliente)", "answers": ["calientes"], "en": "The tortillas are hot." },
+        { "kind": "fix", "wrong": "Mi vecina es muy simpático.", "answers": ["Mi vecina es muy simpática."], "en": "My neighbour is very nice.", "explain": "*Vecina* is a woman: *simpática*." },
+        { "kind": "tr-es", "en": "I have a black dog.", "answers": ["Tengo un perro negro.", "Yo tengo un perro negro."] }
+      ],
+      "homework": "Walk through your home and describe one thing in each room aloud: *La cocina es pequeña. El baño es blanco. La sala tiene dos ventanas.* Save any word you had to look up."
+    },
+
+    "thu": {
+      "type": "production",
+      "objective": "Describe your home and the people around you, in speech and in writing.",
+      "criteria": [
+        "I can answer five questions about my home, street and neighbours",
+        "I can describe a scene in at least five sentences",
+        "I can write a short description of my home"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "Your describing kit",
+            "body": "Two questions sound alike and mean different things.\n\n- *¿Cómo es?* What is it like? Answer with *ser*: *Es grande.*\n- *¿Cómo está?* How is it, or how is she, today? Answer with *estar*: *Está limpia. Está cansada.*\n\nUseful frames for today:",
+            "examples": [
+              { "es": "Mi casa es pequeña y blanca.", "en": "My house is small and white." },
+              { "es": "Tiene dos cuartos y un baño.", "en": "It has two bedrooms and a bathroom." },
+              { "es": "Hay un parque en mi calle.", "en": "There's a park on my street." },
+              { "es": "Mi calle es tranquila.", "en": "My street is quiet." },
+              { "es": "Mis vecinos son simpáticos.", "en": "My neighbours are nice." },
+              { "es": "Mi carro es viejo, pero es bueno.", "en": "My car is old, but it's good." }
+            ]
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "*¿Cómo es tu casa?* asks…", "options": ["what your house is like", "where your house is", "how your house is feeling"], "answer": 0, "say": "¿Cómo es tu casa?" },
+          { "kind": "gapfill", "prompt": "Mi casa ___ dos baños.", "answers": ["tiene"], "en": "My house has two bathrooms." }
+        ],
+        "longer": [
+          {
+            "title": "Building a description",
+            "body": "A description that sounds fluent moves from big to small, one short sentence at a time.\n\n1. What it is: *Tengo una casa pequeña en {{town}}.*\n2. What it's like: *Es blanca y vieja, pero es bonita.*\n3. What it has: *Tiene dos cuartos, un baño y una cocina.*\n4. What's around it: *Hay un parque en la calle.*\n5. An opinion: *Es muy tranquila.*\n\nJoin pairs with *y* or *pero*, and use *muy* and *un poco* to add shading: *La cocina es un poco pequeña.*"
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "gapfill", "prompt": "Las muchachas son mis ___. (prima)", "answers": ["primas"], "en": "The young women are my cousins." },
+        { "kind": "mcq", "q": "Canelo es ___ y tranquilo.", "options": ["viejo", "vieja", "viejos"], "answer": 0, "say": "Canelo es viejo y tranquilo." },
+        { "kind": "tr-es", "en": "My parents are in England.", "answers": ["Mis papás están en Inglaterra.", "Mis padres están en Inglaterra."] },
+        { "kind": "dictation", "es": "Hay un parque en mi calle.", "en": "There's a park on my street." },
+        { "kind": "mcq", "q": "Which greeting shows that *día* is masculine?", "options": ["Buenos días", "Buenas tardes", "Buenas noches"], "answer": 0, "say": "Buenos días." }
+      ],
+      "speaking": [
+        { "kind": "speak", "prompt": "Question 1 of 5. Two or three sentences.", "es": "¿Cómo es tu casa?", "model": "Mi casa es pequeña y blanca. Tiene dos cuartos y una cocina nueva.", "modelEn": "My house is small and white. It has two bedrooms and a new kitchen. (Describe your own.)" },
+        { "kind": "speak", "prompt": "Question 2 of 5.", "es": "¿Tienes carro? ¿Cómo es?", "model": "Sí, tengo un carro azul. Es viejo, pero es bueno.", "modelEn": "Yes, I have a blue car. It's old, but it's good." },
+        { "kind": "speak", "prompt": "Question 3 of 5.", "es": "¿Cómo es tu calle?", "model": "Mi calle es tranquila. Hay un parque y muchos árboles.", "modelEn": "My street is quiet. There's a park and lots of trees." },
+        { "kind": "speak", "prompt": "Question 4 of 5.", "es": "¿Cómo son tus vecinos?", "model": "Mis vecinos son muy simpáticos. Doña Lupe es baja y muy amable.", "modelEn": "My neighbours are very nice. Doña Lupe is short and very kind." },
+        { "kind": "speak", "prompt": "Question 5 of 5.", "es": "¿Cómo son tus compañeros de trabajo?", "model": "Son jóvenes y trabajadores. Javier es alto y muy simpático.", "modelEn": "They're young and hard-working. Javier is tall and very nice." },
+        { "kind": "speak", "prompt": "Describe this scene in at least five sentences:\n\n- a small white house with a blue door\n- a big old tree in the yard\n- a new red pickup in the street\n- two young children, happy\n- an old black dog, calm", "model": "Hay una casa pequeña y blanca. La puerta es azul. En el patio hay un árbol grande y viejo. En la calle hay una troca roja. Es nueva. Hay dos niños pequeños. Están contentos. También hay un perro negro. Es viejo y tranquilo.", "modelEn": "There's a small white house. The door is blue. In the yard there's a big old tree. In the street there's a red truck. It's new. There are two small children. They're happy. There's also a black dog. He's old and calm." },
+        { "kind": "speak", "prompt": "Monologue. Describe where you live for up to a minute: your home, the rooms, your street, and one neighbour. You have 60 seconds to plan. No writing.", "plan": 60, "model": "Ahora vivo en {{town}}. Tengo una casa pequeña. Es vieja, pero es bonita. Tiene dos cuartos, un baño y una cocina blanca. El patio es grande y tiene un árbol. Mi calle es muy tranquila. Hay un parque y una tienda. Mis vecinos son simpáticos. Doña Lupe es mi vecina. Es baja, muy amable y muy trabajadora.", "modelEn": "Now I live in {{town}}. I have a small house. It's old, but it's pretty. It has two bedrooms, a bathroom and a white kitchen. The yard is big and has a tree. My street is very quiet. There's a park and a shop. My neighbours are nice. Doña Lupe is my neighbour. She's short, very kind and very hard-working. (An example only. Describe your real home.)" }
+      ],
+      "writing": {
+        "kind": "writing",
+        "task": "Your landlord wants to rent out your home after you, and asks you to write the advert. Describe it in Spanish: what kind of home it is, the rooms, the yard or street, and what's nearby. Use the *Se renta casa* advert from Tuesday as a guide, but describe your real home.",
+        "checklist": [
+          "Every noun has the right el, la, un or una",
+          "Every adjective comes after its noun",
+          "Adjective endings match (casa bonita, cuartos grandes)",
+          "I used hay at least once",
+          "I used tiene for what the home has"
+        ],
+        "model": "SE RENTA CASA EN {{town}}. Es una casa pequeña y bonita en una calle tranquila. Tiene dos cuartos, un baño limpio y una cocina nueva. La sala es grande y tiene dos ventanas. El patio es pequeño, pero hay un árbol viejo muy bonito. En la calle hay un parque y una tienda. Los vecinos son muy amables. La casa no es cara.",
+        "modelEn": "HOUSE FOR RENT IN {{town}}. It's a small, pretty house on a quiet street. It has two bedrooms, a clean bathroom and a new kitchen. The living room is big and has two windows. The yard is small, but there's a lovely old tree. On the street there's a park and a shop. The neighbours are very kind. The house isn't expensive.",
+        "min": 50,
+        "max": 100
+      },
+      "mixing": [
+        { "kind": "mcq", "q": "Mi tía es simpática, pero hoy ___ cansada.", "options": ["es", "está", "tiene"], "answer": 1, "say": "Mi tía es simpática, pero hoy está cansada.", "explain": "What she's like: *ser*. How she is today: *estar*, from last week." },
+        { "kind": "mcq", "q": "La casa ___ tres cuartos.", "options": ["es", "está", "tiene"], "answer": 2, "say": "La casa tiene tres cuartos." },
+        { "kind": "gapfill", "prompt": "Los niños ___ en el patio.", "answers": ["están"], "en": "The children are in the yard." },
+        { "kind": "fix", "wrong": "Mis hermanas están altas.", "answers": ["Mis hermanas son altas."], "en": "My sisters are tall.", "explain": "Tall is what they're like, not how they are today: *ser*." },
+        { "kind": "tr-es", "en": "The house is big, but it's dirty.", "answers": ["La casa es grande, pero está sucia.", "La casa es grande pero está sucia."] }
+      ],
+      "exit": [
+        { "kind": "tr-es", "en": "My street is quiet.", "answers": ["Mi calle es tranquila."] },
+        { "kind": "gapfill", "prompt": "Tengo una cocina ___. (nuevo)", "answers": ["nueva"], "en": "I have a new kitchen." },
+        { "kind": "builder", "en": "My neighbours are very nice.", "answer": "Mis vecinos son muy simpáticos", "extra": ["simpático"] }
+      ],
+      "homework": "Pay someone a compliment in Spanish today: *¡Qué bonita casa!* *¡Qué bonito carro!* or *Tu perro es muy bonito.*"
+    },
+
+    "fri": {
+      "type": "assessment",
+      "objective": "Show what you can do with gender, plurals and agreement after three weeks.",
+      "criteria": [
+        "I can choose the right article and adjective ending",
+        "I can understand short spoken descriptions",
+        "I can put simple descriptions into Spanish"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "The week on one screen",
+            "body": "**Gender.** *El* and *un* for masculine nouns, *la* and *una* for feminine. -o is usually masculine, -a feminine; -ción and -dad are feminine. Rebels: *el día*, *el problema*, *el mapa*, *la mano*.\n\n**Plural.** Add -s after a vowel, -es after a consonant. *Los*, *las*.\n\n**Agreement.** Adjectives go after the noun and copy its gender and number: *una casa blanca*, *dos carros blancos*.\n\n**Describing.** *¿Cómo es?* + *ser*. *Hay* for there is and there are."
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "Which is correct?", "options": ["una casa bonita", "una bonita casa", "una casa bonito"], "answer": 0, "say": "una casa bonita" },
+          { "kind": "mcq", "q": "Which is correct?", "options": ["los ciudades", "las ciudades", "las ciudads"], "answer": 1, "say": "las ciudades" }
+        ],
+        "longer": [
+          {
+            "title": "Two last reminders",
+            "body": "**The adjective follows.** Say the thing first, then what it's like: *carro rojo*, *casa grande*, *perro negro*.\n\n**Everything in the phrase agrees.** If the noun is feminine plural, so is the article and so is the adjective: *las casas blancas*. Three words, three matching endings."
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "mcq", "skill": "vocab", "q": "What is *la troca*?", "options": ["A pickup truck", "A flea market", "A packed lunch"], "answer": 0, "say": "la troca" },
+        { "kind": "gapfill", "prompt": "Mi calle ___ tranquila.", "answers": ["es"], "en": "My street is quiet." },
+        { "kind": "mcq", "q": "How do you say “I'm cold”?", "options": ["Estoy frío.", "Tengo frío.", "Soy frío."], "answer": 1, "say": "Tengo frío." },
+        { "kind": "builder", "en": "There's no problem.", "answer": "No hay problema", "extra": ["es"] },
+        { "kind": "tr-en", "es": "¿Cómo son tus vecinos?", "model": "What are your neighbours like?" }
+      ],
+      "items": [
+        { "kind": "mcq", "skill": "grammar", "q": "___ cocina es amarilla.", "options": ["El", "La"], "answer": 1, "say": "La cocina es amarilla." },
+        { "kind": "mcq", "skill": "grammar", "q": "Tengo ___ problema con el carro.", "options": ["un", "una"], "answer": 0, "say": "Tengo un problema con el carro." },
+        { "kind": "gapfill", "skill": "grammar", "prompt": "Las casas son ___. (blanco)", "answers": ["blancas"], "en": "The houses are white." },
+        { "kind": "gapfill", "skill": "grammar", "prompt": "Mi hermano es ___. (alto)", "answers": ["alto"], "en": "My brother is tall." },
+        { "kind": "gapfill", "skill": "grammar", "prompt": "Hay tres ___ en el parque. (árbol)", "answers": ["árboles"], "en": "There are three trees in the park." },
+        { "kind": "gapfill", "skill": "grammar", "prompt": "Mis primas son ___. (joven)", "answers": ["jóvenes"], "en": "My cousins are young." },
+        { "kind": "fix", "skill": "grammar", "wrong": "Tengo un negro perro.", "answers": ["Tengo un perro negro."], "en": "I have a black dog.", "explain": "The adjective goes after the noun." },
+        { "kind": "grid", "skill": "grammar", "title": "nuevo (new): make it match each noun", "rows": [["el celular", "nuevo"], ["la mesa", "nueva"], ["los carros", "nuevos"], ["las sillas", "nuevas"]] },
+
+        { "kind": "mcq", "skill": "vocab", "q": "What does *barato* mean?", "options": ["expensive", "cheap", "dirty"], "answer": 1, "say": "barato" },
+        { "kind": "mcq", "skill": "vocab", "q": "How do you say “the kitchen”?", "options": ["la cocina", "la sala", "el cuarto"], "answer": 0, "say": "la cocina" },
+        { "kind": "match", "skill": "vocab", "pairs": [["limpio", "clean"], ["sucio", "dirty"], ["la ventana", "window"], ["la calle", "street"], ["hay", "there is"]] },
+        { "kind": "gapfill", "skill": "vocab", "prompt": "No ___ problema. (there is)", "answers": ["hay"], "en": "There's no problem." },
+
+        { "kind": "listen", "skill": "listening", "audio": "Tengo una troca roja. Es nueva y muy grande.", "q": "What colour is the truck?", "options": ["Black", "Red", "White"], "answer": 1 },
+        { "kind": "listen", "skill": "listening", "audio": "Mis primas son jóvenes y muy trabajadoras.", "q": "Who is the speaker describing?", "options": ["One man", "One woman", "More than one woman"], "answer": 2, "explain": "*Primas* and *trabajadoras* both end in -as: feminine and plural." },
+        { "kind": "dictation", "skill": "listening", "es": "La casa es pequeña.", "en": "The house is small." },
+        { "kind": "dictation", "skill": "listening", "es": "Hay dos parques grandes.", "en": "There are two big parks." },
+
+        { "kind": "tr-es", "skill": "translation", "en": "I have an old car.", "answers": ["Tengo un carro viejo.", "Yo tengo un carro viejo.", "Tengo un coche viejo."] },
+        { "kind": "tr-es", "skill": "translation", "en": "My neighbours are very kind.", "answers": ["Mis vecinos son muy amables.", "Mis vecinas son muy amables."] },
+        { "kind": "tr-es", "skill": "translation", "en": "The kitchen is new and the bathroom is clean.", "answers": ["La cocina es nueva y el baño está limpio.", "La cocina es nueva y el baño es limpio.", "La cocina está nueva y el baño está limpio."] },
+        { "kind": "tr-en", "skill": "translation", "es": "En mi calle hay una escuela buena y dos tiendas pequeñas.", "model": "On my street there's a good school and two small shops." }
+      ],
+      "targets": {
+        "grammar": "Repeat Wednesday's lesson and do both grids until the endings come without thinking.",
+        "vocab": "Label ten things at home with sticky notes, article included: la puerta, el baño, la mesa.",
+        "listening": "Replay Tuesday's cookout conversation with the text hidden and listen for each -o, -a and -as ending.",
+        "translation": "Run the week 3 Build drill in Speak again and say each description before you hear it."
+      },
+      "exit": [
+        { "kind": "mcq", "q": "Which word is masculine?", "options": ["la mano", "el día", "la ciudad"], "answer": 1, "say": "el día" },
+        { "kind": "gapfill", "prompt": "Los tacos de don Chuy son ___. (bueno)", "answers": ["buenos"], "en": "Don Chuy's tacos are good." },
+        { "kind": "tr-es", "en": "It's a pretty house.", "answers": ["Es una casa bonita.", "Es una casa linda."] }
+      ],
+      "homework": "This week's mission, if it's still open: describe one thing you can see to someone in Spanish, with at least two describing words."
+    }
+  },
+
+  "speak": [
+    { "en": "I have a small house.", "es": "Tengo una casa pequeña." },
+    { "en": "My house is white.", "es": "Mi casa es blanca." },
+    { "en": "The kitchen is new.", "es": "La cocina es nueva." },
+    { "en": "It has two bedrooms.", "es": "Tiene dos cuartos." },
+    { "en": "There's a park on my street.", "es": "Hay un parque en mi calle." },
+    { "en": "My street is quiet.", "es": "Mi calle es tranquila." },
+    { "en": "I have an old car.", "es": "Tengo un carro viejo." },
+    { "en": "Javier has a new truck.", "es": "Javier tiene una troca nueva." },
+    { "en": "The truck is red.", "es": "La troca es roja." },
+    { "en": "New trucks are expensive.", "es": "Las trocas nuevas son caras." },
+    { "en": "The tacos are cheap.", "es": "Los tacos son baratos." },
+    { "en": "My neighbours are very nice.", "es": "Mis vecinos son muy simpáticos." },
+    { "en": "My neighbour is very kind.", "es": "Mi vecina es muy amable." },
+    { "en": "Who's the tall man?", "es": "¿Quién es el señor alto?" },
+    { "en": "He's my uncle.", "es": "Es mi tío." },
+    { "en": "My cousins are young.", "es": "Mis primas son jóvenes." },
+    { "en": "The dog is old and calm.", "es": "El perro es viejo y tranquilo." },
+    { "en": "There are a lot of people.", "es": "Hay mucha gente." },
+    { "en": "There's no problem.", "es": "No hay problema." },
+    { "en": "What's your house like?", "es": "¿Cómo es tu casa?" },
+    { "en": "What a pretty house!", "es": "¡Qué bonita casa!" },
+    { "en": "The food is ready.", "es": "La comida está lista." },
+    { "en": "The tortillas are hot.", "es": "Las tortillas están calientes." },
+    { "en": "Today is a lovely day.", "es": "Hoy es un día bonito." }
+  ],
+
+  "saturday": {
+    "topic": "Describing your home and the people around you",
+    "questions": [
+      { "es": "¿Cómo es tu casa?", "en": "What's your house like?" },
+      { "es": "¿Cómo es tu ciudad?", "en": "What's your town like?" },
+      { "es": "¿Tienes carro? ¿Cómo es?", "en": "Do you have a car? What's it like?" },
+      { "es": "¿Cómo son tus vecinos?", "en": "What are your neighbours like?" },
+      { "es": "¿Hay un parque en tu calle?", "en": "Is there a park on your street?" }
+    ],
+    "phrases": [
+      { "es": "Mi casa es pequeña, pero es bonita.", "en": "My house is small, but it's pretty." },
+      { "es": "Tiene dos cuartos y un baño.", "en": "It has two bedrooms and a bathroom." },
+      { "es": "Hay un parque y una tienda.", "en": "There's a park and a shop." },
+      { "es": "Mi calle es muy tranquila.", "en": "My street is very quiet." },
+      { "es": "Tengo un carro viejo.", "en": "I have an old car." },
+      { "es": "Mis vecinos son simpáticos.", "en": "My neighbours are nice." },
+      { "es": "¡Qué bonito!", "en": "How nice!" },
+      { "es": "¿Y tu casa?", "en": "And your house?" },
+      { "es": "No hay problema.", "en": "No problem." },
+      { "es": "Es muy caro.", "en": "It's very expensive." }
+    ],
+    "rescue": [
+      { "es": "¿Cómo se dice … en español?", "en": "How do you say … in Spanish?" },
+      { "es": "¿Es el o la?", "en": "Is it el or la?" },
+      { "es": "Más despacio, por favor.", "en": "Slower, please." },
+      { "es": "¿Mande?", "en": "Sorry? Pardon?" },
+      { "es": "No entiendo.", "en": "I don't understand." }
+    ]
+  },
+
+  "pool": [
+    { "kind": "mcq", "q": "___ sala es pequeña.", "options": ["El", "La"], "answer": 1, "say": "La sala es pequeña." },
+    { "kind": "mcq", "q": "___ celular es nuevo.", "options": ["El", "La"], "answer": 0, "say": "El celular es nuevo." },
+    { "kind": "mcq", "q": "Tengo ___ amigos en Mission.", "options": ["unos", "unas", "un"], "answer": 0, "say": "Tengo unos amigos en Mission." },
+    { "kind": "mcq", "q": "La comida está ___.", "options": ["listo", "lista", "listos"], "answer": 1, "say": "La comida está lista." },
+    { "kind": "match", "pairs": [["alto", "tall"], ["bajo", "short"], ["joven", "young"], ["bueno", "good"], ["malo", "bad"], ["bonito", "pretty"]] },
+    { "kind": "gapfill", "prompt": "Mis tíos tienen una casa ___. (enorme)", "answers": ["enorme"], "en": "My aunt and uncle have a huge house." },
+    { "kind": "gapfill", "prompt": "Las puertas son ___. (azul)", "answers": ["azules"], "en": "The doors are blue." },
+    { "kind": "gapfill", "prompt": "El patio está ___. (sucio)", "answers": ["sucio"], "en": "The yard is dirty." },
+    { "kind": "gapfill", "prompt": "Tengo las manos ___. (limpio)", "answers": ["limpias"], "en": "My hands are clean." },
+    { "kind": "gapfill", "prompt": "Hay muchas ___ en Texas. (ciudad)", "answers": ["ciudades"], "en": "There are many towns in Texas." },
+    { "kind": "gapfill", "prompt": "Mi abuela es muy ___. (trabajador)", "answers": ["trabajadora"], "en": "My grandmother is very hard-working." },
+    { "kind": "builder", "en": "I have two green chairs.", "answer": "Tengo dos sillas verdes", "extra": ["verde"] },
+    { "kind": "builder", "en": "The white house has a red door.", "answer": "La casa blanca tiene una puerta roja", "extra": ["rojo"] },
+    { "kind": "builder", "en": "My uncle is tall and my aunt is short.", "answer": "Mi tío es alto y mi tía es baja", "extra": ["bajo"] },
+    { "kind": "builder", "en": "There are four windows in the living room.", "answer": "Hay cuatro ventanas en la sala" },
+    { "kind": "fix", "wrong": "Las mesas son nuevos.", "answers": ["Las mesas son nuevas."], "en": "The tables are new.", "explain": "*Mesas* is feminine: *nuevas*." },
+    { "kind": "fix", "wrong": "Hoy es una día bonita.", "answers": ["Hoy es un día bonito."], "en": "Today is a lovely day.", "explain": "*Día* is masculine." },
+    { "kind": "fix", "wrong": "Tengo dos gato.", "answers": ["Tengo dos gatos."], "en": "I have two cats.", "explain": "Two of them, so the noun needs -s." },
+    { "kind": "tr-es", "en": "My car is red.", "answers": ["Mi carro es rojo.", "Mi coche es rojo."] },
+    { "kind": "tr-es", "en": "The children are small.", "answers": ["Los niños son pequeños.", "Los niños son chicos.", "Los niños están pequeños."] },
+    { "kind": "tr-es", "en": "She is tall and very nice.", "answers": ["Es alta y muy simpática.", "Ella es alta y muy simpática.", "Es alta y muy amable."] },
+    { "kind": "tr-en", "es": "La gente aquí es muy trabajadora.", "model": "People here are very hard-working." },
+    { "kind": "dictation", "es": "Mis vecinos tienen un perro negro.", "en": "My neighbours have a black dog." }
+  ]
+}

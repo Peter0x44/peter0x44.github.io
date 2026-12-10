@@ -1,0 +1,764 @@
+{
+  "week": 4,
+  "unit": 1,
+  "title": "Questions and numbers",
+  "grammar": "Question words and numbers 0–100",
+  "goal": "Ask the questions you need every day, and handle numbers: ages, prices and phone numbers.",
+  "objective": "Ask basic questions and use numbers up to 100.",
+  "successCriteria": [
+    "I can ask questions with qué, quién, dónde, cuándo, cómo, cuánto, cuál and por qué",
+    "I can say and understand numbers from 0 to 100",
+    "I can ask what something costs and give my age and phone number"
+  ],
+  "mission": "Ask a price in Spanish this week and understand the answer: ¿Cuánto cuesta? at a taquería, a shop or the pulga.",
+
+  "vocab": [
+    { "id": "w04-01", "es": "¿qué?", "en": "what?", "ex": "¿Qué es esto?", "exEn": "What's this?", "pos": "question", "region": "general" },
+    { "id": "w04-02", "es": "¿quién?", "en": "who?", "ex": "¿Quién es tu maestra?", "exEn": "Who's your teacher?", "pos": "question", "region": "general", "note": "About more than one person: ¿quiénes?" },
+    { "id": "w04-03", "es": "¿dónde?", "en": "where?", "ex": "¿Dónde está el baño?", "exEn": "Where's the toilet?", "pos": "question", "region": "general" },
+    { "id": "w04-04", "es": "¿cuándo?", "en": "when?", "ex": "¿Cuándo es la carne asada?", "exEn": "When is the cookout?", "pos": "question", "region": "general", "card": "listen" },
+    { "id": "w04-05", "es": "¿cómo?", "en": "how? / what … like?", "ex": "¿Cómo es tu casa?", "exEn": "What's your house like?", "pos": "question", "region": "general" },
+    { "id": "w04-06", "es": "¿cuánto?", "en": "how much?", "ex": "¿Cuánto es?", "exEn": "How much is it?", "pos": "question", "region": "general", "note": "With a feminine noun: ¿cuánta? ¿Cuánta agua?" },
+    { "id": "w04-07", "es": "¿cuántos?", "en": "how many?", "ex": "¿Cuántos hermanos tienes?", "exEn": "How many brothers and sisters do you have?", "pos": "question", "region": "general", "note": "With a feminine noun: ¿cuántas? ¿Cuántas sillas?" },
+    { "id": "w04-08", "es": "¿cuál?", "en": "which? / what? (when picking one out)", "ex": "¿Cuál es tu carro?", "exEn": "Which is your car?", "pos": "question", "region": "general", "card": "listen", "note": "More than one: ¿cuáles?" },
+    { "id": "w04-09", "es": "¿por qué?", "en": "why?", "ex": "¿Por qué estás cansado?", "exEn": "Why are you tired?", "pos": "question", "region": "general", "note": "Two words, with an accent mark." },
+    { "id": "w04-10", "es": "porque", "en": "because", "ex": "Estoy aquí porque mi trabajo está aquí.", "exEn": "I'm here because my job is here.", "pos": "word", "region": "general", "note": "One word, no accent mark." },
+    { "id": "w04-11", "es": "cero", "en": "zero", "ex": "Mi número tiene dos ceros.", "exEn": "My number has two zeros.", "pos": "number", "region": "general" },
+    { "id": "w04-12", "es": "once", "en": "eleven", "ex": "Mi hija tiene once años.", "exEn": "My daughter is eleven.", "pos": "number", "region": "general" },
+    { "id": "w04-13", "es": "doce", "en": "twelve", "ex": "Son doce dólares.", "exEn": "That's twelve dollars.", "pos": "number", "region": "general" },
+    { "id": "w04-14", "es": "trece", "en": "thirteen", "ex": "Hay trece sillas.", "exEn": "There are thirteen chairs.", "pos": "number", "region": "general" },
+    { "id": "w04-15", "es": "catorce", "en": "fourteen", "ex": "Su hijo tiene catorce años.", "exEn": "His son is fourteen.", "pos": "number", "region": "general" },
+    { "id": "w04-16", "es": "quince", "en": "fifteen", "ex": "Las sillas cuestan quince dólares.", "exEn": "The chairs cost fifteen dollars.", "pos": "number", "region": "general", "note": "A girl's fifteenth birthday party is la quinceañera." },
+    { "id": "w04-17", "es": "dieciséis", "en": "sixteen", "ex": "Tiene dieciséis años.", "exEn": "She's sixteen.", "pos": "number", "region": "general", "note": "Ten and six, written as one word." },
+    { "id": "w04-18", "es": "diecisiete, dieciocho, diecinueve", "en": "seventeen, eighteen, nineteen", "ex": "Mi prima tiene dieciocho años.", "exEn": "My cousin is eighteen.", "pos": "number", "region": "general" },
+    { "id": "w04-19", "es": "veinte", "en": "twenty", "ex": "Cuesta veinte dólares.", "exEn": "It costs twenty dollars.", "pos": "number", "region": "general" },
+    { "id": "w04-20", "es": "veintidós", "en": "twenty-two", "ex": "Hay veintidós personas.", "exEn": "There are twenty-two people.", "pos": "number", "region": "general", "note": "21 to 29 are one word: veintiuno, veintidós, veintitrés…" },
+    { "id": "w04-21", "es": "treinta", "en": "thirty", "ex": "Son treinta dólares.", "exEn": "That's thirty dollars.", "pos": "number", "region": "general" },
+    { "id": "w04-22", "es": "treinta y cinco", "en": "thirty-five", "ex": "Tengo treinta y cinco años.", "exEn": "I'm thirty-five.", "pos": "number", "region": "general", "card": "cloze", "note": "From 31 on: tens, then y, then the unit." },
+    { "id": "w04-23", "es": "cuarenta", "en": "forty", "ex": "La mesa cuesta cuarenta dólares.", "exEn": "The table costs forty dollars.", "pos": "number", "region": "general" },
+    { "id": "w04-24", "es": "cincuenta", "en": "fifty", "ex": "Mi mamá tiene cincuenta y ocho años.", "exEn": "My mum is fifty-eight.", "pos": "number", "region": "general" },
+    { "id": "w04-25", "es": "sesenta", "en": "sixty", "ex": "Mi papá tiene sesenta años.", "exEn": "My dad is sixty.", "pos": "number", "region": "general", "note": "Easy to confuse with setenta (70). Sesenta has the s of seis." },
+    { "id": "w04-26", "es": "setenta", "en": "seventy", "ex": "Doña Lupe tiene setenta años.", "exEn": "Doña Lupe is seventy.", "pos": "number", "region": "general", "note": "Setenta has the t of siete." },
+    { "id": "w04-27", "es": "ochenta", "en": "eighty", "ex": "Mi abuela tiene ochenta años.", "exEn": "My grandmother is eighty.", "pos": "number", "region": "general" },
+    { "id": "w04-28", "es": "noventa", "en": "ninety", "ex": "Son noventa dólares.", "exEn": "That's ninety dollars.", "pos": "number", "region": "general" },
+    { "id": "w04-29", "es": "cien", "en": "a hundred", "ex": "Cuesta cien dólares.", "exEn": "It costs a hundred dollars.", "pos": "number", "region": "general" },
+    { "id": "w04-30", "es": "cuesta / cuestan", "en": "it costs / they cost", "ex": "La silla cuesta quince dólares.", "exEn": "The chair costs fifteen dollars.", "pos": "verb", "region": "general", "note": "One thing: cuesta. More than one: cuestan. Learn them as two set forms for now." },
+    { "id": "w04-31", "es": "el dólar", "en": "dollar", "ex": "Son diez dólares.", "exEn": "That's ten dollars.", "pos": "noun", "region": "general", "note": "Plural: los dólares." },
+    { "id": "w04-32", "es": "el peso", "en": "peso", "ex": "En Reynosa cuesta cien pesos.", "exEn": "In Reynosa it costs a hundred pesos.", "pos": "noun", "region": "mexico" },
+    { "id": "w04-33", "es": "el precio", "en": "price", "ex": "El precio es bueno.", "exEn": "The price is good.", "pos": "noun", "region": "general" },
+    { "id": "w04-34", "es": "el cambio", "en": "change (money back)", "ex": "Aquí tiene el cambio.", "exEn": "Here's your change.", "pos": "noun", "region": "general" },
+    { "id": "w04-35", "es": "el dinero", "en": "money", "ex": "No tengo mucho dinero.", "exEn": "I don't have much money.", "pos": "noun", "region": "general" },
+    { "id": "w04-36", "es": "más", "en": "more", "ex": "Dos tacos más, por favor.", "exEn": "Two more tacos, please.", "pos": "word", "region": "general" },
+    { "id": "w04-37", "es": "menos", "en": "less", "ex": "Es menos caro.", "exEn": "It's less expensive.", "pos": "word", "region": "general" },
+    { "id": "w04-38", "es": "¿Es lo menos?", "en": "Is that your best price?", "ex": "Es un poco caro. ¿Es lo menos?", "exEn": "It's a bit expensive. Is that your best price?", "pos": "phrase", "region": "mexico", "card": "listen", "note": "Polite bargaining at a market. Literally: is it the least?" },
+    { "id": "w04-39", "es": "la pulga", "en": "flea market", "ex": "Los domingos estamos en la pulga.", "exEn": "On Sundays we're at the flea market.", "pos": "noun", "region": "mexico", "note": "The word along the border. Elsewhere in Mexico: el tianguis or el mercado." },
+    { "id": "w04-40", "es": "aquí tiene", "en": "here you are (formal)", "ex": "Aquí tiene: veinte dólares.", "exEn": "Here you are: twenty dollars.", "pos": "phrase", "region": "general" },
+    { "id": "w04-41", "es": "el número de teléfono", "en": "phone number", "ex": "¿Cuál es tu número de teléfono?", "exEn": "What's your phone number?", "pos": "noun", "region": "general" },
+    { "id": "w04-42", "es": "la dirección", "en": "address", "ex": "¿Cuál es tu dirección?", "exEn": "What's your address?", "pos": "noun", "region": "general", "note": "Words ending in -ción are feminine." },
+    { "id": "w04-43", "es": "el cumpleaños", "en": "birthday", "ex": "Hoy es mi cumpleaños.", "exEn": "Today is my birthday.", "pos": "noun", "region": "general" },
+    { "id": "w04-44", "es": "esto", "en": "this (thing)", "ex": "¿Cuánto cuesta esto?", "exEn": "How much does this cost?", "pos": "word", "region": "general", "note": "For something you can point at but can't name yet." },
+    { "id": "w04-45", "es": "cerca", "en": "near, nearby", "ex": "La tienda está cerca.", "exEn": "The shop is nearby.", "pos": "word", "region": "general", "note": "Near something: cerca de. Cerca de mi casa." },
+    { "id": "w04-46", "es": "lejos", "en": "far", "ex": "Inglaterra está muy lejos.", "exEn": "England is very far away.", "pos": "word", "region": "general" },
+    { "id": "w04-47", "es": "mañana", "en": "tomorrow", "ex": "Mañana estoy en casa.", "exEn": "Tomorrow I'm at home.", "pos": "word", "region": "general", "note": "La mañana also means the morning." },
+    { "id": "w04-48", "es": "lunes, martes, miércoles, jueves, viernes", "en": "Monday, Tuesday, Wednesday, Thursday, Friday", "ex": "El lunes estoy en el trabajo.", "exEn": "On Monday I'm at work.", "pos": "noun", "region": "general", "note": "No capital letter. On Monday is el lunes; on Mondays is los lunes." },
+    { "id": "w04-49", "es": "sábado, domingo", "en": "Saturday, Sunday", "ex": "La carne asada es el sábado.", "exEn": "The cookout is on Saturday.", "pos": "noun", "region": "general" },
+    { "id": "w04-50", "es": "abierto", "en": "open", "ex": "La tienda está abierta.", "exEn": "The shop is open.", "pos": "adjective", "region": "general" },
+    { "id": "w04-51", "es": "cerrado", "en": "closed", "ex": "La taquería está cerrada los domingos.", "exEn": "The taquería is closed on Sundays.", "pos": "adjective", "region": "general" },
+    { "id": "w04-52", "es": "la persona", "en": "person", "ex": "Somos cinco personas.", "exEn": "There are five of us.", "pos": "noun", "region": "general", "note": "Always la persona, for a man or a woman." },
+    { "id": "w04-53", "es": "la pregunta", "en": "question", "ex": "Tengo una pregunta.", "exEn": "I have a question.", "pos": "noun", "region": "general" },
+    { "id": "w04-54", "es": "necesito", "en": "I need", "ex": "Necesito dos sillas.", "exEn": "I need two chairs.", "pos": "verb", "region": "general", "note": "A ready-made form for now. To a friend: necesitas. To usted: necesita. You'll meet the whole verb next week." },
+    { "id": "w04-55", "es": "cada uno", "en": "each (one)", "ex": "Cuestan diez dólares cada uno.", "exEn": "They cost ten dollars each.", "pos": "phrase", "region": "general", "note": "For feminine things: cada una." }
+  ],
+
+  "lessons": {
+    "mon": {
+      "type": "presentation",
+      "objective": "Ask questions with the eight question words and count to a hundred.",
+      "criteria": [
+        "I can pick the right question word",
+        "I can put the words of a question in the right order",
+        "I can say any number from 0 to 100"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "You already ask questions",
+            "body": "Over three weeks you've collected questions as ready-made chunks. Today you take them apart, so you can build your own.\n\nLook at what they have in common: an upside-down **¿** at the start, a question word with an accent mark, and then the verb.\n\nYou also know the numbers one to ten from week 2. Today takes you to a hundred.",
+            "examples": [
+              { "es": "¿Cómo te llamas?", "en": "What's your name?" },
+              { "es": "¿De dónde eres?", "en": "Where are you from?" },
+              { "es": "¿Dónde estás?", "en": "Where are you?" },
+              { "es": "¿Cuántos años tienes?", "en": "How old are you?" },
+              { "es": "¿Quién es?", "en": "Who is it?" },
+              { "es": "¿Cómo es tu casa?", "en": "What's your house like?" }
+            ]
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "*¿Dónde estás?* asks…", "options": ["who you are", "where you are", "how you are"], "answer": 1, "say": "¿Dónde estás?" },
+          { "kind": "gapfill", "prompt": "uno, dos, tres, cuatro, ___", "answers": ["cinco"], "en": "one, two, three, four, five" }
+        ],
+        "longer": [
+          {
+            "title": "One to ten again",
+            "body": "Everything in today's lesson is built from these ten words, so make sure they're solid. Say them aloud forwards, then backwards.",
+            "table": {
+              "rows": [
+                ["1 *uno*", "2 *dos*", "3 *tres*", "4 *cuatro*", "5 *cinco*"],
+                ["6 *seis*", "7 *siete*", "8 *ocho*", "9 *nueve*", "10 *diez*"]
+              ]
+            },
+            "examples": [
+              { "es": "Tengo dos hermanos.", "en": "I have two brothers and sisters." },
+              { "es": "Sofi tiene ocho años.", "en": "Sofi is eight." }
+            ]
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "gapfill", "prompt": "Las casas son ___. (blanco)", "answers": ["blancas"], "en": "The houses are white." },
+        { "kind": "mcq", "q": "Tengo ___ problema.", "options": ["un", "una"], "answer": 0, "say": "Tengo un problema." },
+        { "kind": "tr-es", "en": "I'm at home.", "answers": ["Estoy en casa.", "Yo estoy en casa."] },
+        { "kind": "mcq", "q": "Mateo ___ cinco años.", "options": ["es", "está", "tiene"], "answer": 2, "say": "Mateo tiene cinco años." },
+        { "kind": "builder", "en": "Where are you from? (formal)", "answer": "¿De dónde es usted?", "extra": ["eres"] }
+      ],
+      "hook": {
+        "title": "At the flea market",
+        "setting": "Sunday morning at the pulga. You've spotted a chair and a small table.",
+        "role": "Tú",
+        "lines": [
+          { "speaker": "Tú", "es": "Buenos días. ¿Cuánto cuesta la silla?", "en": "Good morning. How much is the chair?" },
+          { "speaker": "Vendedora", "es": "Veinte dólares.", "en": "Twenty dollars." },
+          { "speaker": "Tú", "es": "¿Y la mesa pequeña? ¿Cuánto cuesta?", "en": "And the small table? How much is it?" },
+          { "speaker": "Vendedora", "es": "Treinta y cinco.", "en": "Thirty-five." },
+          { "speaker": "Tú", "es": "¿Por qué es cara?", "en": "Why is it expensive?" },
+          { "speaker": "Vendedora", "es": "Porque es nueva. La silla es vieja.", "en": "Because it's new. The chair is old." }
+        ]
+      },
+      "notice": {
+        "kind": "notice",
+        "examples": [
+          { "es": "¿Cuánto cuesta la silla?", "en": "How much does the chair cost?" },
+          { "es": "¿Por qué es cara?", "en": "Why is it expensive?" },
+          { "es": "¿Dónde está el baño?", "en": "Where is the toilet?" },
+          { "es": "¿Quién es el señor alto?", "en": "Who is the tall man?" },
+          { "es": "¿Cómo es tu casa?", "en": "What is your house like?" }
+        ],
+        "q": "Each question starts with a question word. What comes straight after it?",
+        "options": ["The verb, before the person or thing", "The person or thing, then the verb", "The word “do”, as in English"],
+        "answer": 0,
+        "explain": "Question word, then verb, then the rest: *¿Dónde está el baño?* Spanish has no “do” or “does” in questions."
+      },
+      "teach": [
+        {
+          "title": "The eight question words",
+          "body": "These eight words open almost every question you'll need this year. Each one carries a written accent mark, and each question is wrapped in **¿ … ?** so the reader knows from the first letter that a question is coming.",
+          "table": {
+            "head": ["Spanish", "English", "Example"],
+            "rows": [
+              ["*¿qué?*", "what?", "*¿Qué es esto?*"],
+              ["*¿quién?*", "who?", "*¿Quién es?*"],
+              ["*¿dónde?*", "where?", "*¿Dónde está?*"],
+              ["*¿cuándo?*", "when?", "*¿Cuándo es?*"],
+              ["*¿cómo?*", "how?", "*¿Cómo estás?*"],
+              ["*¿cuánto?*", "how much?", "*¿Cuánto cuesta?*"],
+              ["*¿cuál?*", "which?", "*¿Cuál es tu carro?*"],
+              ["*¿por qué?*", "why?", "*¿Por qué?*"]
+            ]
+          },
+          "examples": [
+            { "es": "¿Qué es esto?", "en": "What's this?" },
+            { "es": "¿Cuándo es tu cumpleaños?", "en": "When is your birthday?" },
+            { "es": "¿Por qué estás aquí?", "en": "Why are you here?" }
+          ],
+          "bridge": { "text": "The set lines up one for one with Bulgarian. Learn them as pairs.", "bg": "какво, кой, къде, кога, как, колко, кой, защо", "translit": "kakvo, koy, kade, koga, kak, kolko, koy, zashto" },
+          "hinge": { "kind": "mcq", "q": "You want to know the day of the cookout. Which word starts your question?", "options": ["¿Dónde…?", "¿Cuándo…?", "¿Quién…?"], "answer": 1, "say": "¿Cuándo es la carne asada?", "explain": "*¿Cuándo?* asks when." },
+          "again": "Three of them start with **cu-** and sound alike, so pin each to one idea:\n\n- *cu**á**ndo* → **when**: think of a calendar.\n- *cu**á**nto* → **how much**: think of a price tag.\n- *cu**á**l* → **which**: think of pointing at one of several.\n\nA day or a time is a calendar question: *¿Cuándo?*"
+        },
+        {
+          "title": "Building a question",
+          "body": "English questions need a helper: “**Do** you have children?” “Where **does** Javier live?” Spanish has no helper. You only need two patterns.\n\n**Yes or no questions:** say the statement and let your voice rise. *Tienes hijos.* → *¿Tienes hijos?*\n\n**Question-word questions:** question word, then the verb, then the person or thing. *¿Dónde está Javier?* (“Where is Javier?”), *¿Cuántos años tiene Sofi?*\n\nTo check you've understood, add *¿verdad?* or *¿no?* to the end: *Eres de Reynosa, ¿verdad?*",
+          "examples": [
+            { "es": "¿Tienes hambre?", "en": "Are you hungry?" },
+            { "es": "¿Dónde están tus papás?", "en": "Where are your parents?" },
+            { "es": "¿Cómo es tu vecina?", "en": "What's your neighbour like?" },
+            { "es": "¿Cuántos hijos tiene Javier?", "en": "How many children does Javier have?" },
+            { "es": "La tienda está cerca, ¿verdad?", "en": "The shop is nearby, isn't it?" }
+          ],
+          "bridge": { "text": "Bulgarian marks a yes or no question with ли. Spanish has no such word: the rising voice does all the work.", "bg": "Имаш ли деца?", "translit": "Imash li detsa? = ¿Tienes hijos?" },
+          "hinge": { "kind": "mcq", "q": "Which is the right way to ask “Where is Javier?”", "options": ["¿Dónde Javier está?", "¿Dónde está Javier?", "¿Dónde hace Javier está?"], "answer": 1, "explain": "Question word, verb, then the person: *¿Dónde está Javier?*" },
+          "again": "English happens to work the same way with “to be”: you say “Where **is** Javier?”, not “Where Javier is?” Spanish uses that order for every verb. So take the English “Where is Javier?” and translate it word for word: *¿Dónde está Javier?* For “How many children does Javier have?”, drop the “does” and put the verb in its place: *¿Cuántos hijos **tiene** Javier?*"
+        },
+        {
+          "title": "Three that need care: cuánto, cuál, por qué",
+          "body": "**Cuánto agrees.** When it comes before a noun it behaves like an adjective and matches the noun: *¿Cuánto dinero?* *¿Cuánta agua?* *¿Cuántos tacos?* *¿Cuántas sillas?* On its own before a verb it stays *cuánto*: *¿Cuánto cuesta?*\n\n**Cuál, not qué, for picking one out.** English asks “**What** is your phone number?” Spanish hears that as a request for a definition. To identify one thing among many, use *cuál*: *¿Cuál es tu número de teléfono?*\n\n**Por qué and porque.** The question is two words with an accent: *¿Por qué?* The answer is one word without: *porque*.",
+          "examples": [
+            { "es": "¿Cuántas sillas necesita?", "en": "How many chairs do you need?" },
+            { "es": "¿Cuántos tacos?", "en": "How many tacos?" },
+            { "es": "¿Cuál es tu número de teléfono?", "en": "What's your phone number?" },
+            { "es": "¿Cuál es tu casa?", "en": "Which is your house?" },
+            { "es": "¿Por qué estás contento?", "en": "Why are you happy?" },
+            { "es": "Porque hoy es mi cumpleaños.", "en": "Because today is my birthday." }
+          ],
+          "hinge": { "kind": "mcq", "q": "How do you ask for someone's address?", "options": ["¿Qué es tu dirección?", "¿Cuál es tu dirección?", "¿Cómo es tu dirección?"], "answer": 1, "say": "¿Cuál es tu dirección?", "explain": "You're asking them to pick out one address among all addresses: *cuál*." },
+          "again": "A quick test: could the answer be a dictionary definition? If yes, use *qué*. *¿Qué es una pulga?* (What is a pulga? It's a flea market.)\n\nIf the answer is a particular one, a name, a number, an address, your car in the car park, use *cuál*. Nobody wants the definition of “address”. They want yours: *¿Cuál es tu dirección?*"
+        },
+        {
+          "title": "Numbers 0 to 20",
+          "body": "You know 1 to 10. Add *cero* for zero.\n\n**11 to 15** each have their own word, all ending in **-ce**.\n\n**16 to 19** are literally “ten and six”, “ten and seven”…, squeezed into one word: *diez y seis* → *dieciséis*.\n\n**20** is *veinte*.",
+          "table": {
+            "rows": [
+              ["0 *cero*", "11 *once*", "16 *dieciséis*"],
+              ["", "12 *doce*", "17 *diecisiete*"],
+              ["", "13 *trece*", "18 *dieciocho*"],
+              ["", "14 *catorce*", "19 *diecinueve*"],
+              ["", "15 *quince*", "20 *veinte*"]
+            ]
+          },
+          "examples": [
+            { "es": "once, doce, trece, catorce, quince", "en": "11 to 15. Say them three times." },
+            { "es": "dieciséis, diecisiete, dieciocho, diecinueve, veinte", "en": "16 to 20." },
+            { "es": "Mi prima tiene dieciocho años.", "en": "My cousin is eighteen." }
+          ],
+          "bridge": { "text": "Bulgarian builds its teens the same way, only in the other order: “six on ten”. Spanish says “ten and six”.", "bg": "шестнадесет", "translit": "shestnadeset = dieciséis" },
+          "hinge": { "kind": "mcq", "q": "Which number is *catorce*?", "options": ["4", "14", "40"], "answer": 1, "say": "catorce", "explain": "*Cuatro* is 4, *catorce* is 14, *cuarenta* is 40." },
+          "again": "The -ce numbers each keep the start of the small number they come from:\n\n- **on**ce ← **un**o (11)\n- **do**ce ← **do**s (12)\n- **tre**ce ← **tre**s (13)\n- **cator**ce ← **cuatro** (14)\n- **quin**ce ← **cin**co (15)\n\nSo *catorce* is the “four” one with -ce: fourteen."
+        },
+        {
+          "title": "Numbers 20 to 100",
+          "body": "**21 to 29** are one word starting *veinti-*: *veintiuno, veintidós, veintitrés…*\n\n**From 31 up** it's three words: the tens, *y* (and), the unit. *Treinta y uno, cuarenta y dos, noventa y nueve.*\n\nThe tens mostly echo the small numbers. **100** is *cien*.\n\nOne detail: before a noun, *uno* shortens to *un*. *Treinta y un dólares.*",
+          "table": {
+            "head": ["", "Tens", "Example"],
+            "rows": [
+              ["20", "*veinte*", "25 *veinticinco*"],
+              ["30", "*treinta*", "31 *treinta y uno*"],
+              ["40", "*cuarenta*", "42 *cuarenta y dos*"],
+              ["50", "*cincuenta*", "53 *cincuenta y tres*"],
+              ["60", "*sesenta*", "64 *sesenta y cuatro*"],
+              ["70", "*setenta*", "75 *setenta y cinco*"],
+              ["80", "*ochenta*", "86 *ochenta y seis*"],
+              ["90", "*noventa*", "97 *noventa y siete*"],
+              ["100", "*cien*", ""]
+            ]
+          },
+          "examples": [
+            { "es": "veinte, treinta, cuarenta, cincuenta", "en": "20, 30, 40, 50" },
+            { "es": "sesenta, setenta, ochenta, noventa, cien", "en": "60, 70, 80, 90, 100" },
+            { "es": "Tengo treinta y cinco años.", "en": "I'm thirty-five." },
+            { "es": "Mi abuela tiene ochenta y dos años.", "en": "My grandmother is eighty-two." }
+          ],
+          "bridge": { "text": "From 21 on, Bulgarian and Spanish are built identically: tens, “and”, unit.", "bg": "тридесет и пет", "translit": "trideset i pet = treinta y cinco" },
+          "hinge": { "kind": "mcq", "q": "How do you say 47?", "options": ["cuarenta siete", "cuarenta y siete", "cuatro y siete"], "answer": 1, "say": "cuarenta y siete", "explain": "Tens, *y*, unit: *cuarenta y siete*." },
+          "again": "Say it as a sum: forty **and** seven. *Cuarenta **y** siete.* The *y* is never dropped between tens and units. The only numbers without a separate *y* are 21 to 29, where it has melted into the word: *veint**i**siete*."
+        },
+        {
+          "title": "Using numbers: prices, ages, phone numbers",
+          "body": "**Prices.** Ask *¿Cuánto cuesta?* for one thing and *¿Cuánto cuestan?* for several. For the total: *¿Cuánto es?* The answer often starts *Son…*: *Son doce dólares.*\n\nFor dollars and cents people usually just say the two numbers: $2.50 is *dos cincuenta*.\n\n**Ages.** Now you can say anyone's: *Tengo treinta y cinco años.*\n\n**Phone numbers.** Say them one digit at a time. The Valley's area code is *nueve, cinco, seis*.",
+          "examples": [
+            { "es": "¿Cuánto cuesta la mesa?", "en": "How much is the table?" },
+            { "es": "Cuesta cuarenta dólares.", "en": "It costs forty dollars." },
+            { "es": "¿Cuánto cuestan los tacos?", "en": "How much are the tacos?" },
+            { "es": "Dos cincuenta cada uno.", "en": "Two fifty each." },
+            { "es": "¿Cuánto es?", "en": "How much is it altogether?" },
+            { "es": "Son dieciocho dólares.", "en": "That's eighteen dollars." },
+            { "es": "Mi número es nueve, cinco, seis…", "en": "My number is nine, five, six…" }
+          ],
+          "hinge": { "kind": "mcq", "q": "You're holding three shirts. How do you ask the price?", "options": ["¿Cuánto cuesta?", "¿Cuánto cuestan?", "¿Cuántos cuesta?"], "answer": 1, "say": "¿Cuánto cuestan?", "explain": "Several things: *cuestan*. And it's *cuánto*, because you're asking how much money, not how many shirts." },
+          "again": "The verb counts the things on sale, as English does: it **costs**, they **cost**.\n\n- One chair: *¿Cuánto **cuesta** la silla?*\n- Three shirts: *¿Cuánto **cuestan**?*\n\n*Cuánto* stays as it is in both, because it stands for “how much money”."
+        }
+      ],
+      "mistakes": [
+        { "wrong": "¿Dónde Javier está?", "right": "¿Dónde está Javier?", "why": "After the question word comes the verb, then the person." },
+        { "wrong": "¿Qué es tu número de teléfono?", "right": "¿Cuál es tu número de teléfono?", "why": "For picking out one number, name or address, Spanish uses *cuál*." },
+        { "wrong": "¿Cuánto años tienes?", "right": "¿Cuántos años tienes?", "why": "*Cuántos* agrees with *años*: masculine and plural." },
+        { "wrong": "¿Porque estás cansado?", "right": "¿Por qué estás cansado?", "why": "The question is two words with an accent. *Porque*, one word, is the answer: because." },
+        { "wrong": "Cuesta treinta cinco dólares.", "right": "Cuesta treinta y cinco dólares.", "why": "From 31 up there is always a *y* between the tens and the unit." }
+      ],
+      "guided": [
+        { "kind": "mcq", "q": "¿___ está el baño?", "options": ["Quién", "Dónde", "Cuándo"], "answer": 1, "say": "¿Dónde está el baño?" },
+        { "kind": "mcq", "q": "¿___ es la señora alta?", "options": ["Quién", "Cuánto", "Dónde"], "answer": 0, "say": "¿Quién es la señora alta?" },
+        { "kind": "mcq", "q": "¿___ cuesta la troca?", "options": ["Cuántos", "Cuál", "Cuánto"], "answer": 2, "say": "¿Cuánto cuesta la troca?" },
+        { "kind": "mcq", "q": "Which number is *sesenta y ocho*?", "options": ["68", "78", "86"], "answer": 0, "say": "sesenta y ocho" },
+        { "kind": "gapfill", "prompt": "¿___ sillas necesita? (how many)", "answers": ["Cuántas"], "en": "How many chairs do you need?" },
+        { "kind": "gapfill", "prompt": "¿___ es tu número de teléfono?", "answers": ["Cuál"], "en": "What's your phone number?" },
+        { "kind": "gapfill", "prompt": "veinte, treinta, cuarenta, ___", "answers": ["cincuenta"], "en": "20, 30, 40, 50" },
+        { "kind": "builder", "en": "Where are your parents?", "answer": "¿Dónde están tus papás?", "extra": ["son"] },
+        { "kind": "builder", "en": "It costs forty-five dollars.", "answer": "Cuesta cuarenta y cinco dólares", "extra": ["cuestan"] },
+        { "kind": "tr-es", "en": "How much does it cost?", "answers": ["¿Cuánto cuesta?", "¿Cuánto es?", "¿Cuánto cuesta esto?"] }
+      ],
+      "pronunciation": {
+        "title": "Pronunciation focus: the melody of a question, and numbers that sound alike",
+        "body": "**Yes or no questions rise at the end.** *¿Tienes hijos?* climbs on the last word. That rise is the only thing separating it from the statement *Tienes hijos*.\n\n**Question-word questions fall**, like a statement. The question word already signals the question: *¿Dónde está el baño?* drops at the end.\n\nThen practise the number pairs people mishear most. Listen for one sound in each.",
+        "examples": [
+          { "es": "Tienes hijos. ¿Tienes hijos?", "en": "You have children. Do you have children?" },
+          { "es": "¿Dónde está el baño?", "en": "Where's the toilet? (falling)" },
+          { "es": "dos, doce", "en": "2, 12" },
+          { "es": "tres, trece", "en": "3, 13" },
+          { "es": "sesenta, setenta", "en": "60, 70" },
+          { "es": "cinco, quince, cincuenta", "en": "5, 15, 50" }
+        ]
+      },
+      "exit": [
+        { "kind": "mcq", "q": "¿___ es tu cumpleaños?", "options": ["Cuándo", "Dónde", "Quién"], "answer": 0, "say": "¿Cuándo es tu cumpleaños?" },
+        { "kind": "gapfill", "prompt": "Tengo treinta ___ dos años.", "answers": ["y"], "en": "I'm thirty-two." },
+        { "kind": "mcq", "q": "Which is 15?", "options": ["cinco", "quince", "cincuenta"], "answer": 1, "say": "quince" }
+      ],
+      "homework": "Read every number you see today in Spanish, out loud or in your head: prices, speed limits, house numbers, the time on your phone one digit at a time."
+    },
+
+    "tue": {
+      "type": "input",
+      "objective": "Follow a conversation about prices at the pulga, and buy something yourself.",
+      "criteria": [
+        "I can catch prices when I hear them",
+        "I can understand what a seller asks me",
+        "I can say my part of the conversation aloud"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "Yesterday in one screen",
+            "body": "**Question words:** *qué, quién, dónde, cuándo, cómo, cuánto, cuál, por qué*. After the question word comes the verb: *¿Dónde está Javier?*\n\n**Numbers:** 11 to 15 end in -ce. 16 to 19 start *dieci-*. 21 to 29 start *veinti-*. From 31: tens + *y* + unit.\n\n**Prices:** *¿Cuánto cuesta?* (one thing), *¿Cuánto cuestan?* (several), *¿Cuánto es?* (the total).",
+            "table": {
+              "rows": [
+                ["20 *veinte*", "30 *treinta*", "40 *cuarenta*", "50 *cincuenta*"],
+                ["60 *sesenta*", "70 *setenta*", "80 *ochenta*", "90 *noventa*"]
+              ]
+            }
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "Which is 70?", "options": ["sesenta", "setenta", "diecisiete"], "answer": 1, "say": "setenta" },
+          { "kind": "gapfill", "prompt": "¿___ cuestan las sillas?", "answers": ["Cuánto"], "en": "How much are the chairs?" }
+        ],
+        "longer": [
+          {
+            "title": "Hearing a price",
+            "body": "Prices come fast, so listen in two steps.\n\n1. **Catch the tens first.** The first long word is nearly always the tens: *cuarenta…*, *setenta…*\n2. **Then the unit after *y*.** *…y cinco.*\n\nIf you miss it, there's no shame in asking again. Everyone does: *¿Mande?* or *¿Cuánto?* or *Otra vez, por favor.*\n\nSixty and seventy are the hardest pair. *Se**s**enta* has the **s** of *seis*. *Se**t**enta* has the **t** of *siete*.",
+            "examples": [
+              { "es": "cuarenta y cinco", "en": "45" },
+              { "es": "sesenta y cinco", "en": "65" },
+              { "es": "setenta y cinco", "en": "75" }
+            ]
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "mcq", "q": "¿___ es tu dirección?", "options": ["Qué", "Cuál", "Quién"], "answer": 1, "say": "¿Cuál es tu dirección?" },
+        { "kind": "gapfill", "prompt": "once, doce, trece, ___", "answers": ["catorce"], "en": "11, 12, 13, 14" },
+        { "kind": "tr-es", "en": "My house is small.", "answers": ["Mi casa es pequeña.", "Mi casa es chica."] },
+        { "kind": "mcq", "q": "Mis papás ___ en Inglaterra.", "options": ["son", "están", "tienen"], "answer": 1, "say": "Mis papás están en Inglaterra." },
+        { "kind": "listen", "audio": "Cuesta treinta y cinco dólares.", "q": "How much is it?", "options": ["$25", "$35", "$53"], "answer": 1 }
+      ],
+      "preteach": [
+        { "es": "¿Qué necesita?", "en": "What do you need? (formal)" },
+        { "es": "¿La grande o la pequeña?", "en": "The big one or the small one?" },
+        { "es": "Pásele.", "en": "Come in. / Go ahead. (what sellers say to invite you over)" },
+        { "es": "entonces", "en": "so, then" },
+        { "es": "¿Es lo menos?", "en": "Is that your best price?" },
+        { "es": "Para usted, setenta.", "en": "For you, seventy." },
+        { "es": "Aquí tiene.", "en": "Here you are." },
+        { "es": "todos los domingos", "en": "every Sunday" }
+      ],
+      "dialogue": {
+        "title": "En la pulga",
+        "setting": "Sunday morning at the flea market. Don Toño sells second-hand furniture from the back of his truck.",
+        "role": "Tú",
+        "lines": [
+          { "speaker": "Don Toño", "es": "Buenos días. Pásele. ¿Qué necesita?", "en": "Good morning. Come on in. What do you need?" },
+          { "speaker": "Tú", "es": "Buenos días. ¿Cuánto cuesta la mesa?", "en": "Good morning. How much is the table?" },
+          { "speaker": "Don Toño", "es": "¿Cuál? ¿La grande o la pequeña?", "en": "Which one? The big one or the small one?" },
+          { "speaker": "Tú", "es": "La pequeña.", "en": "The small one." },
+          { "speaker": "Don Toño", "es": "Cuarenta y cinco dólares. Es nueva.", "en": "Forty-five dollars. It's new." },
+          { "speaker": "Tú", "es": "¿Y las sillas? ¿Cuánto cuestan?", "en": "And the chairs? How much are they?" },
+          { "speaker": "Don Toño", "es": "Quince dólares cada una. ¿Cuántas necesita?", "en": "Fifteen dollars each. How many do you need?" },
+          { "speaker": "Tú", "es": "Dos. Entonces, la mesa y dos sillas. ¿Cuánto es?", "en": "Two. So, the table and two chairs. How much is that?" },
+          { "speaker": "Don Toño", "es": "Son setenta y cinco dólares.", "en": "That's seventy-five dollars." },
+          { "speaker": "Tú", "es": "Es un poco caro. ¿Es lo menos?", "en": "It's a bit expensive. Is that your best price?" },
+          { "speaker": "Don Toño", "es": "Para usted, setenta.", "en": "For you, seventy." },
+          { "speaker": "Tú", "es": "Está bien. Aquí tiene: ochenta.", "en": "All right. Here you are: eighty." },
+          { "speaker": "Don Toño", "es": "Y diez de cambio. ¿De dónde es usted?", "en": "And ten in change. Where are you from?" },
+          { "speaker": "Tú", "es": "Soy de Inglaterra, pero ahora vivo en {{town}}.", "en": "I'm from England, but now I live in {{town}}." },
+          { "speaker": "Don Toño", "es": "¡Qué bueno! Aquí estamos todos los domingos.", "en": "That's great! We're here every Sunday." },
+          { "speaker": "Tú", "es": "Muchas gracias, don Toño. ¡Hasta luego!", "en": "Thank you very much, don Toño. See you later!" }
+        ]
+      },
+      "gist": [
+        { "kind": "mcq", "skill": "listening", "q": "What are you doing?", "options": ["Buying furniture", "Ordering lunch", "Asking for directions"], "answer": 0 },
+        { "kind": "mcq", "skill": "listening", "q": "How does the conversation end?", "options": ["You leave without buying", "You buy a table and chairs", "You only buy the chairs"], "answer": 1 }
+      ],
+      "detail": [
+        { "kind": "mcq", "skill": "listening", "q": "The small table costs $45.", "options": ["True", "False", "Not mentioned"], "answer": 0, "say": "Cuarenta y cinco dólares. Es nueva." },
+        { "kind": "mcq", "skill": "listening", "q": "The chairs are $20 each.", "options": ["True", "False", "Not mentioned"], "answer": 1, "say": "Quince dólares cada una.", "explain": "Fifteen dollars each." },
+        { "kind": "mcq", "skill": "listening", "q": "You buy three chairs.", "options": ["True", "False", "Not mentioned"], "answer": 1, "say": "Dos. Entonces, la mesa y dos sillas.", "explain": "You buy two." },
+        { "kind": "mcq", "skill": "listening", "q": "In the end you pay $70.", "options": ["True", "False", "Not mentioned"], "answer": 0, "say": "Para usted, setenta." },
+        { "kind": "mcq", "skill": "listening", "q": "Don Toño is from Reynosa.", "options": ["True", "False", "Not mentioned"], "answer": 2, "explain": "He asks where you're from, but never says where he's from." }
+      ],
+      "find": [
+        { "kind": "tr-es", "en": "Find the Spanish in the conversation for: “How much are they?”", "answers": ["¿Cuánto cuestan?"] },
+        { "kind": "tr-es", "en": "Find the Spanish for: “Which one?”", "answers": ["¿Cuál?"] },
+        { "kind": "tr-es", "en": "Find the Spanish for: “How many do you need?”", "answers": ["¿Cuántas necesita?"] },
+        { "kind": "tr-es", "en": "Find the Spanish for: “Is that your best price?”", "answers": ["¿Es lo menos?"] }
+      ],
+      "reading": {
+        "title": "Taquería Don Chuy",
+        "es": "TAQUERÍA DON CHUY\n\nTaco de bistec: 2 dólares\nTaco de pollo: 1.75\nQuesadilla: 3.50\nAgua fresca: 1.50\nOrden de cinco tacos: 9 dólares\n\nAbierto de lunes a sábado. Cerrado los domingos.\n\nTeléfono: 956 555 0142\nDirección: Calle Nogal 48, {{town}}",
+        "en": "DON CHUY'S TAQUERÍA\n\nSteak taco: 2 dollars\nChicken taco: 1.75\nQuesadilla: 3.50\nFresh fruit drink: 1.50\nOrder of five tacos: 9 dollars\n\nOpen Monday to Saturday. Closed on Sundays.\n\nPhone: 956 555 0142\nAddress: 48 Nogal Street, {{town}}",
+        "glosses": [
+          { "es": "bistec", "en": "steak" },
+          { "es": "pollo", "en": "chicken" },
+          { "es": "agua fresca", "en": "fresh fruit drink" },
+          { "es": "la orden", "en": "order, portion" },
+          { "es": "de lunes a sábado", "en": "from Monday to Saturday" }
+        ],
+        "questions": [
+          { "kind": "mcq", "q": "How much is a chicken taco?", "options": ["$1.50", "$1.75", "$2.00"], "answer": 1, "say": "Taco de pollo: uno setenta y cinco." },
+          { "kind": "mcq", "q": "When is the taquería closed?", "options": ["On Saturdays", "On Sundays", "On Mondays"], "answer": 1, "say": "Cerrado los domingos." },
+          { "kind": "mcq", "q": "How much do two quesadillas cost?", "options": ["$6.00", "$7.00", "$7.50"], "answer": 1, "say": "Son siete dólares." },
+          { "kind": "mcq", "q": "Five steak tacos bought one by one cost $10. How much do you save with the order of five?", "options": ["Nothing", "One dollar", "Two dollars"], "answer": 1, "say": "Orden de cinco tacos: nueve dólares." }
+        ]
+      },
+      "culture": {
+        "title": "La pulga",
+        "body": "Weekend flea markets are a fixture of Valley life. You'll find second-hand furniture and tools, plants, clothes, toys, fruit by the box, and plenty to eat. For a learner they're the best free classroom going: short conversations, real numbers, and patient sellers.\n\nA few customs make it go smoothly.\n\n- **Greet first.** *Buenos días* before anything else, to every stall.\n- **Sellers call you in.** *Pásele* means “come and look”. It isn't pressure.\n- **Bring cash**, in small notes.\n- **Bargain gently, and only on goods.** For furniture or tools, *¿Es lo menos?* is the polite way to ask for a better price. Food has fixed prices: don't haggle over tacos.\n- **Use usted** with sellers, and *don* or *doña* if you learn their name.\n\nIf a number goes past too fast, *¿Mande?* or *¿Cuánto?* gets it repeated. Nobody minds."
+      },
+      "exit": [
+        { "kind": "listen", "audio": "Son setenta y cinco dólares.", "q": "What is the total?", "options": ["$65", "$75", "$57"], "answer": 1 },
+        { "kind": "gapfill", "prompt": "¿Cuánto ___ las sillas?", "answers": ["cuestan"], "en": "How much are the chairs?" },
+        { "kind": "mcq", "skill": "vocab", "q": "*Aquí tiene* means…", "options": ["Here you are", "He's here", "Do you have it?"], "answer": 0, "say": "Aquí tiene." }
+      ],
+      "homework": "Practise your phone number in Spanish, one digit at a time, until you can say it without stopping. Then your age and your house number."
+    },
+
+    "wed": {
+      "type": "practice",
+      "objective": "Choose the right question word and use numbers quickly.",
+      "criteria": [
+        "I can match each question word to the answer it expects",
+        "I can write any number to 100 in words",
+        "I can fix the mistakes English speakers make in questions"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "Before you practise",
+            "body": "Match the question word to the kind of answer you want.\n\nFor numbers, keep three patterns apart: **-ce** (11 to 15), **dieci-** (16 to 19), and **tens + y + unit** (31 to 99). The twenties are one word: *veinti-*.",
+            "table": {
+              "head": ["You want…", "Ask", "Example answer"],
+              "rows": [
+                ["a thing or a definition", "*¿qué?*", "*Es una mesa.*"],
+                ["a person", "*¿quién?*", "*Es mi tío.*"],
+                ["a place", "*¿dónde?*", "*Está en casa.*"],
+                ["a day or time", "*¿cuándo?*", "*El sábado.*"],
+                ["a description", "*¿cómo?*", "*Es grande.*"],
+                ["an amount", "*¿cuánto?*", "*Veinte dólares.*"],
+                ["one out of several", "*¿cuál?*", "*El rojo.*"],
+                ["a reason", "*¿por qué?*", "*Porque…*"]
+              ]
+            }
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "The answer is *El sábado.* What was the question word?", "options": ["¿Dónde?", "¿Cuándo?", "¿Cuánto?"], "answer": 1, "say": "¿Cuándo?" },
+          { "kind": "mcq", "q": "How do you write 19?", "options": ["diecinueve", "noventa", "diez nueve"], "answer": 0, "say": "diecinueve" }
+        ],
+        "longer": [
+          {
+            "title": "Numbers: the three families",
+            "body": "**The -ce family, 11 to 15.** *once, doce, trece, catorce, quince.*\n\n**The dieci- family, 16 to 19.** *dieciséis, diecisiete, dieciocho, diecinueve.* Ten-and-six, ten-and-seven…\n\n**The -enta family, 30 to 90.** *treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa.* Add *y* and a unit: *cuarenta y seis*.\n\nThe two that are neither: *veinte* (20), with its one-word twenties (*veintitrés*), and *cien* (100).\n\nCareful with look-alikes: *catorce* 14 and *cuarenta* 40; *quince* 15 and *cincuenta* 50."
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "tr-en", "es": "¿Cuántas sillas necesita?", "model": "How many chairs do you need?" },
+        { "kind": "gapfill", "prompt": "Son setenta ___ cinco dólares.", "answers": ["y"], "en": "That's seventy-five dollars." },
+        { "kind": "mcq", "q": "Las tortillas están ___.", "options": ["caliente", "calientes"], "answer": 1, "say": "Las tortillas están calientes." },
+        { "kind": "listen", "audio": "Quince dólares cada una.", "q": "How much is each one?", "options": ["$5", "$15", "$50"], "answer": 1 },
+        { "kind": "fix", "wrong": "Estoy hambre.", "answers": ["Tengo hambre."], "en": "I'm hungry.", "explain": "Hunger is something you have." }
+      ],
+      "items": [
+        { "kind": "mcq", "q": "¿___ es tu maestra de español? —Mariana.", "options": ["Qué", "Quién", "Cuál"], "answer": 1, "say": "¿Quién es tu maestra de español?" },
+        { "kind": "mcq", "q": "¿___ están los niños? —En la escuela.", "options": ["Dónde", "Cuándo", "Cómo"], "answer": 0, "say": "¿Dónde están los niños?" },
+        { "kind": "mcq", "q": "¿___ es la carne asada? —El sábado.", "options": ["Dónde", "Por qué", "Cuándo"], "answer": 2, "say": "¿Cuándo es la carne asada?" },
+        { "kind": "mcq", "q": "¿___ estás cansado? —Porque tengo mucho trabajo.", "options": ["Por qué", "Cómo", "Cuánto"], "answer": 0, "say": "¿Por qué estás cansado?" },
+        { "kind": "mcq", "q": "¿___ es tu carro, el rojo o el azul?", "options": ["Qué", "Cuál", "Quién"], "answer": 1, "say": "¿Cuál es tu carro, el rojo o el azul?" },
+        { "kind": "mcq", "q": "¿___ hermanas tienes?", "options": ["Cuánto", "Cuántos", "Cuántas"], "answer": 2, "say": "¿Cuántas hermanas tienes?", "explain": "*Hermanas* is feminine and plural." },
+        { "kind": "mcq", "q": "Which number is *cuarenta y ocho*?", "options": ["48", "84", "14"], "answer": 0, "say": "cuarenta y ocho" },
+        { "kind": "mcq", "q": "Which is 13?", "options": ["tres", "trece", "treinta"], "answer": 1, "say": "trece" },
+        { "kind": "mcq", "q": "Which is 92?", "options": ["noventa y dos", "nueve y dos", "veintinueve"], "answer": 0, "say": "noventa y dos" },
+        { "kind": "match", "pairs": [["¿qué?", "what?"], ["¿quién?", "who?"], ["¿dónde?", "where?"], ["¿cuándo?", "when?"], ["¿por qué?", "why?"], ["¿cuál?", "which?"]] },
+        { "kind": "match", "pairs": [["once", "11"], ["quince", "15"], ["veinte", "20"], ["cincuenta", "50"], ["setenta", "70"], ["cien", "100"]] },
+        { "kind": "grid", "title": "Write each number in words", "rows": [["30", "treinta"], ["40", "cuarenta"], ["50", "cincuenta"], ["60", "sesenta"], ["70", "setenta"], ["80", "ochenta"], ["90", "noventa"]] },
+        { "kind": "grid", "title": "Write each number in words", "rows": [["11", "once"], ["12", "doce"], ["13", "trece"], ["14", "catorce"], ["15", "quince"], ["16", "dieciséis"]] },
+        { "kind": "gapfill", "prompt": "¿___ está el baño?", "answers": ["Dónde"], "en": "Where's the toilet?" },
+        { "kind": "gapfill", "prompt": "¿___ años tiene tu hija?", "answers": ["Cuántos"], "en": "How old is your daughter?" },
+        { "kind": "gapfill", "prompt": "¿___ es el señor alto?", "answers": ["Quién"], "en": "Who's the tall man?" },
+        { "kind": "gapfill", "prompt": "¿___ es tu casa? ¿Es grande?", "answers": ["Cómo"], "en": "What's your house like? Is it big?" },
+        { "kind": "gapfill", "prompt": "Estoy contento ___ hoy es sábado.", "answers": ["porque"], "en": "I'm happy because today is Saturday." },
+        { "kind": "gapfill", "prompt": "Tengo ___ años. (26)", "answers": ["veintiséis"], "en": "I'm twenty-six." },
+        { "kind": "gapfill", "prompt": "La mesa cuesta ___ dólares. (55)", "answers": ["cincuenta y cinco"], "en": "The table costs fifty-five dollars." },
+        { "kind": "builder", "en": "How much are the tacos?", "answer": "¿Cuánto cuestan los tacos?", "extra": ["cuesta"] },
+        { "kind": "builder", "en": "What's your phone number?", "answer": "¿Cuál es tu número de teléfono?", "extra": ["Qué"] },
+        { "kind": "builder", "en": "Why are you here?", "answer": "¿Por qué estás aquí?", "extra": ["Porque"] },
+        { "kind": "builder", "en": "How many children does Javier have?", "answer": "¿Cuántos hijos tiene Javier?", "extra": ["Cuánto"] },
+        { "kind": "dictation", "es": "Son cuarenta y dos dólares.", "en": "That's forty-two dollars." },
+        { "kind": "dictation", "es": "¿Cuándo es tu cumpleaños?", "en": "When is your birthday?" },
+        { "kind": "fix", "wrong": "¿Dónde tu casa está?", "answers": ["¿Dónde está tu casa?"], "en": "Where is your house?", "explain": "The verb comes straight after the question word." },
+        { "kind": "fix", "wrong": "¿Qué es tu dirección?", "answers": ["¿Cuál es tu dirección?"], "en": "What's your address?", "explain": "Picking out one address: *cuál*." },
+        { "kind": "fix", "wrong": "¿Cuánto personas hay?", "answers": ["¿Cuántas personas hay?"], "en": "How many people are there?", "explain": "*Personas* is feminine and plural: *cuántas*." },
+        { "kind": "fix", "wrong": "Tengo cuarenta dos años.", "answers": ["Tengo cuarenta y dos años."], "en": "I'm forty-two.", "explain": "Tens, *y*, unit." },
+        { "kind": "tr-es", "en": "How much is it? (the total)", "answers": ["¿Cuánto es?", "¿Cuánto cuesta?", "¿Cuánto es todo?"] },
+        { "kind": "tr-es", "en": "Who is she?", "answers": ["¿Quién es?", "¿Quién es ella?", "¿Ella quién es?"] },
+        { "kind": "tr-es", "en": "Where is the shop?", "answers": ["¿Dónde está la tienda?"] },
+        { "kind": "tr-en", "es": "¿Por qué está cerrada la tienda?", "model": "Why is the shop closed?" },
+        { "kind": "tr-en", "es": "Mi abuelo tiene noventa y un años.", "model": "My grandfather is ninety-one." }
+      ],
+      "exit": [
+        { "kind": "gapfill", "prompt": "¿___ cuesta esto?", "answers": ["Cuánto"], "en": "How much does this cost?" },
+        { "kind": "fix", "wrong": "¿Porque estás aquí?", "answers": ["¿Por qué estás aquí?"], "en": "Why are you here?", "explain": "The question is two words with an accent." },
+        { "kind": "tr-es", "en": "I'm thirty-eight.", "answers": ["Tengo treinta y ocho años.", "Yo tengo treinta y ocho años."] }
+      ],
+      "homework": "Write down five questions you'd like to ask a neighbour or coworker, in Spanish. Save any word you had to look up with the + button. You'll use them tomorrow and on Saturday."
+    },
+
+    "thu": {
+      "type": "production",
+      "objective": "Ask and answer real questions, and give a one-minute introduction without notes.",
+      "criteria": [
+        "I can answer five questions with numbers and reasons",
+        "I can ask someone six questions about their life",
+        "I can introduce myself for a minute and end with questions"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "Your question kit",
+            "body": "A month ago you couldn't ask any of these. Today you ask and answer all of them.",
+            "examples": [
+              { "es": "¿Cómo te llamas?", "en": "What's your name?" },
+              { "es": "¿De dónde eres?", "en": "Where are you from?" },
+              { "es": "¿Cuántos años tienes?", "en": "How old are you?" },
+              { "es": "¿Dónde está tu casa?", "en": "Where's your house?" },
+              { "es": "¿Cuántos hermanos tienes?", "en": "How many brothers and sisters do you have?" },
+              { "es": "¿Cómo es tu trabajo?", "en": "What's your job like?" },
+              { "es": "¿Por qué estás en el Valle?", "en": "Why are you in the Valley?" },
+              { "es": "¿Cuál es tu número de teléfono?", "en": "What's your phone number?" }
+            ]
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "Which question gets the answer *Porque mi trabajo está aquí*?", "options": ["¿Dónde estás?", "¿Por qué estás aquí?", "¿Cómo estás?"], "answer": 1, "say": "¿Por qué estás aquí?" },
+          { "kind": "gapfill", "prompt": "¿___ hermanos tienes?", "answers": ["Cuántos"], "en": "How many brothers and sisters do you have?" }
+        ],
+        "longer": [
+          {
+            "title": "Keeping a conversation going",
+            "body": "A conversation is a rally, not a quiz. Three moves keep it alive.\n\n1. **Answer, then add.** *Tengo dos hermanos. Están en Inglaterra.*\n2. **Give a reason with *porque*.** *Estoy en el Valle porque mi trabajo está aquí.*\n3. **Send it back.** *¿Y tú?* or *¿Y usted?*\n\nWhen you're asked something you can't answer in Spanish yet, say so and ask for the word: *No sé. ¿Cómo se dice … en español?* That is still Spanish, and it's still a conversation."
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "gapfill", "prompt": "¿Cuánto ___ los tacos?", "answers": ["cuestan"], "en": "How much are the tacos?" },
+        { "kind": "mcq", "q": "*Para usted, setenta.* How much?", "options": ["$60", "$70", "$17"], "answer": 1, "say": "Para usted, setenta." },
+        { "kind": "tr-es", "en": "I have a red car.", "answers": ["Tengo un carro rojo.", "Yo tengo un carro rojo.", "Tengo un coche rojo."] },
+        { "kind": "dictation", "es": "¿Cuál es tu número de teléfono?", "en": "What's your phone number?" },
+        { "kind": "mcq", "q": "Soy de Inglaterra, pero ahora ___ en Texas.", "options": ["soy", "estoy", "tengo"], "answer": 1, "say": "Soy de Inglaterra, pero ahora estoy en Texas." }
+      ],
+      "speaking": [
+        { "kind": "speak", "prompt": "Question 1 of 5. Say your real age.", "es": "¿Cuántos años tienes?", "model": "Tengo treinta y cinco años.", "modelEn": "I'm thirty-five. (Yours will differ. Before años, 21 and 31 are veintiún and treinta y un.)" },
+        { "kind": "speak", "prompt": "Question 2 of 5. Count everyone, yourself included.", "es": "¿Cuántas personas hay en tu familia?", "model": "Somos cinco: mis papás, mi hermano, mi hermana y yo.", "modelEn": "There are five of us: my parents, my brother, my sister and me." },
+        { "kind": "speak", "prompt": "Question 3 of 5. Say it digit by digit. Use a made-up number if you prefer.", "es": "¿Cuál es tu número de teléfono?", "model": "Mi número es nueve, cinco, seis, cinco, cinco, cinco, cero, uno, cuatro, dos.", "modelEn": "My number is 956 555 0142." },
+        { "kind": "speak", "prompt": "Question 4 of 5.", "es": "¿Dónde está tu casa? ¿Está cerca de aquí?", "model": "Mi casa está en {{town}}. No está lejos. Está cerca de un parque.", "modelEn": "My house is in {{town}}. It's not far. It's near a park." },
+        { "kind": "speak", "prompt": "Question 5 of 5. Give a reason with *porque*.", "es": "¿Por qué estás en el Valle?", "model": "Estoy en el Valle porque mi trabajo está aquí.", "modelEn": "I'm in the Valley because my job is here." },
+        { "kind": "speak", "prompt": "Now you ask. You want to find out six things about Javier. Ask each as a full question:\n\n- his age\n- where his parents are\n- how many brothers and sisters he has\n- what his house is like\n- his phone number\n- why he is happy today", "model": "¿Cuántos años tienes? ¿Dónde están tus papás? ¿Cuántos hermanos tienes? ¿Cómo es tu casa? ¿Cuál es tu número de teléfono? ¿Por qué estás contento hoy?", "modelEn": "How old are you? Where are your parents? How many brothers and sisters do you have? What's your house like? What's your phone number? Why are you happy today?" },
+        { "kind": "speak", "prompt": "Your month-one introduction. Speak for a full minute with no notes: greeting, name, where you're from and where you live, your age, your family, your home, how you are today. Finish with two questions for the listener. You have 60 seconds to plan. This is the milestone for month one, so when it feels ready, record it in Progress.", "plan": 60, "model": "Buenas tardes. Me llamo {{name}} y soy de Inglaterra, pero ahora vivo en {{town}}. Tengo treinta y cinco años. Mi familia está en Inglaterra. Tengo un hermano y una hermana. Mis papás tienen sesenta y dos años. Aquí tengo una casa pequeña en una calle tranquila. Tiene dos cuartos y un patio con un árbol grande. Mis vecinos son muy amables. Hoy estoy {contento|contenta}, pero tengo calor. ¿Y usted? ¿De dónde es? ¿Tiene familia aquí?", "modelEn": "Good afternoon. My name is {{name}} and I'm from England, but now I live in {{town}}. I'm thirty-five. My family is in England. I have a brother and a sister. My parents are sixty-two. Here I have a small house on a quiet street. It has two bedrooms and a yard with a big tree. My neighbours are very kind. Today I'm happy, but I'm hot. And you? Where are you from? Do you have family here? (An example only. Yours should be true.)" }
+      ],
+      "writing": {
+        "kind": "writing",
+        "task": "Write your profile for a language-exchange website, where Spanish speakers who want to practise English look for partners. Say who you are, your age, where you're from and where you live, something about your family and your home, and why you're learning Spanish (*Estoy aprendiendo español porque…*). Finish with three questions for your future partner.",
+        "checklist": [
+          "My age uses tengo … años, with the number written as a word",
+          "I gave one reason with porque",
+          "I asked three questions, each with ¿ and ?",
+          "Each question word has its accent mark",
+          "Adjectives match their nouns"
+        ],
+        "model": "Hola. Me llamo {{name}} y tengo treinta y cinco años. Soy de Inglaterra, pero ahora vivo en {{town}}, Texas. Mi familia está en Inglaterra. Tengo un hermano y una hermana. Tengo una casa pequeña y un gato viejo. Estoy aprendiendo español porque mis vecinos y mis compañeros de trabajo son mexicanos, y son muy amables. ¿Cómo te llamas? ¿De dónde eres? ¿Por qué necesitas inglés?",
+        "modelEn": "Hello. My name is {{name}} and I'm thirty-five. I'm from England, but now I live in {{town}}, Texas. My family is in England. I have a brother and a sister. I have a small house and an old cat. I'm learning Spanish because my neighbours and coworkers are Mexican, and they're very kind. What's your name? Where are you from? Why do you need English?",
+        "min": 60,
+        "max": 110
+      },
+      "mixing": [
+        { "kind": "mcq", "q": "¿Cuánto cuestan las trocas ___?", "options": ["nuevo", "nuevas", "nuevos"], "answer": 1, "say": "¿Cuánto cuestan las trocas nuevas?", "explain": "Last week's point: the adjective matches *trocas*, feminine and plural." },
+        { "kind": "mcq", "q": "¿___ sillas blancas hay?", "options": ["Cuánto", "Cuántos", "Cuántas"], "answer": 2, "say": "¿Cuántas sillas blancas hay?" },
+        { "kind": "gapfill", "prompt": "¿Cómo ___ tus vecinos? ¿Son simpáticos?", "answers": ["son"], "en": "What are your neighbours like? Are they nice?" },
+        { "kind": "fix", "wrong": "¿Cuál es el casa de Javier?", "answers": ["¿Cuál es la casa de Javier?"], "en": "Which is Javier's house?", "explain": "*Casa* is feminine: *la casa*." },
+        { "kind": "tr-es", "en": "Why is the house expensive? Because it's new.", "answers": ["¿Por qué es cara la casa? Porque es nueva.", "¿Por qué la casa es cara? Porque es nueva.", "¿Por qué es cara la casa? Porque está nueva."] }
+      ],
+      "exit": [
+        { "kind": "tr-es", "en": "How many brothers and sisters do you have? (informal)", "answers": ["¿Cuántos hermanos tienes?", "¿Cuántos hermanos tienes tú?", "¿Tú cuántos hermanos tienes?"] },
+        { "kind": "gapfill", "prompt": "Estoy aquí ___ mi trabajo está aquí.", "answers": ["porque"], "en": "I'm here because my job is here." },
+        { "kind": "builder", "en": "My house is near a park.", "answer": "Mi casa está cerca de un parque", "extra": ["es"] }
+      ],
+      "homework": "Ask one real person one real question in Spanish today, and listen to the whole answer: *¿De dónde es usted?* *¿Cuántos hijos tiene?* *¿Cuánto cuesta?*"
+    },
+
+    "fri": {
+      "type": "assessment",
+      "objective": "Show what you can do with questions and numbers at the end of your first month.",
+      "criteria": [
+        "I can choose and build questions correctly",
+        "I can understand numbers and prices when I hear them",
+        "I can put everyday questions into Spanish"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "The week on one screen",
+            "body": "**Questions.** *¿Qué? ¿Quién? ¿Dónde? ¿Cuándo? ¿Cómo? ¿Cuánto? ¿Cuál? ¿Por qué?* Question word, then verb. No “do”. *Cuánto* agrees before a noun. *Cuál* for picking one out. *Por qué* asks, *porque* answers.\n\n**Numbers.** -ce for 11 to 15, *dieci-* for 16 to 19, *veinti-* for 21 to 29, then tens + *y* + unit. *Cien* is 100.\n\n**Prices.** *¿Cuánto cuesta? ¿Cuánto cuestan? ¿Cuánto es?*\n\nThis test closes unit 1. After it, record your one-minute introduction in Progress."
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "Which is correct?", "options": ["¿Cuál es tu número de teléfono?", "¿Qué es tu número de teléfono?"], "answer": 0, "say": "¿Cuál es tu número de teléfono?" },
+          { "kind": "mcq", "q": "Which is 60?", "options": ["sesenta", "setenta"], "answer": 0, "say": "sesenta" }
+        ],
+        "longer": [
+          {
+            "title": "Two last reminders",
+            "body": "**Sixty and seventy.** *Se**s**enta* goes with *sei**s***. *Se**t**enta* goes with *sie**t**e*.\n\n**The y.** Every number from 31 to 99 that isn't a round ten has a *y* in the middle: *cuarenta **y** seis*. The twenties hide it inside one word: *veintiséis*."
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "mcq", "skill": "vocab", "q": "What is *la pulga*?", "options": ["A flea market", "A pickup truck", "A cookout"], "answer": 0, "say": "la pulga" },
+        { "kind": "gapfill", "prompt": "¿___ es tu cumpleaños?", "answers": ["Cuándo"], "en": "When is your birthday?" },
+        { "kind": "mcq", "q": "Which is 14?", "options": ["cuatro", "catorce", "cuarenta"], "answer": 1, "say": "catorce" },
+        { "kind": "builder", "en": "Is that your best price?", "answer": "¿Es lo menos?", "extra": ["más"] },
+        { "kind": "tr-en", "es": "¿Por qué está cerrado?", "model": "Why is it closed?" }
+      ],
+      "items": [
+        { "kind": "mcq", "skill": "grammar", "q": "¿___ está tu familia? —En Inglaterra.", "options": ["Quién", "Dónde", "Cuándo"], "answer": 1, "say": "¿Dónde está tu familia?" },
+        { "kind": "mcq", "skill": "grammar", "q": "¿___ hijos tiene Javier?", "options": ["Cuánto", "Cuántos", "Cuántas"], "answer": 1, "say": "¿Cuántos hijos tiene Javier?" },
+        { "kind": "gapfill", "skill": "grammar", "prompt": "¿___ es la señora baja? —Es mi tía Elena.", "answers": ["Quién"], "en": "Who's the short lady? —She's my aunt Elena." },
+        { "kind": "gapfill", "skill": "grammar", "prompt": "¿___ estás contento? —Porque hoy es viernes.", "answers": ["Por qué"], "en": "Why are you happy? —Because today is Friday." },
+        { "kind": "gapfill", "skill": "grammar", "prompt": "Tengo treinta ___ nueve años.", "answers": ["y"], "en": "I'm thirty-nine." },
+        { "kind": "gapfill", "skill": "grammar", "prompt": "¿Cuánto ___ la mesa?", "answers": ["cuesta"], "en": "How much is the table?" },
+        { "kind": "fix", "skill": "grammar", "wrong": "¿Dónde Carla está?", "answers": ["¿Dónde está Carla?"], "en": "Where is Carla?", "explain": "Verb straight after the question word." },
+        { "kind": "grid", "skill": "grammar", "title": "Write each number in words", "rows": [["12", "doce"], ["15", "quince"], ["20", "veinte"], ["40", "cuarenta"], ["70", "setenta"], ["100", "cien"]] },
+
+        { "kind": "mcq", "skill": "vocab", "q": "What does *cerca* mean?", "options": ["closed", "near", "expensive"], "answer": 1, "say": "cerca" },
+        { "kind": "mcq", "skill": "vocab", "q": "How do you say “tomorrow”?", "options": ["hoy", "mañana", "ahora"], "answer": 1, "say": "mañana" },
+        { "kind": "match", "skill": "vocab", "pairs": [["el precio", "price"], ["el cambio", "change"], ["la dirección", "address"], ["abierto", "open"], ["cerrado", "closed"]] },
+        { "kind": "gapfill", "skill": "vocab", "prompt": "Tengo una ___. (question)", "answers": ["pregunta"], "en": "I have a question." },
+
+        { "kind": "listen", "skill": "listening", "audio": "La mesa cuesta cuarenta y cinco dólares.", "q": "How much is the table?", "options": ["$45", "$54", "$35"], "answer": 0 },
+        { "kind": "listen", "skill": "listening", "audio": "Mi abuela tiene setenta y ocho años.", "q": "How old is the grandmother?", "options": ["68", "78", "87"], "answer": 1 },
+        { "kind": "listen", "skill": "listening", "audio": "Mi número es nueve, cinco, seis, dos, cero, cuatro.", "q": "Type the six digits you hear.", "answers": ["956204", "956 204", "9 5 6 2 0 4"] },
+        { "kind": "dictation", "skill": "listening", "es": "¿Cuánto cuestan los tacos?", "en": "How much are the tacos?" },
+
+        { "kind": "tr-es", "skill": "translation", "en": "How much is it? Twenty dollars.", "answers": ["¿Cuánto es? Veinte dólares.", "¿Cuánto cuesta? Veinte dólares.", "¿Cuánto es? Son veinte dólares.", "¿Cuánto cuesta? Cuesta veinte dólares."] },
+        { "kind": "tr-es", "skill": "translation", "en": "Where is your house? (informal)", "answers": ["¿Dónde está tu casa?"] },
+        { "kind": "tr-es", "skill": "translation", "en": "Why are you here? Because my family is here.", "answers": ["¿Por qué estás aquí? Porque mi familia está aquí.", "¿Por qué está aquí? Porque mi familia está aquí."] },
+        { "kind": "tr-en", "skill": "translation", "es": "¿Cuántas personas hay en tu familia?", "model": "How many people are there in your family?" }
+      ],
+      "targets": {
+        "grammar": "Repeat Wednesday's lesson, paying attention to which question word each answer calls for.",
+        "vocab": "Review your flashcards daily and say each number aloud as it comes up, not just in your head.",
+        "listening": "Replay Tuesday's pulga conversation at Natural speed with the text hidden and write down every price.",
+        "translation": "Run the week 4 Build drill in Speak again: it is almost all questions, English to Spanish."
+      },
+      "exit": [
+        { "kind": "mcq", "q": "*¿Cuánto es?* asks for…", "options": ["the total price", "the number of things", "the time"], "answer": 0, "say": "¿Cuánto es?" },
+        { "kind": "gapfill", "prompt": "cincuenta, sesenta, setenta, ___", "answers": ["ochenta"], "en": "50, 60, 70, 80" },
+        { "kind": "tr-es", "en": "What's this?", "answers": ["¿Qué es esto?", "¿Qué es?"] }
+      ],
+      "homework": "You've finished unit 1. Open Progress, find the month 1 milestone and record your one-minute introduction with no notes. Keep the recording: in six months you'll want to hear how far you've come."
+    }
+  },
+
+  "speak": [
+    { "en": "What's this?", "es": "¿Qué es esto?" },
+    { "en": "Who's the tall man?", "es": "¿Quién es el señor alto?" },
+    { "en": "Where's the toilet?", "es": "¿Dónde está el baño?" },
+    { "en": "Where are your parents?", "es": "¿Dónde están tus papás?" },
+    { "en": "When is your birthday?", "es": "¿Cuándo es tu cumpleaños?" },
+    { "en": "What's your house like?", "es": "¿Cómo es tu casa?" },
+    { "en": "How much does it cost?", "es": "¿Cuánto cuesta?" },
+    { "en": "How much are the tacos?", "es": "¿Cuánto cuestan los tacos?" },
+    { "en": "How much is it altogether?", "es": "¿Cuánto es?" },
+    { "en": "How many chairs do you need? (formal)", "es": "¿Cuántas sillas necesita?" },
+    { "en": "How many brothers and sisters do you have?", "es": "¿Cuántos hermanos tienes?" },
+    { "en": "What's your phone number?", "es": "¿Cuál es tu número de teléfono?" },
+    { "en": "Which is your car?", "es": "¿Cuál es tu carro?" },
+    { "en": "Why are you here?", "es": "¿Por qué estás aquí?" },
+    { "en": "Because my job is here.", "es": "Porque mi trabajo está aquí." },
+    { "en": "It costs fifteen dollars.", "es": "Cuesta quince dólares." },
+    { "en": "That's seventy-five dollars.", "es": "Son setenta y cinco dólares." },
+    { "en": "It's a bit expensive.", "es": "Es un poco caro." },
+    { "en": "Is that your best price?", "es": "¿Es lo menos?" },
+    { "en": "Here you are.", "es": "Aquí tiene." },
+    { "en": "I'm thirty-five years old.", "es": "Tengo treinta y cinco años." },
+    { "en": "My grandmother is eighty.", "es": "Mi abuela tiene ochenta años." },
+    { "en": "The shop is nearby.", "es": "La tienda está cerca." },
+    { "en": "The taquería is closed on Sundays.", "es": "La taquería está cerrada los domingos." },
+    { "en": "I have a question.", "es": "Tengo una pregunta." },
+    { "en": "I need two chairs.", "es": "Necesito dos sillas." }
+  ],
+
+  "saturday": {
+    "topic": "Getting to know someone: ask the questions",
+    "questions": [
+      { "es": "¿Cuántos hermanos tienes?", "en": "How many brothers and sisters do you have?" },
+      { "es": "¿Dónde está tu familia?", "en": "Where is your family?" },
+      { "es": "¿Cómo es tu trabajo?", "en": "What's your job like?" },
+      { "es": "¿Cuál es tu comida favorita?", "en": "What's your favourite food?" },
+      { "es": "¿Por qué estás en el Valle?", "en": "Why are you in the Valley?" }
+    ],
+    "phrases": [
+      { "es": "Tengo … años.", "en": "I'm … years old." },
+      { "es": "Somos cinco en mi familia.", "en": "There are five of us in my family." },
+      { "es": "Estoy aquí porque mi trabajo está aquí.", "en": "I'm here because my job is here." },
+      { "es": "Estoy aprendiendo español porque…", "en": "I'm learning Spanish because…" },
+      { "es": "¿Y tú?", "en": "And you?" },
+      { "es": "¿Por qué?", "en": "Why?" },
+      { "es": "¿Cuánto cuesta?", "en": "How much does it cost?" },
+      { "es": "¡Qué caro!", "en": "How expensive!" },
+      { "es": "Tengo una pregunta.", "en": "I have a question." },
+      { "es": "No sé.", "en": "I don't know." }
+    ],
+    "rescue": [
+      { "es": "¿Cómo se dice … en español?", "en": "How do you say … in Spanish?" },
+      { "es": "¿Qué significa …?", "en": "What does … mean?" },
+      { "es": "Más despacio, por favor.", "en": "Slower, please." },
+      { "es": "¿Mande?", "en": "Sorry? Pardon?" },
+      { "es": "Otra vez, por favor.", "en": "Again, please." }
+    ]
+  },
+
+  "pool": [
+    { "kind": "mcq", "q": "¿___ es esto? —Es una quesadilla.", "options": ["Qué", "Quién", "Dónde"], "answer": 0, "say": "¿Qué es esto?" },
+    { "kind": "mcq", "q": "¿___ es tu maestra, la alta o la baja?", "options": ["Qué", "Cuál", "Cómo"], "answer": 1, "say": "¿Cuál es tu maestra, la alta o la baja?" },
+    { "kind": "mcq", "q": "Which number is *ochenta y tres*?", "options": ["38", "83", "93"], "answer": 1, "say": "ochenta y tres" },
+    { "kind": "mcq", "q": "Which is 17?", "options": ["setenta", "diecisiete", "siete"], "answer": 1, "say": "diecisiete" },
+    { "kind": "mcq", "q": "¿___ agua necesitas?", "options": ["Cuánto", "Cuánta", "Cuántas"], "answer": 1, "say": "¿Cuánta agua necesitas?", "explain": "*Agua* is feminine: *cuánta*." },
+    { "kind": "match", "pairs": [["doce", "12"], ["trece", "13"], ["catorce", "14"], ["treinta", "30"], ["cuarenta", "40"], ["noventa", "90"]] },
+    { "kind": "gapfill", "prompt": "¿___ está la escuela? ¿Está lejos?", "answers": ["Dónde"], "en": "Where's the school? Is it far?" },
+    { "kind": "gapfill", "prompt": "¿___ son las muchachas? —Son mis primas.", "answers": ["Quiénes", "Quién"], "en": "Who are the young women? —They're my cousins." },
+    { "kind": "gapfill", "prompt": "Mi papá tiene ___ años. (61)", "answers": ["sesenta y un", "sesenta y uno"], "en": "My dad is sixty-one.", "explain": "Before a noun, *uno* shortens to *un*: *sesenta y un años*." },
+    { "kind": "gapfill", "prompt": "Son ___ dólares. (18)", "answers": ["dieciocho"], "en": "That's eighteen dollars." },
+    { "kind": "gapfill", "prompt": "¿Cuánto ___ esto?", "answers": ["cuesta"], "en": "How much does this cost?" },
+    { "kind": "gapfill", "prompt": "No estoy en el trabajo ___ hoy es domingo.", "answers": ["porque"], "en": "I'm not at work because today is Sunday." },
+    { "kind": "builder", "en": "Who is your neighbour?", "answer": "¿Quién es tu vecino?", "extra": ["Cuál"] },
+    { "kind": "builder", "en": "When are you at home?", "answer": "¿Cuándo estás en casa?", "extra": ["Dónde"] },
+    { "kind": "builder", "en": "That's ninety-nine dollars.", "answer": "Son noventa y nueve dólares" },
+    { "kind": "builder", "en": "How much do the chairs cost?", "answer": "¿Cuánto cuestan las sillas?", "extra": ["Cuántas"] },
+    { "kind": "fix", "wrong": "¿Cuánto hermanos tienes?", "answers": ["¿Cuántos hermanos tienes?"], "en": "How many brothers and sisters do you have?", "explain": "*Cuántos* agrees with *hermanos*." },
+    { "kind": "fix", "wrong": "¿Cómo tu casa es?", "answers": ["¿Cómo es tu casa?"], "en": "What's your house like?", "explain": "Verb after the question word." },
+    { "kind": "fix", "wrong": "Son veinte y tres dólares.", "answers": ["Son veintitrés dólares."], "en": "That's twenty-three dollars.", "explain": "The twenties are one word: *veintitrés*." },
+    { "kind": "tr-es", "en": "Who are they?", "answers": ["¿Quiénes son?", "¿Quiénes son ellos?", "¿Quiénes son ellas?"] },
+    { "kind": "tr-es", "en": "What's your address?", "answers": ["¿Cuál es tu dirección?", "¿Cuál es su dirección?"] },
+    { "kind": "tr-es", "en": "It costs sixty dollars.", "answers": ["Cuesta sesenta dólares.", "Son sesenta dólares."] },
+    { "kind": "tr-en", "es": "¿Está abierta la tienda mañana?", "model": "Is the shop open tomorrow?" },
+    { "kind": "dictation", "es": "Tengo veintidós años.", "en": "I'm twenty-two." }
+  ]
+}

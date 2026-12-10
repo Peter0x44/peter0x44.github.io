@@ -1,5 +1,5 @@
 {
-  "availableWeeks": [1],
+  "availableWeeks": [1, 2, 3, 4],
   "units": [
     { "unit": 1, "title": "¡Mucho gusto!", "theme": "Introduce yourself, your family, where you live and work, and ask the same back.",
       "canDo": ["Introduce yourself and say where you're from", "Talk about your family and your age", "Describe people and things", "Ask basic questions and handle numbers to 100"],
