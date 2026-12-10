@@ -1,0 +1,27 @@
+{
+  "unit": 1,
+  "title": "Words you already own",
+  "intro": "You already know hundreds of Spanish words, because English and Spanish share them. English words that end in A L, like normal, legal and ideal, are usually the same in Spanish. You only change the sound: every vowel is clear, and the stress goes on the last syllable. Nor-MAL. Le-GAL. Words that end in I B L E or A B L E work too: possible becomes po-SI-ble, probable becomes pro-BA-ble. Add one small word, es, which means it is, and you can make real sentences. To say it is not, put no in front: no es. I will say the English. You say the Spanish out loud before you hear it. Don't worry about being right. Just try.",
+  "prompts": [
+    { "en": "It is normal.", "es": "Es normal." },
+    { "en": "It is not normal.", "es": "No es normal." },
+    { "en": "It is legal.", "es": "Es legal." },
+    { "en": "It is not legal.", "es": "No es legal." },
+    { "en": "It is ideal.", "es": "Es ideal." },
+    { "en": "It is natural.", "es": "Es natural." },
+    { "en": "It is very natural.", "es": "Es muy natural." },
+    { "en": "It is local.", "es": "Es local." },
+    { "en": "It is not personal.", "es": "No es personal." },
+    { "en": "It is possible.", "es": "Es posible." },
+    { "en": "It is not possible.", "es": "No es posible." },
+    { "en": "It is probable.", "es": "Es probable." },
+    { "en": "It is very probable.", "es": "Es muy probable." },
+    { "en": "It is terrible.", "es": "Es terrible." },
+    { "en": "Is it possible?", "es": "¿Es posible?" },
+    { "en": "Is it normal?", "es": "¿Es normal?" },
+    { "en": "It is possible, but it is not probable.", "es": "Es posible, pero no es probable." },
+    { "en": "It is normal, but it is not ideal.", "es": "Es normal, pero no es ideal." },
+    { "en": "I am flexible.", "es": "Soy flexible." },
+    { "en": "I am not flexible.", "es": "No soy flexible." }
+  ]
+}

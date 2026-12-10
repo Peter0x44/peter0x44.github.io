@@ -1,0 +1,756 @@
+{
+  "week": 1,
+  "unit": 1,
+  "title": "Sounds and ser",
+  "grammar": "The sounds of Spanish, and ser (to be)",
+  "goal": "Greet someone, say your name and where you're from, and ask the same back.",
+  "objective": "Read Spanish aloud with confidence and introduce yourself with ser.",
+  "successCriteria": [
+    "I can read a Spanish word aloud and put the stress in the right place",
+    "I can use soy, eres, es, somos and son to say who people are and where they're from",
+    "I can greet a neighbour, introduce myself and ask where they're from"
+  ],
+  "mission": "Introduce yourself to one person in Spanish this week: a neighbour, a cashier or a coworker. Say your name, say Mucho gusto, and tell them where you're from.",
+
+  "vocab": [
+    { "id": "w01-01", "es": "hola", "en": "hello", "ex": "Hola, soy {{name}}.", "exEn": "Hello, I'm {{name}}.", "pos": "phrase", "region": "general" },
+    { "id": "w01-02", "es": "buenos días", "en": "good morning", "ex": "Buenos días, doña Lupe.", "exEn": "Good morning, doña Lupe.", "pos": "phrase", "region": "general" },
+    { "id": "w01-03", "es": "buenas tardes", "en": "good afternoon", "ex": "Buenas tardes, señor.", "exEn": "Good afternoon, sir.", "pos": "phrase", "region": "general", "note": "From midday until it gets dark." },
+    { "id": "w01-04", "es": "buenas noches", "en": "good evening / good night", "ex": "Buenas noches, señora.", "exEn": "Good evening, ma'am.", "pos": "phrase", "region": "general", "note": "Both a hello and a goodbye once it's dark." },
+    { "id": "w01-05", "es": "¿Cómo te llamas?", "en": "What's your name? (informal)", "ex": "Hola, ¿cómo te llamas?", "exEn": "Hi, what's your name?", "pos": "phrase", "region": "general", "card": "listen" },
+    { "id": "w01-06", "es": "¿Cómo se llama usted?", "en": "What's your name? (formal)", "ex": "Buenos días. ¿Cómo se llama usted?", "exEn": "Good morning. What's your name?", "pos": "phrase", "region": "general" },
+    { "id": "w01-07", "es": "Me llamo…", "en": "My name is… (literally: I call myself)", "ex": "Me llamo {{name}}.", "exEn": "My name is {{name}}.", "pos": "phrase", "region": "general" },
+    { "id": "w01-08", "es": "mucho gusto", "en": "nice to meet you", "ex": "Mucho gusto, Javier.", "exEn": "Nice to meet you, Javier.", "pos": "phrase", "region": "general", "card": "listen" },
+    { "id": "w01-09", "es": "igualmente", "en": "likewise / you too", "ex": "Mucho gusto. —Igualmente.", "exEn": "Nice to meet you. —Likewise.", "pos": "phrase", "region": "general" },
+    { "id": "w01-10", "es": "¿De dónde eres?", "en": "Where are you from? (informal)", "ex": "¿De dónde eres, Javier?", "exEn": "Where are you from, Javier?", "pos": "phrase", "region": "general", "card": "listen" },
+    { "id": "w01-11", "es": "¿De dónde es usted?", "en": "Where are you from? (formal)", "ex": "¿De dónde es usted, doña Lupe?", "exEn": "Where are you from, doña Lupe?", "pos": "phrase", "region": "general" },
+    { "id": "w01-12", "es": "soy de…", "en": "I'm from…", "ex": "Soy de Inglaterra.", "exEn": "I'm from England.", "pos": "phrase", "region": "general" },
+    { "id": "w01-13", "es": "gracias", "en": "thank you", "ex": "Gracias, Javier.", "exEn": "Thanks, Javier.", "pos": "phrase", "region": "general" },
+    { "id": "w01-14", "es": "de nada", "en": "you're welcome", "ex": "Gracias. —De nada.", "exEn": "Thank you. —You're welcome.", "pos": "phrase", "region": "general" },
+    { "id": "w01-15", "es": "por favor", "en": "please", "ex": "Más despacio, por favor.", "exEn": "Slower, please.", "pos": "phrase", "region": "general" },
+    { "id": "w01-16", "es": "sí", "en": "yes", "ex": "Sí, soy de Inglaterra.", "exEn": "Yes, I'm from England.", "pos": "word", "region": "general", "note": "With the accent mark it means yes. Without it, si means if." },
+    { "id": "w01-17", "es": "no", "en": "no / not", "ex": "No, no soy de aquí.", "exEn": "No, I'm not from here.", "pos": "word", "region": "general" },
+    { "id": "w01-18", "es": "adiós", "en": "goodbye", "ex": "Adiós, doña Lupe.", "exEn": "Goodbye, doña Lupe.", "pos": "phrase", "region": "general" },
+    { "id": "w01-19", "es": "hasta luego", "en": "see you later", "ex": "Hasta luego, Javier.", "exEn": "See you later, Javier.", "pos": "phrase", "region": "general" },
+    { "id": "w01-20", "es": "nos vemos", "en": "see you (literally: we see each other)", "ex": "¡Nos vemos, Javier!", "exEn": "See you, Javier!", "pos": "phrase", "region": "general" },
+    { "id": "w01-21", "es": "perdón", "en": "sorry / excuse me", "ex": "Perdón, ¿es usted la maestra?", "exEn": "Excuse me, are you the teacher?", "pos": "phrase", "region": "general" },
+    { "id": "w01-22", "es": "¿Y tú?", "en": "And you? (informal)", "ex": "Soy de Inglaterra. ¿Y tú?", "exEn": "I'm from England. And you?", "pos": "phrase", "region": "general" },
+    { "id": "w01-23", "es": "¿Y usted?", "en": "And you? (formal)", "ex": "Soy {{name}}. ¿Y usted?", "exEn": "I'm {{name}}. And you?", "pos": "phrase", "region": "general" },
+    { "id": "w01-24", "es": "yo", "en": "I", "ex": "Yo soy de Inglaterra y él es de México.", "exEn": "I'm from England and he's from Mexico.", "pos": "pronoun", "region": "general" },
+    { "id": "w01-25", "es": "tú", "en": "you (informal, one person)", "ex": "Tú eres mi amigo.", "exEn": "You're my friend.", "pos": "pronoun", "region": "general", "note": "With the accent mark: you. Without it, tu means your." },
+    { "id": "w01-26", "es": "usted", "en": "you (formal, one person)", "ex": "¿Usted es de aquí?", "exEn": "Are you from here?", "pos": "pronoun", "region": "general" },
+    { "id": "w01-27", "es": "él", "en": "he", "ex": "Él es mi vecino.", "exEn": "He's my neighbour.", "pos": "pronoun", "region": "general", "note": "With the accent mark: he. Without it, el means the." },
+    { "id": "w01-28", "es": "ella", "en": "she", "ex": "Ella es de Monterrey.", "exEn": "She's from Monterrey.", "pos": "pronoun", "region": "general" },
+    { "id": "w01-29", "es": "nosotros", "en": "we", "ex": "Nosotros somos vecinos.", "exEn": "We're neighbours.", "pos": "pronoun", "region": "general", "note": "A group of women only says nosotras." },
+    { "id": "w01-30", "es": "ustedes", "en": "you (more than one person)", "ex": "¿Ustedes son de aquí?", "exEn": "Are you all from here?", "pos": "pronoun", "region": "general", "note": "In Mexico and Texas this is the only word for a group of “you”, friends or strangers." },
+    { "id": "w01-31", "es": "ellos", "en": "they", "ex": "Ellos son mis amigos.", "exEn": "They're my friends.", "pos": "pronoun", "region": "general", "note": "A group of women only is ellas." },
+    { "id": "w01-32", "es": "el vecino", "en": "neighbour (a man)", "ex": "Ramón es mi vecino.", "exEn": "Ramón is my neighbour.", "pos": "noun", "region": "general", "note": "A woman is la vecina.", "card": "cloze" },
+    { "id": "w01-33", "es": "la vecina", "en": "neighbour (a woman)", "ex": "Doña Lupe es mi vecina.", "exEn": "Doña Lupe is my neighbour.", "pos": "noun", "region": "general" },
+    { "id": "w01-34", "es": "el amigo", "en": "friend (a man)", "ex": "Javier es mi amigo.", "exEn": "Javier is my friend.", "pos": "noun", "region": "general", "note": "A woman is la amiga." },
+    { "id": "w01-35", "es": "el compañero de trabajo", "en": "coworker (a man)", "ex": "Javier es mi compañero de trabajo.", "exEn": "Javier is my coworker.", "pos": "noun", "region": "general", "note": "A woman is la compañera de trabajo." },
+    { "id": "w01-36", "es": "el señor", "en": "sir / Mr / the man", "ex": "Buenas tardes, señor.", "exEn": "Good afternoon, sir.", "pos": "noun", "region": "general" },
+    { "id": "w01-37", "es": "la señora", "en": "ma'am / Mrs / the lady", "ex": "Gracias, señora.", "exEn": "Thank you, ma'am.", "pos": "noun", "region": "general" },
+    { "id": "w01-38", "es": "don / doña", "en": "respectful title used with a first name", "ex": "Don Ramón y doña Lupe son mis vecinos.", "exEn": "Don Ramón and doña Lupe are my neighbours.", "pos": "title", "region": "mexico" },
+    { "id": "w01-39", "es": "mi", "en": "my", "ex": "Es mi amiga.", "exEn": "She's my friend.", "pos": "word", "region": "general", "note": "For more than one thing: mis. Mis amigos = my friends." },
+    { "id": "w01-40", "es": "Inglaterra", "en": "England", "ex": "Soy de Inglaterra.", "exEn": "I'm from England.", "pos": "noun", "region": "general" },
+    { "id": "w01-41", "es": "{inglés|inglesa}", "en": "English (said of you)", "ex": "Soy {inglés|inglesa}.", "exEn": "I'm English.", "pos": "adjective", "region": "general", "note": "Nationalities have no capital letter in Spanish. A man is inglés, a woman inglesa." },
+    { "id": "w01-42", "es": "mexicano", "en": "Mexican (a man)", "ex": "Javier es mexicano.", "exEn": "Javier is Mexican.", "pos": "adjective", "region": "general", "note": "A woman is mexicana." },
+    { "id": "w01-43", "es": "Estados Unidos", "en": "the United States", "ex": "Mis amigos son de Estados Unidos.", "exEn": "My friends are from the United States.", "pos": "noun", "region": "general" },
+    { "id": "w01-44", "es": "el Valle", "en": "the Valley", "ex": "Doña Lupe es del Valle.", "exEn": "Doña Lupe is from the Valley.", "pos": "noun", "region": "mexico", "note": "de + el always joins up as del: del Valle." },
+    { "id": "w01-45", "es": "de aquí", "en": "from here", "ex": "No soy de aquí.", "exEn": "I'm not from here.", "pos": "phrase", "region": "general", "card": "cloze" },
+    { "id": "w01-46", "es": "{el maestro|la maestra}", "en": "teacher", "ex": "No soy {maestro|maestra}.", "exEn": "I'm not a teacher.", "pos": "noun", "region": "mexico", "note": "The everyday word in Mexico. A man is el maestro, a woman la maestra." },
+    { "id": "w01-47", "es": "{el ingeniero|la ingeniera}", "en": "engineer", "ex": "Luis es ingeniero.", "exEn": "Luis is an engineer.", "pos": "noun", "region": "general" },
+    { "id": "w01-48", "es": "el taquero", "en": "taco maker / taco seller", "ex": "Don Chuy es taquero.", "exEn": "Don Chuy is a taquero.", "pos": "noun", "region": "mexico" },
+    { "id": "w01-49", "es": "estudiante", "en": "student", "ex": "Soy estudiante de español.", "exEn": "I'm a student of Spanish.", "pos": "noun", "region": "general", "note": "Same word for a man or a woman." },
+    { "id": "w01-50", "es": "también", "en": "also / too", "ex": "Javier es mi amigo también.", "exEn": "Javier is my friend too.", "pos": "word", "region": "general" },
+    { "id": "w01-51", "es": "y", "en": "and", "ex": "Lupe y Ramón son vecinos.", "exEn": "Lupe and Ramón are neighbours.", "pos": "word", "region": "general" },
+    { "id": "w01-52", "es": "pero", "en": "but", "ex": "Soy de Inglaterra, pero ahora vivo en {{town}}.", "exEn": "I'm from England, but now I live in {{town}}.", "pos": "word", "region": "general" },
+    { "id": "w01-53", "es": "muy amable", "en": "very kind", "ex": "Gracias, muy amable.", "exEn": "Thank you, that's very kind.", "pos": "phrase", "region": "general" },
+    { "id": "w01-54", "es": "¿Quién es?", "en": "Who is it? / Who is he? / Who is she?", "ex": "¿Quién es ella? —Es mi vecina.", "exEn": "Who's she? —She's my neighbour.", "pos": "phrase", "region": "general" },
+    { "id": "w01-55", "es": "ahora vivo en…", "en": "now I live in…", "ex": "Ahora vivo en {{town}}.", "exEn": "Now I live in {{town}}.", "pos": "phrase", "region": "general", "note": "Learn it whole for now. You'll meet the verb vivir properly in week 6." },
+    { "id": "w01-56", "es": "¿verdad?", "en": "right? / isn't it?", "ex": "Usted es de aquí, ¿verdad?", "exEn": "You're from here, aren't you?", "pos": "phrase", "region": "general" }
+  ],
+
+  "lessons": {
+    "mon": {
+      "type": "presentation",
+      "objective": "Read Spanish aloud and say who you are with ser.",
+      "criteria": [
+        "I can say the five Spanish vowels and read a new word aloud",
+        "I can say Soy… and Soy de… about myself",
+        "I can pick the right form of ser for yo, tú, usted, él and ella"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "You're not starting from zero",
+            "body": "English and Spanish share thousands of words. You can already read these, even if you've never studied Spanish:\n\n*hospital*, *doctor*, *familia*, *restaurante*, *importante*, *animal*, *chocolate*\n\nWords like these are called cognates. They're free vocabulary. This week you'll learn to say them the Spanish way.\n\nAnd from living in the Valley you already know more than you think: *gracias*, *taco*, *adiós*, *amigo*."
+          },
+          {
+            "title": "Three tools for the whole course",
+            "body": "We'll use a few grammar words this year. Each one is just a label for something you already do in English. Tap any underlined word, anywhere in the app, for a reminder.\n\n- A **noun** is a person, place or thing: neighbour, taco, Texas.\n- A **verb** is a doing or being word: eat, live, **is**.\n- The **subject** is who the sentence is about: in “**Lupe** is my neighbour”, it's Lupe.\n\nThat's all you need for today."
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "In “Javier is from Reynosa”, which word is the verb?", "options": ["Javier", "is", "Reynosa"], "answer": 1, "explain": "“Is” is the being word, so it's the verb. Javier is the subject." },
+          { "kind": "mcq", "q": "In “My neighbours are very kind”, who is the subject?", "options": ["my neighbours", "are", "very kind"], "answer": 0, "explain": "The sentence is about “my neighbours”, so they are the subject. “Are” is the verb." }
+        ],
+        "longer": [
+          {
+            "title": "Verb and subject, once more",
+            "body": "Every sentence has someone or something it's about, and a word saying what they do or are.\n\n- “**I** **am** from England.” Subject: I. Verb: am.\n- “**You** **are** my friend.” Subject: you. Verb: are.\n- “**Lupe and Ramón** **are** neighbours.” Subject: Lupe and Ramón. Verb: are.\n\nNotice that English changes the verb to fit the subject: I **am**, you **are**, she **is**. Nobody says “I is”. Spanish does exactly the same thing, just more often. That's today's lesson."
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "mcq", "skill": "vocab", "q": "No Spanish needed yet, just a guess. What is *el restaurante*?", "options": ["the restaurant", "the rest room", "the receipt"], "answer": 0, "explain": "A cognate: same word, Spanish spelling." },
+        { "kind": "mcq", "skill": "vocab", "q": "What do you think *la familia* means?", "options": ["the famine", "the family", "the fame"], "answer": 1 },
+        { "kind": "mcq", "skill": "vocab", "q": "And *importante*?", "options": ["imported", "impatient", "important"], "answer": 2 },
+        { "kind": "mcq", "skill": "vocab", "q": "You hear this every day in the Valley. What does *gracias* mean?", "options": ["please", "thank you", "goodbye"], "answer": 1 },
+        { "kind": "mcq", "skill": "grammar", "q": "Which of these English words is a verb?", "options": ["neighbour", "lives", "friendly"], "answer": 1, "explain": "“Lives” says what someone does. “Neighbour” is a noun and “friendly” describes someone." }
+      ],
+      "hook": {
+        "title": "First day with Javier",
+        "setting": "It's your first morning working with a new coworker. He comes over to say hello.",
+        "role": "Tú",
+        "lines": [
+          { "speaker": "Javier", "es": "Hola, buenos días. Soy Javier.", "en": "Hi, good morning. I'm Javier." },
+          { "speaker": "Tú", "es": "Hola, Javier. Soy {{name}}. Mucho gusto.", "en": "Hi, Javier. I'm {{name}}. Nice to meet you." },
+          { "speaker": "Javier", "es": "Igualmente. ¿De dónde eres, {{name}}?", "en": "Likewise. Where are you from, {{name}}?" },
+          { "speaker": "Tú", "es": "Soy de Inglaterra. ¿Y tú?", "en": "I'm from England. And you?" },
+          { "speaker": "Javier", "es": "Soy de Reynosa, pero mi familia es de aquí, del Valle.", "en": "I'm from Reynosa, but my family is from here, from the Valley." },
+          { "speaker": "Tú", "es": "¡Qué bien!", "en": "How nice!" }
+        ]
+      },
+      "notice": {
+        "kind": "notice",
+        "examples": [
+          { "es": "Soy Javier.", "en": "I'm Javier." },
+          { "es": "Soy de Inglaterra.", "en": "I'm from England." },
+          { "es": "¿De dónde eres?", "en": "Where are you from?" },
+          { "es": "Mi familia es de aquí.", "en": "My family is from here." },
+          { "es": "Doña Lupe es mi vecina.", "en": "Doña Lupe is my neighbour." }
+        ],
+        "q": "*Soy*, *eres* and *es* are three forms of one verb. What decides which form you use?",
+        "options": ["Who the sentence is about: I, you, or someone else", "Whether it's a question or a statement", "Whether you're talking about a place or a person"],
+        "answer": 0,
+        "explain": "*Soy* goes with I, *eres* with you, *es* with he, she or a name. The verb changes to fit its subject, like English am / are / is."
+      },
+      "teach": [
+        {
+          "title": "Five vowels, always the same",
+          "body": "English vowels are slippery: the a in cat, cake, car and call is four different sounds. Spanish has five vowel sounds and each letter always makes the same one. Learn five sounds and you can read any Spanish word aloud.\n\nKeep them short and clean. English speakers tend to slide: “no” becomes “no-oo”. In Spanish *no* stops dead.",
+          "table": {
+            "head": ["Letter", "Sounds like", "Listen"],
+            "rows": [
+              ["a", "“ah”, short and open", "*casa*, *gracias*"],
+              ["e", "the e in “bed”", "*es*, *de*, *usted*"],
+              ["i", "the ee in “see”, but short", "*sí*, *amigo*, *vecino*"],
+              ["o", "“oh”, with no slide at the end", "*no*, *hola*, *taco*"],
+              ["u", "the oo in “food”, but short", "*tú*, *mucho*, *gusto*"]
+            ]
+          },
+          "examples": [
+            { "es": "a, e, i, o, u", "en": "The five vowels. Say them after the audio, three times." },
+            { "es": "Mucho gusto.", "en": "Nice to meet you. (u, o, u, o)" },
+            { "es": "Buenos días.", "en": "Good morning. Every vowel is heard: bu-e-nos dí-as." }
+          ],
+          "bridge": { "text": "Spanish a, e, i, o, u are almost exactly Bulgarian а, е, и, о, у. One difference: Bulgarian weakens unstressed а and о. Spanish never does. Every vowel stays full, stressed or not.", "bg": "а, е, и, о, у", "translit": "a, e, i, o, u" },
+          "hinge": { "kind": "mcq", "q": "How many different sounds can the letter **a** make in Spanish?", "options": ["One", "Three, depending on the word", "Four, as in English"], "answer": 0, "explain": "One letter, one sound, every time. That's why Spanish spelling is so easy to read aloud." },
+          "again": "Think of each Spanish vowel as a single key on a piano: press **a** and you always get the same note, “ah”. English **a** is more like a dial that moves (cat, cake, car). In Spanish there is no dial. *casa* is “kah-sah”, never “kay-sa”."
+        },
+        {
+          "title": "Seven letters that will surprise you",
+          "body": "Most consonants sound as you'd expect. These are the ones that catch English speakers out. You already say several of them correctly in words you know from the Valley.",
+          "table": {
+            "head": ["You see", "You say", "Listen"],
+            "rows": [
+              ["h", "nothing: it's always silent", "*hola*, *hasta luego*"],
+              ["j", "a strong, breathy h", "*Javier*, *jalapeño*"],
+              ["ll", "the y in “yes”", "*me llamo*, *tortilla*"],
+              ["ñ", "the ny in “canyon”", "*señor*, *español*"],
+              ["qu", "k (the u is silent)", "*¿qué?*, *quesadilla*"],
+              ["z, and c before e or i", "s (in Mexico, never “th”)", "*gracias*, *vecino*"],
+              ["v", "the same as b", "*vecino*, *nos vemos*"]
+            ]
+          },
+          "examples": [
+            { "es": "Me llamo Javier.", "en": "My name is Javier. (ll like y, j like a strong h)" },
+            { "es": "Hola, señor.", "en": "Hello, sir. (silent h, ñ like ny)" },
+            { "es": "México, Texas", "en": "In these two names the x is said like j: MÉ-hi-co, TE-has." }
+          ],
+          "hinge": { "kind": "mcq", "q": "Which is the right way to say *me llamo*?", "options": ["meh YAH-moh", "meh LAH-moh", "mee LAY-moh"], "answer": 0, "explain": "Double l sounds like the y in “yes”, and the vowels are e, a, o: meh YAH-moh." },
+          "again": "You already do this without thinking: you say *tortilla* as tor-TEE-ya, not tor-TILL-a. That's the **ll** rule. *Me llamo* works the same way: the ll is a y sound. And **h** is the opposite of English: you write it but never say it, so *hola* is “OH-la”."
+        },
+        {
+          "title": "Where to put the stress",
+          "body": "Every word has one syllable that's said a little louder. In English you just have to know which. In Spanish there are three rules, and they always work.\n\n**1. Word ends in a vowel, n or s:** stress the second-to-last syllable.\n*HO-la*, *GRA-cias*, *ve-CI-no*, *BUE-nos*\n\n**2. Word ends in any other consonant:** stress the last syllable.\n*us-TED*, *se-ÑOR*, *es-pa-ÑOL*\n\n**3. A written accent beats both rules:** stress the syllable with the accent mark.\n*a-DIÓS*, *MÉ-xi-co*, *in-GLÉS*\n\nSo an accent mark isn't decoration. It's an instruction: stress here.",
+          "examples": [
+            { "es": "usted", "en": "you (formal). Ends in d, so the stress is at the end: us-TED." },
+            { "es": "amigo", "en": "friend. Ends in a vowel, so second-to-last: a-MI-go." },
+            { "es": "adiós", "en": "goodbye. The accent mark tells you: a-DIÓS." }
+          ],
+          "hinge": { "kind": "mcq", "q": "*doctor* is spelled the same in Spanish, with no accent mark. Where does the stress go?", "options": ["On the last syllable: doc-TOR", "On the first syllable: DOC-tor, as in English", "Both syllables equally"], "answer": 0, "explain": "It ends in r, a consonant that isn't n or s, so rule 2 applies: doc-TOR. Many cognates differ from English only in the stress." },
+          "again": "Try it as a two-step check. Step one: is there an accent mark? If yes, stress that syllable and stop. Step two: look at the last letter. Vowel, n or s → stress the second-to-last syllable. Anything else → stress the last one. *doctor*: no accent mark; last letter r → last syllable: doc-TOR. *señor*: same rule: se-ÑOR."
+        },
+        {
+          "title": "Meet your first verb: ser",
+          "body": "*ser* means **to be**. That basic form, “to be”, is called the infinitive: it's the form you'd find in a dictionary, before the verb has been fitted to anyone.\n\nIn English, “to be” changes to fit the subject: I **am**, you **are**, she **is**. Changing a verb like this is called conjugation. Spanish does it too, with one form for each person.\n\nThe small words yo, tú, él and so on are subject pronouns: they stand in for a name.",
+          "table": {
+            "head": ["Who", "ser", "English"],
+            "rows": [
+              ["yo", "*soy*", "I am"],
+              ["tú", "*eres*", "you are (informal)"],
+              ["usted", "*es*", "you are (formal)"],
+              ["él / ella", "*es*", "he is / she is"],
+              ["nosotros", "*somos*", "we are"],
+              ["ustedes", "*son*", "you all are"],
+              ["ellos / ellas", "*son*", "they are"]
+            ]
+          },
+          "examples": [
+            { "es": "Yo soy {{name}}.", "en": "I am {{name}}." },
+            { "es": "Tú eres mi amigo.", "en": "You are my friend." },
+            { "es": "Ella es doña Lupe.", "en": "She is doña Lupe." },
+            { "es": "Nosotros somos vecinos.", "en": "We are neighbours." },
+            { "es": "Ellos son de México.", "en": "They are from Mexico.", "note": "In Spain you'd also meet vosotros sois (“you all are”, informal). Recognise it; nobody uses it in Mexico or Texas." }
+          ],
+          "bridge": { "text": "Bulgarian does the same: one form of “to be” for each person. If съм, си, е feel natural, so will soy, eres, es.", "bg": "аз съм, ти си, той е, ние сме, вие сте, те са", "translit": "az sam, ti si, toy e, nie sme, vie ste, te sa" },
+          "hinge": { "kind": "mcq", "q": "Which form of *ser* goes with **nosotros** (we)?", "options": ["son", "somos", "soy"], "answer": 1, "explain": "*Nosotros somos*: we are. *Son* is for ustedes and ellos; *soy* is for yo." },
+          "again": "Group the seven rows into three sets and it's less to remember.\n\n- Just me: *soy*. With me in a group: *somos*. (Both start with **so-** and both include “me”.)\n- You, my friend: *eres*.\n- Everyone else, one person: *es*. More than one: *son*.\n\nSo “we” is *somos*: it's the group that includes me."
+        },
+        {
+          "title": "What ser does, and why “I” disappears",
+          "body": "Use *ser* to say **who or what someone is**: their name, where they're from, their job, or how they're related to you.\n\n**You can drop the subject pronoun.** Because *soy* can only mean “I am”, the *yo* is not needed. Mexicans normally leave it out, and so should you. Keep *yo* only for contrast: *Yo soy de Inglaterra y él es de México.*\n\n**To say “not”, put *no* straight before the verb:** *No soy de aquí.*\n\n**To ask a yes/no question, just change your voice** (and in writing, add ¿ and ?). The words stay the same: *Eres de aquí.* → *¿Eres de aquí?*",
+          "examples": [
+            { "es": "Soy {{name}}.", "en": "I'm {{name}}. (name)" },
+            { "es": "Soy de Inglaterra.", "en": "I'm from England. (origin: ser + de)" },
+            { "es": "Javier es mi compañero de trabajo.", "en": "Javier is my coworker. (relationship)" },
+            { "es": "Luis es ingeniero.", "en": "Luis is an engineer. (job: no word for “an”)" },
+            { "es": "No soy de aquí.", "en": "I'm not from here." },
+            { "es": "¿Eres de aquí?", "en": "Are you from here?" },
+            { "es": "¿Son ustedes de México?", "en": "Are you all from Mexico?" }
+          ],
+          "bridge": { "text": "Bulgarian drops “I” for the same reason: the verb already says who.", "bg": "От Англия съм.", "translit": "Ot Angliya sam. = Soy de Inglaterra." },
+          "hinge": { "kind": "mcq", "q": "A cashier asks where you're from. Which answer sounds most natural?", "options": ["Soy de Inglaterra.", "Yo soy de Inglaterra.", "Soy Inglaterra."], "answer": 0, "explain": "*Soy de Inglaterra.* The second is correct too, but the *yo* adds emphasis, as in “Me? I'm from England.” The third says “I am England”: you need *de* (from)." },
+          "again": "English must say “I” because “am from England” isn't a sentence. Spanish verbs carry the person inside them: *soy* = “I-am” in one word. Adding *yo* is like saying “Me, I am…”. It isn't wrong, it's just heavy. Default: no pronoun. *Soy de Inglaterra.*"
+        },
+        {
+          "title": "Tú or usted?",
+          "body": "Spanish has two words for “you” when talking to one person.\n\n- *tú* is informal: friends, coworkers your age, children. Its verb form is *eres*.\n- *usted* is formal: older people, strangers, anyone you'd call sir or ma'am. Its verb form is *es*, the same as for he and she.\n\nIn the Valley, *usted* with an older neighbour like doña Lupe is noticed and appreciated. If you're unsure, start with *usted*. Nobody is offended by too much respect, and they'll tell you if *tú* is fine.\n\nFor a group, there's only one word here: *ustedes*, with *son*.",
+          "table": {
+            "head": ["To…", "Ask", ""],
+            "rows": [
+              ["Javier, a coworker", "*¿De dónde eres?*", "informal"],
+              ["doña Lupe, an older neighbour", "*¿De dónde es usted?*", "formal"],
+              ["Lupe and Ramón together", "*¿De dónde son ustedes?*", "a group"]
+            ]
+          },
+          "examples": [
+            { "es": "¿Cómo te llamas?", "en": "What's your name? (informal)" },
+            { "es": "¿Cómo se llama usted?", "en": "What's your name? (formal)" },
+            { "es": "¿Y tú?", "en": "And you? (informal)" },
+            { "es": "¿Y usted?", "en": "And you? (formal)" }
+          ],
+          "bridge": { "text": "The same split as Bulgarian ти and Вие. One difference: polite Вие takes the plural verb, but usted takes the he/she form.", "bg": "ти / Вие", "translit": "ti / Vie = tú / usted" },
+          "hinge": { "kind": "mcq", "q": "You're talking to doña Lupe, who is about seventy. How do you ask where she's from?", "options": ["¿De dónde es usted?", "¿De dónde eres?", "¿De dónde eres usted?"], "answer": 0, "explain": "An older neighbour gets *usted*, and *usted* goes with *es*. The third option mixes the informal verb with the formal pronoun." },
+          "again": "Treat *usted* as “sir” or “ma'am” built into the grammar. Grammatically you talk *about* the person, as if saying “Where is the lady from?” That's why the verb is *es*, the he/she form: *¿De dónde es usted?* With a friend you talk straight *to* them: *¿De dónde eres?*"
+        }
+      ],
+      "mistakes": [
+        { "wrong": "Soy un ingeniero.", "right": "Soy ingeniero.", "why": "English says “I'm **an** engineer”. Spanish leaves out the “a” with jobs: *Soy maestro*, *Es taquero*." },
+        { "wrong": "Yo es de Inglaterra.", "right": "Soy de Inglaterra.", "why": "*Es* is for he, she and usted. For yourself it has to be *soy*. The verb must fit the subject." },
+        { "wrong": "Soy no de aquí.", "right": "No soy de aquí.", "why": "English puts “not” after the verb. Spanish puts *no* straight before it." },
+        { "wrong": "¿De dónde eres usted?", "right": "¿De dónde es usted?", "why": "*Usted* always takes the he/she form, *es*. *Eres* only goes with *tú*." },
+        { "wrong": "Soy Inglaterra.", "right": "Soy de Inglaterra.", "why": "Without *de* you've said “I am England”. Origin is always *ser* + *de*." }
+      ],
+      "guided": [
+        { "kind": "mcq", "q": "___ de Inglaterra. (I'm from England.)", "options": ["Soy", "Eres", "Es"], "answer": 0, "say": "Soy de Inglaterra." },
+        { "kind": "mcq", "q": "Doña Lupe ___ mi vecina. (Doña Lupe is my neighbour.)", "options": ["soy", "eres", "es"], "answer": 2, "say": "Doña Lupe es mi vecina." },
+        { "kind": "mcq", "q": "¿De dónde ___ tú? (Where are you from?)", "options": ["es", "eres", "son"], "answer": 1, "say": "¿De dónde eres tú?" },
+        { "kind": "mcq", "q": "Javier y yo ___ compañeros de trabajo. (Javier and I are coworkers.)", "options": ["son", "soy", "somos"], "answer": 2, "say": "Javier y yo somos compañeros de trabajo.", "explain": "“Javier and I” means “we”, so it's *somos*." },
+        { "kind": "gapfill", "prompt": "Ellos ___ de Reynosa.", "answers": ["son"], "en": "They are from Reynosa." },
+        { "kind": "gapfill", "prompt": "¿Usted ___ de aquí?", "answers": ["es"], "en": "Are you from here? (formal)" },
+        { "kind": "gapfill", "prompt": "Nosotros ___ de {{town}}.", "answers": ["somos"], "en": "We are from {{town}}." },
+        { "kind": "builder", "en": "I'm not from here.", "answer": "No soy de aquí", "extra": ["es"] },
+        { "kind": "builder", "en": "Where are you from? (formal)", "answer": "¿De dónde es usted?", "extra": ["eres"] },
+        { "kind": "tr-es", "en": "I'm {{name}}. Nice to meet you.", "answers": ["Soy {{name}}. Mucho gusto.", "Me llamo {{name}}. Mucho gusto.", "Yo soy {{name}}. Mucho gusto.", "Soy {{name}}, mucho gusto."] }
+      ],
+      "pronunciation": {
+        "title": "Pronunciation focus: r and rr",
+        "body": "Spanish has two r sounds, and neither is the English one.\n\n**Single r** is one quick tap of the tongue behind the top teeth. If you say “ladder” or “butter” fast, the middle sound is close.\n\n**Double rr**, and any r at the very start of a word, is a longer roll: the tongue taps several times.\n\nThe difference changes meanings, so it's worth two minutes a day. Don't worry if the roll takes weeks. A single tap is always understood.",
+        "examples": [
+          { "es": "pero", "en": "but (one tap)" },
+          { "es": "perro", "en": "dog (rolled)" },
+          { "es": "gracias", "en": "thank you (one tap after the g)" },
+          { "es": "señor", "en": "sir (one light tap at the end)" },
+          { "es": "Reynosa", "en": "Reynosa (rolled, because it starts the word)" },
+          { "es": "Buenas tardes, señor.", "en": "Good afternoon, sir. Say it three times." }
+        ],
+        "bridge": { "text": "You already have both sounds: the single tap is Bulgarian р, and rr is the same р held a little longer.", "bg": "пари, ръка", "translit": "pari, raka" }
+      },
+      "exit": [
+        { "kind": "gapfill", "prompt": "Yo ___ de Inglaterra.", "answers": ["soy"], "en": "I am from England." },
+        { "kind": "mcq", "q": "Which verb form goes with *usted*?", "options": ["eres", "es", "soy"], "answer": 1, "explain": "*Usted* shares its form with él and ella: *es*." },
+        { "kind": "mcq", "q": "Which syllable is stressed in *usted*?", "options": ["us-TED (the last)", "US-ted (the first)"], "answer": 0, "say": "usted", "explain": "It ends in d, a consonant other than n or s, so the stress goes on the last syllable." }
+      ],
+      "homework": "Say *Buenos días* or *Buenas tardes* out loud to one person today: a cashier, a neighbour, anyone. One greeting. That's the whole task."
+    },
+
+    "tue": {
+      "type": "input",
+      "objective": "Understand a first conversation with a neighbour, and take part in it.",
+      "criteria": [
+        "I can follow two people introducing themselves",
+        "I can pick out names and where people are from when I hear them",
+        "I can say my part of the conversation aloud"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "Yesterday in one screen",
+            "body": "*ser* means to be. It changes form to fit the subject, the person the sentence is about. That changing is called conjugation.\n\nYou usually leave out *yo*, *tú* and the other subject pronouns, because the verb already says who. *Soy de Inglaterra.*\n\n*No* goes before the verb: *No soy de aquí.*\n\nWith an older person or a stranger, use *usted* with *es*: *¿De dónde es usted?*",
+            "table": {
+              "rows": [
+                ["yo", "*soy*", "I am"],
+                ["tú", "*eres*", "you are (informal)"],
+                ["usted, él, ella", "*es*", "you are (formal), he is, she is"],
+                ["nosotros", "*somos*", "we are"],
+                ["ustedes, ellos, ellas", "*son*", "you all are, they are"]
+              ]
+            }
+          }
+        ],
+        "checks": [
+          { "kind": "gapfill", "prompt": "Hola, ___ {{name}}.", "answers": ["soy"], "en": "Hi, I'm {{name}}." },
+          { "kind": "mcq", "q": "Doña Lupe, ¿usted ___ de aquí?", "options": ["eres", "es", "soy"], "answer": 1, "say": "Doña Lupe, ¿usted es de aquí?", "explain": "*Usted* takes *es*." }
+        ],
+        "longer": [
+          {
+            "title": "Ser, more slowly",
+            "body": "Think of three questions people ask when they meet you. Each answer starts with *soy*.\n\n- Who are you? *Soy {{name}}.*\n- Where are you from? *Soy de Inglaterra.*\n- What do you do? *Soy ingeniero.* (your job, with no “a”)\n\nWhen you talk about someone else, *soy* becomes *es*: *Javier es de Reynosa.* *Lupe es mi vecina.*\n\nWhen you ask a friend, it's *eres*: *¿Eres de aquí?* When you ask an older person, it's *es* plus *usted*: *¿Usted es de aquí?*",
+            "examples": [
+              { "es": "Soy de Inglaterra.", "en": "I'm from England." },
+              { "es": "Javier es de Reynosa.", "en": "Javier is from Reynosa." },
+              { "es": "¿Eres de aquí?", "en": "Are you from here? (informal)" },
+              { "es": "¿Usted es de aquí?", "en": "Are you from here? (formal)" }
+            ]
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "mcq", "q": "Where's the stress in *gracias*?", "options": ["GRA-cias", "gra-CIAS"], "answer": 0, "say": "gracias", "explain": "It ends in s, so the stress falls on the second-to-last syllable." },
+        { "kind": "gapfill", "prompt": "¿De dónde ___, Javier?", "answers": ["eres"], "en": "Where are you from, Javier?" },
+        { "kind": "mcq", "q": "How is the **h** in *hola* pronounced?", "options": ["Like an English h", "It's silent", "Like a strong, breathy h"], "answer": 1, "say": "hola" },
+        { "kind": "builder", "en": "I'm from England.", "answer": "Soy de Inglaterra", "extra": ["es"] },
+        { "kind": "mcq", "skill": "vocab", "q": "Someone says *Mucho gusto*. What's the natural reply?", "options": ["De nada.", "Igualmente.", "Por favor."], "answer": 1, "say": "Igualmente.", "explain": "*Igualmente* means “likewise”." }
+      ],
+      "preteach": [
+        { "es": "nuevo", "en": "new", "note": "About a woman or a feminine noun: nueva." },
+        { "es": "¿verdad?", "en": "right? / isn't it?" },
+        { "es": "Me dicen Lupe.", "en": "People call me Lupe. (literally: they say Lupe to me)" },
+        { "es": "¡Qué lejos!", "en": "How far away!" },
+        { "es": "mi esposo", "en": "my husband", "note": "My wife: mi esposa." },
+        { "es": "{Bienvenido|Bienvenida} al Valle.", "en": "Welcome to the Valley." },
+        { "es": "Son muy amables.", "en": "You're very kind. (to more than one person)" }
+      ],
+      "dialogue": {
+        "title": "{El vecino nuevo|La vecina nueva}",
+        "setting": "Saturday morning in {{town}}. You're putting the bins out when the lady from next door comes over. Her husband waves from the porch.",
+        "role": "Tú",
+        "lines": [
+          { "speaker": "Lupe", "es": "¡Buenos días! Usted es {el vecino nuevo|la vecina nueva}, ¿verdad?", "en": "Good morning! You're the new neighbour, aren't you?" },
+          { "speaker": "Tú", "es": "Sí, buenos días. Soy {{name}}. ¿Cómo se llama usted?", "en": "Yes, good morning. I'm {{name}}. What's your name?" },
+          { "speaker": "Lupe", "es": "Me llamo Guadalupe, pero me dicen Lupe.", "en": "My name is Guadalupe, but people call me Lupe." },
+          { "speaker": "Tú", "es": "Mucho gusto, doña Lupe.", "en": "Nice to meet you, doña Lupe." },
+          { "speaker": "Lupe", "es": "Igualmente, {{name}}. ¿De dónde es usted? No es de aquí, ¿verdad?", "en": "Likewise, {{name}}. Where are you from? You're not from here, are you?" },
+          { "speaker": "Tú", "es": "No, no soy de aquí. Soy de Inglaterra.", "en": "No, I'm not from here. I'm from England." },
+          { "speaker": "Lupe", "es": "¡De Inglaterra! ¡Qué lejos! Yo soy de aquí, del Valle. Él es mi esposo, Ramón. Es de Monterrey.", "en": "From England! How far away! I'm from here, from the Valley. That's my husband, Ramón. He's from Monterrey." },
+          { "speaker": "Tú", "es": "Mucho gusto, don Ramón.", "en": "Nice to meet you, don Ramón." },
+          { "speaker": "Ramón", "es": "Mucho gusto. {Bienvenido|Bienvenida} al Valle.", "en": "Nice to meet you. Welcome to the Valley." },
+          { "speaker": "Tú", "es": "Muchas gracias. Son muy amables.", "en": "Thank you very much. You're very kind." },
+          { "speaker": "Lupe", "es": "De nada. Somos vecinos, somos amigos. ¡Hasta luego!", "en": "You're welcome. We're neighbours, we're friends. See you later!" },
+          { "speaker": "Tú", "es": "Hasta luego, doña Lupe. ¡Nos vemos!", "en": "See you later, doña Lupe. See you!" }
+        ]
+      },
+      "gist": [
+        { "kind": "mcq", "skill": "listening", "q": "Who are you talking to?", "options": ["Your new neighbours", "A coworker", "A waiter"], "answer": 0 },
+        { "kind": "mcq", "skill": "listening", "q": "What is the conversation mainly about?", "options": ["Asking for directions", "Meeting and saying where everyone is from", "Ordering food"], "answer": 1 }
+      ],
+      "detail": [
+        { "kind": "mcq", "skill": "listening", "q": "Doña Lupe is from the Valley.", "options": ["True", "False", "Not mentioned"], "answer": 0, "say": "Yo soy de aquí, del Valle." },
+        { "kind": "mcq", "skill": "listening", "q": "Lupe's husband is from Reynosa.", "options": ["True", "False", "Not mentioned"], "answer": 1, "say": "Es de Monterrey.", "explain": "Ramón is from Monterrey." },
+        { "kind": "mcq", "skill": "listening", "q": "Lupe's full first name is Guadalupe.", "options": ["True", "False", "Not mentioned"], "answer": 0, "say": "Me llamo Guadalupe, pero me dicen Lupe." },
+        { "kind": "mcq", "skill": "listening", "q": "Lupe is a teacher.", "options": ["True", "False", "Not mentioned"], "answer": 2, "explain": "Nobody's job comes up in this conversation." },
+        { "kind": "mcq", "skill": "listening", "q": "Ramón welcomes you to the Valley.", "options": ["True", "False", "Not mentioned"], "answer": 0, "say": "{Bienvenido|Bienvenida} al Valle." }
+      ],
+      "find": [
+        { "kind": "tr-es", "en": "Find the Spanish in the conversation for: “I'm not from here.”", "answers": ["No soy de aquí.", "No, no soy de aquí."] },
+        { "kind": "tr-es", "en": "Find the Spanish for: “We're neighbours.”", "answers": ["Somos vecinos.", "Nosotros somos vecinos."] },
+        { "kind": "tr-es", "en": "Find the Spanish for: “People call me Lupe.”", "answers": ["Me dicen Lupe.", "Pero me dicen Lupe."] },
+        { "kind": "tr-es", "en": "Find the Spanish for: “He's from Monterrey.”", "answers": ["Es de Monterrey.", "Él es de Monterrey."] }
+      ],
+      "reading": {
+        "title": "Un mensaje de Javier",
+        "es": "¡Hola, {{name}}! Soy Javier, tu compañero de trabajo. {Bienvenido|Bienvenida} al equipo.\n\nSomos cinco: Ana, Luis, Marisol, tú y yo. Ana es la jefa. Es de Brownsville y es muy amable. Luis es ingeniero y es de Harlingen. Marisol y yo somos de Reynosa, pero ahora somos del Valle también.\n\n¿Tú eres de Londres? ¡Qué padre! Nos vemos el lunes.",
+        "en": "Hi, {{name}}! I'm Javier, your coworker. Welcome to the team.\n\nThere are five of us: Ana, Luis, Marisol, you and me. Ana is the boss. She's from Brownsville and she's very kind. Luis is an engineer and he's from Harlingen. Marisol and I are from Reynosa, but now we're from the Valley too.\n\nAre you from London? How cool! See you on Monday.",
+        "glosses": [
+          { "es": "un mensaje", "en": "a message" },
+          { "es": "tu", "en": "your" },
+          { "es": "el equipo", "en": "the team" },
+          { "es": "cinco", "en": "five" },
+          { "es": "la jefa", "en": "the boss (a woman)" },
+          { "es": "ahora", "en": "now" },
+          { "es": "Londres", "en": "London" },
+          { "es": "¡Qué padre!", "en": "How cool! (Mexican)" },
+          { "es": "el lunes", "en": "on Monday" }
+        ],
+        "questions": [
+          { "kind": "mcq", "q": "Who is the boss?", "options": ["Ana", "Luis", "Marisol"], "answer": 0, "say": "Ana es la jefa." },
+          { "kind": "mcq", "q": "Where is Luis from?", "options": ["Brownsville", "Harlingen", "Reynosa"], "answer": 1, "say": "Luis es ingeniero y es de Harlingen." },
+          { "kind": "mcq", "q": "How many people are on the team, counting you?", "options": ["Four", "Five", "Six"], "answer": 1, "say": "Somos cinco." },
+          { "kind": "mcq", "q": "Why does Javier write *somos de Reynosa* and not *son de Reynosa*?", "options": ["Because he is one of the two people", "Because Reynosa is in Mexico", "Because it's a message, not speech"], "answer": 0, "explain": "“Marisol and I” is “we”, so the verb is *somos*." }
+        ]
+      },
+      "culture": {
+        "title": "Usted, don and doña",
+        "body": "Respect is built into everyday Spanish in the Valley, and using it well is the fastest way to be liked.\n\n**Usted** is the default with anyone older than you, and with strangers. Younger people and coworkers will usually move to *tú* quickly. Follow their lead.\n\n**Don** and **doña** go before a first name, never a surname: *don Ramón*, *doña Lupe*. They're warm and respectful at once, and perfect for older neighbours.\n\n**Greet first.** Walking into a small shop, a waiting room or a neighbour's garden, people say *Buenos días* or *Buenas tardes* to everyone there. Skipping it can seem cold.\n\nOne more thing: many people here move between English and Spanish all day. If someone answers your Spanish in English, they're being helpful, not judging you. Smile and say *Estoy aprendiendo español*. Most people will happily switch back."
+      },
+      "exit": [
+        { "kind": "listen", "audio": "Soy Ramón. Soy de Monterrey.", "q": "Where is the speaker from?", "options": ["Reynosa", "Monterrey", "The Valley"], "answer": 1 },
+        { "kind": "mcq", "skill": "vocab", "q": "What does *Me dicen Lupe* tell you?", "options": ["Her full name is Lupe", "Lupe is what people call her", "She is asking your name"], "answer": 1, "say": "Me dicen Lupe." },
+        { "kind": "gapfill", "prompt": "Ramón ___ de Monterrey.", "answers": ["es"], "en": "Ramón is from Monterrey." }
+      ],
+      "homework": "Learn your own introduction by heart and say it aloud five times today (the car is perfect): *Hola, soy {{name}}. Soy de Inglaterra. Mucho gusto.*"
+    },
+
+    "wed": {
+      "type": "practice",
+      "objective": "Use every form of ser quickly and accurately.",
+      "criteria": [
+        "I can fill in the whole ser table from memory",
+        "I can choose the right form for any subject, including names and groups",
+        "I can spot and fix the common mistakes with ser"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "Before you practise",
+            "body": "Today is all about one verb. A reminder of the two labels you'll see:\n\n- The infinitive is the dictionary form: *ser*, to be.\n- Conjugation is changing it to fit the subject: *soy*, *eres*, *es*, *somos*, *son*.\n\nTwo things decide the form. **Who** is the subject? And is it **one person or more**?\n\nA name counts as he or she: *Javier es…* Two names count as they: *Lupe y Ramón son…* A name plus *yo* counts as we: *Javier y yo somos…*",
+            "table": {
+              "head": ["", "One person", "More than one"],
+              "rows": [
+                ["Me", "yo *soy*", "nosotros *somos*"],
+                ["You", "tú *eres* / usted *es*", "ustedes *son*"],
+                ["Someone else", "él, ella *es*", "ellos, ellas *son*"]
+              ]
+            }
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "Lupe y Ramón ___ mis vecinos.", "options": ["es", "son", "somos"], "answer": 1, "say": "Lupe y Ramón son mis vecinos.", "explain": "Two names = they, so *son*." },
+          { "kind": "mcq", "q": "What is the infinitive of *soy*, *eres* and *es*?", "options": ["ser", "soy", "son"], "answer": 0, "explain": "*Ser* (to be) is the dictionary form they all come from." }
+        ],
+        "longer": [
+          {
+            "title": "Working out the subject",
+            "body": "When a sentence has names instead of pronouns, swap them for a pronoun in your head. Then the form is easy.\n\n- *Javier* → él → *es*\n- *Doña Lupe* → ella → *es*\n- *Lupe y Ramón* → ellos → *son*\n- *Javier y yo* → nosotros → *somos*\n- *Mi familia* → one thing → *es* (a family is one group, even though it has many people)\n- *Mis vecinos* → ellos → *son*",
+            "examples": [
+              { "es": "Mi familia es de Inglaterra.", "en": "My family is from England." },
+              { "es": "Mis vecinos son de aquí.", "en": "My neighbours are from here." },
+              { "es": "Javier y yo somos amigos.", "en": "Javier and I are friends." }
+            ]
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "tr-en", "es": "Mucho gusto, don Ramón.", "model": "Nice to meet you, don Ramón." },
+        { "kind": "mcq", "q": "You want to ask an older neighbour her name. Which do you use?", "options": ["¿Cómo te llamas?", "¿Cómo se llama usted?"], "answer": 1, "say": "¿Cómo se llama usted?" },
+        { "kind": "gapfill", "prompt": "Lupe y Ramón ___ vecinos.", "answers": ["son"], "en": "Lupe and Ramón are neighbours." },
+        { "kind": "listen", "audio": "Buenas tardes, señora.", "q": "What time of day is it?", "options": ["Morning", "Afternoon", "Night"], "answer": 1 },
+        { "kind": "builder", "en": "What's your name? (formal)", "answer": "¿Cómo se llama usted?", "extra": ["llamas"] }
+      ],
+      "items": [
+        { "kind": "mcq", "q": "Tú ___ mi amigo.", "options": ["eres", "es", "soy"], "answer": 0, "say": "Tú eres mi amigo." },
+        { "kind": "mcq", "q": "Mariana ___ de Monterrey.", "options": ["son", "eres", "es"], "answer": 2, "say": "Mariana es de Monterrey." },
+        { "kind": "mcq", "q": "Ustedes ___ muy amables.", "options": ["son", "somos", "es"], "answer": 0, "say": "Ustedes son muy amables." },
+        { "kind": "mcq", "q": "Beto y yo ___ vecinos.", "options": ["son", "somos", "soy"], "answer": 1, "say": "Beto y yo somos vecinos.", "explain": "Beto + yo = nosotros." },
+        { "kind": "mcq", "q": "¿Quién ___ él?", "options": ["eres", "son", "es"], "answer": 2, "say": "¿Quién es él?" },
+        { "kind": "mcq", "q": "Yo no ___ de México.", "options": ["soy", "es", "eres"], "answer": 0, "say": "Yo no soy de México." },
+        { "kind": "mcq", "q": "Which of these words starts with a letter you don't pronounce?", "options": ["hola", "usted", "adiós"], "answer": 0, "say": "hola", "explain": "The h is always silent: *hola* is said “OH-la”." },
+        { "kind": "mcq", "q": "Where's the stress in *señor*?", "options": ["SE-ñor", "se-ÑOR"], "answer": 1, "say": "señor", "explain": "It ends in r, so the last syllable is stressed." },
+        { "kind": "match", "pairs": [["yo", "I"], ["tú", "you (a friend)"], ["usted", "you (formal)"], ["nosotros", "we"], ["ellos", "they"], ["ustedes", "you all"]] },
+        { "kind": "match", "pairs": [["buenos días", "good morning"], ["buenas tardes", "good afternoon"], ["buenas noches", "good evening"], ["hasta luego", "see you later"], ["mucho gusto", "nice to meet you"], ["de nada", "you're welcome"]] },
+        { "kind": "grid", "title": "ser (to be), present tense", "rows": [["yo", "soy"], ["tú", "eres"], ["usted", "es"], ["él / ella", "es"], ["nosotros", "somos"], ["ustedes", "son"], ["ellos / ellas", "son"]] },
+        { "kind": "gapfill", "prompt": "Don Chuy ___ taquero.", "answers": ["es"], "en": "Don Chuy is a taquero." },
+        { "kind": "gapfill", "prompt": "Nosotros ___ de Inglaterra.", "answers": ["somos"], "en": "We are from England." },
+        { "kind": "gapfill", "prompt": "¿Tú ___ {{name}}?", "answers": ["eres"], "en": "Are you {{name}}?" },
+        { "kind": "gapfill", "prompt": "Mis vecinos ___ muy amables.", "answers": ["son"], "en": "My neighbours are very kind." },
+        { "kind": "gapfill", "prompt": "Yo ___ estudiante de español.", "answers": ["soy"], "en": "I'm a student of Spanish." },
+        { "kind": "gapfill", "prompt": "Doña Lupe y don Ramón no ___ maestros.", "answers": ["son"], "en": "Doña Lupe and don Ramón aren't teachers." },
+        { "kind": "gapfill", "prompt": "¿De dónde ___ ustedes?", "answers": ["son"], "en": "Where are you all from?" },
+        { "kind": "gapfill", "prompt": "Mi familia ___ de Inglaterra.", "answers": ["es"], "en": "My family is from England.", "explain": "A family is one group, so it takes *es*." },
+        { "kind": "builder", "en": "My neighbour is from Monterrey.", "answer": "Mi vecino es de Monterrey", "extra": ["son"] },
+        { "kind": "builder", "en": "We are not from here.", "answer": "No somos de aquí", "extra": ["son"] },
+        { "kind": "builder", "en": "Are you the teacher? (formal, to a woman)", "answer": "¿Usted es la maestra?", "alts": ["¿Es usted la maestra?"], "extra": ["eres"] },
+        { "kind": "builder", "en": "Javier is my coworker.", "answer": "Javier es mi compañero de trabajo" },
+        { "kind": "dictation", "es": "Buenos días, señora.", "en": "Good morning, ma'am." },
+        { "kind": "fix", "wrong": "Yo es de Inglaterra.", "answers": ["Yo soy de Inglaterra.", "Soy de Inglaterra."], "en": "I'm from England.", "explain": "*Yo* needs *soy*." },
+        { "kind": "fix", "wrong": "Soy un ingeniero.", "answers": ["Soy ingeniero."], "en": "I'm an engineer.", "explain": "No *un* before a job." },
+        { "kind": "fix", "wrong": "Ellos no es de aquí.", "answers": ["Ellos no son de aquí.", "No son de aquí."], "en": "They're not from here.", "explain": "*Ellos* needs *son*." },
+        { "kind": "fix", "wrong": "¿De dónde eres usted?", "answers": ["¿De dónde es usted?", "¿De dónde eres?", "¿De dónde eres tú?"], "en": "Where are you from?", "explain": "*Usted* goes with *es*. (Keeping *eres* and dropping *usted* also works, as the informal question.)" },
+        { "kind": "tr-es", "en": "I'm from England.", "answers": ["Soy de Inglaterra.", "Yo soy de Inglaterra."] },
+        { "kind": "tr-es", "en": "She is my friend.", "answers": ["Es mi amiga.", "Ella es mi amiga."] },
+        { "kind": "tr-es", "en": "Where are you from? (informal)", "answers": ["¿De dónde eres?", "¿De dónde eres tú?", "¿Tú de dónde eres?"] },
+        { "kind": "tr-en", "es": "Somos compañeros de trabajo.", "model": "We're coworkers." },
+        { "kind": "tr-en", "es": "No soy de aquí, pero mi vecina es del Valle.", "model": "I'm not from here, but my neighbour is from the Valley." }
+      ],
+      "exit": [
+        { "kind": "gapfill", "prompt": "Javier y yo ___ amigos.", "answers": ["somos"], "en": "Javier and I are friends." },
+        { "kind": "fix", "wrong": "Soy no de aquí.", "answers": ["No soy de aquí.", "Yo no soy de aquí."], "en": "I'm not from here.", "explain": "*No* goes before the verb." },
+        { "kind": "tr-es", "en": "They are my neighbours.", "answers": ["Son mis vecinos.", "Ellos son mis vecinos.", "Son mis vecinas.", "Ellas son mis vecinas."] }
+      ],
+      "homework": "Find the Spanish word for your own job: ask someone, or look it up. Save it with the + button. Tomorrow you'll need it for *Soy …*"
+    },
+
+    "thu": {
+      "type": "production",
+      "objective": "Introduce yourself in speech and in writing, without notes.",
+      "criteria": [
+        "I can answer five personal questions aloud in full sentences",
+        "I can say who three people in my life are and where they're from",
+        "I can write a short message introducing myself"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "Your introduction kit",
+            "body": "Everything you need today is here. All of it is *ser*, plus a few ready-made chunks you learn whole.",
+            "examples": [
+              { "es": "Soy {{name}}.", "en": "I'm {{name}}.", "note": "Or: Me llamo {{name}}." },
+              { "es": "Soy de Inglaterra.", "en": "I'm from England." },
+              { "es": "Soy {inglés|inglesa}.", "en": "I'm English." },
+              { "es": "No soy de aquí.", "en": "I'm not from here." },
+              { "es": "Ahora vivo en {{town}}.", "en": "Now I live in {{town}}.", "note": "A chunk: learn it whole for now." },
+              { "es": "Soy …", "en": "I'm a … (your job, with no “a”)" },
+              { "es": "¿Y tú? / ¿Y usted?", "en": "And you? (informal / formal)" }
+            ]
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "How do you say “I'm a teacher”?", "options": ["Soy {maestro|maestra}.", "Soy {un maestro|una maestra}.", "Yo es {maestro|maestra}."], "answer": 0, "explain": "No *un* or *una* before a job." },
+          { "kind": "gapfill", "prompt": "No ___ de aquí. Soy de Inglaterra.", "answers": ["soy"], "en": "I'm not from here. I'm from England." }
+        ],
+        "longer": [
+          {
+            "title": "Building an answer",
+            "body": "A good spoken answer in week 1 has two parts: answer, then add one thing.\n\n*¿De dónde eres?*\n- Answer: *Soy de Inglaterra.*\n- Add: *Ahora vivo en {{town}}.*\n\n*¿Quién es Javier?*\n- Answer: *Es mi compañero de trabajo.*\n- Add: *Es de Reynosa.*\n\nJoin the two with *y* (and), *pero* (but) or *también* (too) and you sound far more fluent: *Soy de Inglaterra, pero ahora vivo en {{town}}.*"
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "gapfill", "prompt": "Ana ___ la jefa.", "answers": ["es"], "en": "Ana is the boss." },
+        { "kind": "mcq", "q": "*Marisol y yo ___ de Reynosa.*", "options": ["son", "somos", "soy"], "answer": 1, "say": "Marisol y yo somos de Reynosa." },
+        { "kind": "tr-es", "en": "Nice to meet you. —Likewise.", "answers": ["Mucho gusto. Igualmente.", "Mucho gusto. —Igualmente."] },
+        { "kind": "mcq", "q": "Which is said like the y in “yes”?", "options": ["the ll in *me llamo*", "the j in *Javier*", "the ñ in *señor*"], "answer": 0 },
+        { "kind": "dictation", "es": "No soy de aquí.", "en": "I'm not from here." }
+      ],
+      "speaking": [
+        { "kind": "speak", "prompt": "Question 1 of 5. Listen, then answer in a full sentence.", "es": "¿Cómo te llamas?", "model": "Me llamo {{name}}.", "modelEn": "My name is {{name}}. (Soy {{name}} is just as good.)" },
+        { "kind": "speak", "prompt": "Question 2 of 5.", "es": "¿De dónde eres?", "model": "Soy de Inglaterra.", "modelEn": "I'm from England." },
+        { "kind": "speak", "prompt": "Question 3 of 5. Answer, then add one thing.", "es": "¿Eres de aquí, del Valle?", "model": "No, no soy de aquí. Soy de Inglaterra, pero ahora vivo en {{town}}.", "modelEn": "No, I'm not from here. I'm from England, but now I live in {{town}}." },
+        { "kind": "speak", "prompt": "Question 4 of 5. Use the word for your own job if you found it.", "es": "¿Eres {maestro|maestra}?", "model": "No, no soy {maestro|maestra}. Soy {ingeniero|ingeniera}.", "modelEn": "No, I'm not a teacher. I'm an engineer. (Swap in your own job.)" },
+        { "kind": "speak", "prompt": "Question 5 of 5.", "es": "¿Quién es doña Lupe?", "model": "Es mi vecina. Es del Valle y es muy amable.", "modelEn": "She's my neighbour. She's from the Valley and she's very kind." },
+        { "kind": "speak", "prompt": "Describe three people. Say who each one is to you and where they're from:\n\n- Javier: coworker, from Reynosa\n- doña Lupe and don Ramón: neighbours; she's from the Valley, he's from Monterrey\n- Mariana: your Spanish teacher, from Monterrey", "model": "Javier es mi compañero de trabajo. Es de Reynosa. Doña Lupe y don Ramón son mis vecinos. Ella es del Valle y él es de Monterrey. Mariana es mi maestra de español. También es de Monterrey.", "modelEn": "Javier is my coworker. He's from Reynosa. Doña Lupe and don Ramón are my neighbours. She's from the Valley and he's from Monterrey. Mariana is my Spanish teacher. She's from Monterrey too." },
+        { "kind": "speak", "prompt": "Your first monologue. Introduce yourself to a new neighbour for as long as you can, up to a minute: greeting, name, where you're from, where you live now, your job, one other person in your life, and a question back. You have 60 seconds to plan. No writing.", "plan": 60, "model": "Buenas tardes. Me llamo {{name}}. Soy de Inglaterra, pero ahora vivo en {{town}}. Soy {ingeniero|ingeniera}. Mi compañero de trabajo, Javier, es de Reynosa. Es mi amigo también. ¿Y usted? ¿Cómo se llama? ¿Es de aquí?", "modelEn": "Good afternoon. My name is {{name}}. I'm from England, but now I live in {{town}}. I'm an engineer. My coworker, Javier, is from Reynosa. He's my friend too. And you? What's your name? Are you from here?" }
+      ],
+      "writing": {
+        "kind": "writing",
+        "task": "Write a first message to Mariana, a Spanish tutor from Monterrey you've found online. Say hello, give your name, say where you're from and where you live now, say what you do, and tell her about one other person (a neighbour, friend or coworker). Finish by asking her a question.",
+        "checklist": [
+          "I used soy or es at least four times",
+          "My job has no un or una in front of it",
+          "I have one sentence with no before the verb",
+          "I joined ideas with y, pero or también at least twice",
+          "I asked a question, with ¿ at the start and ? at the end"
+        ],
+        "model": "Hola, Mariana. Buenas tardes. Me llamo {{name}} y soy de Inglaterra, pero ahora vivo en {{town}}, Texas. Soy {ingeniero|ingeniera}. No soy estudiante, pero soy estudiante de español. Mi vecina es doña Lupe. Es del Valle y es muy amable. Mi compañero de trabajo, Javier, es de Reynosa. Es mi amigo también. ¿De dónde eres tú? ¿Eres de Monterrey? Muchas gracias. ¡Hasta luego!",
+        "modelEn": "Hello, Mariana. Good afternoon. My name is {{name}} and I'm from England, but now I live in {{town}}, Texas. I'm an engineer. I'm not a student, but I am a student of Spanish. My neighbour is doña Lupe. She's from the Valley and she's very kind. My coworker, Javier, is from Reynosa. He's my friend too. Where are you from? Are you from Monterrey? Thank you very much. See you later!",
+        "min": 40,
+        "max": 80
+      },
+      "mixing": [
+        { "kind": "mcq", "q": "Your neighbour's eight-year-old says hello. How do you ask where he's from?", "options": ["¿De dónde eres?", "¿De dónde es usted?"], "answer": 0, "say": "¿De dónde eres?", "explain": "Children always get *tú*." },
+        { "kind": "mcq", "q": "You meet don Ramón's elderly mother. How do you ask her name?", "options": ["¿Cómo te llamas?", "¿Cómo se llama usted?"], "answer": 1, "say": "¿Cómo se llama usted?" },
+        { "kind": "gapfill", "prompt": "Señor, ¿usted ___ el doctor?", "answers": ["es"], "en": "Sir, are you the doctor?" },
+        { "kind": "tr-es", "en": "Are you all from Mexico?", "answers": ["¿Ustedes son de México?", "¿Son de México?", "¿Son ustedes de México?"] },
+        { "kind": "fix", "wrong": "Tú es mi amigo.", "answers": ["Tú eres mi amigo.", "Eres mi amigo."], "en": "You're my friend.", "explain": "*Tú* goes with *eres*." }
+      ],
+      "exit": [
+        { "kind": "tr-es", "en": "I'm not a teacher.", "answers": ["No soy {maestro|maestra}.", "Yo no soy {maestro|maestra}."] },
+        { "kind": "gapfill", "prompt": "Mi vecina ___ del Valle.", "answers": ["es"], "en": "My neighbour is from the Valley." },
+        { "kind": "builder", "en": "I'm from England, but now I live in {{town}}.", "answer": "Soy de Inglaterra, pero ahora vivo en {{town}}" }
+      ],
+      "homework": "Say this to one real person today, or send it as a message: *Hola, soy {{name}}. Estoy aprendiendo español.* Then listen to what comes back."
+    },
+
+    "fri": {
+      "type": "assessment",
+      "objective": "Show what you can do after one week: sounds, ser and introductions.",
+      "criteria": [
+        "I can use the right form of ser without looking it up",
+        "I can understand short spoken introductions",
+        "I can put simple introductions into Spanish"
+      ],
+      "recap": {
+        "screens": [
+          {
+            "title": "The week on one screen",
+            "body": "**Sounds.** Five vowels, one sound each. Silent h; j is a strong h; ll is y; ñ is ny. Stress: vowel, n or s → second-to-last syllable; other consonant → last; an accent mark overrides both.\n\n**Ser.** *soy*, *eres*, *es*, *somos*, *son*. Use it for names, origin (*ser de*), jobs (no “a”) and relationships.\n\n**Habits.** Drop the subject pronoun. Put *no* before the verb. Use *usted* + *es* with older people and strangers.\n\nThe test has 20 questions. Anything you get wrong becomes a flashcard, so a wrong answer today is just next week's revision."
+          }
+        ],
+        "checks": [
+          { "kind": "mcq", "q": "Which is correct?", "options": ["No soy de aquí.", "Soy no de aquí."], "answer": 0, "say": "No soy de aquí." },
+          { "kind": "mcq", "q": "Ustedes ___ mis amigos.", "options": ["somos", "son", "es"], "answer": 1, "say": "Ustedes son mis amigos." }
+        ],
+        "longer": [
+          {
+            "title": "The two that trip people up",
+            "body": "**No before the verb.** English: I am **not** from here. Spanish: *No soy de aquí.* The *no* always comes first.\n\n**Ustedes and ellos share a form.** Both take *son*: *Ustedes son mis amigos* (you all are my friends), *Ellos son mis amigos* (they are my friends). *Somos* is only ever “we”."
+          }
+        ]
+      },
+      "starter": [
+        { "kind": "mcq", "skill": "vocab", "q": "It's 9 in the morning. Which greeting?", "options": ["Buenos días", "Buenas tardes", "Buenas noches"], "answer": 0, "say": "Buenos días." },
+        { "kind": "gapfill", "prompt": "Luis ___ ingeniero.", "answers": ["es"], "en": "Luis is an engineer." },
+        { "kind": "mcq", "q": "*Ana es la jefa. Es de Brownsville.* Why is there no *ella* in the second sentence?", "options": ["The verb already makes it clear who", "Ella is only for older women", "It's a mistake"], "answer": 0 },
+        { "kind": "builder", "en": "We are neighbours.", "answer": "Somos vecinos", "extra": ["son"] },
+        { "kind": "tr-en", "es": "¿Usted es de aquí?", "model": "Are you from here? (formal)" }
+      ],
+      "items": [
+        { "kind": "gapfill", "skill": "grammar", "prompt": "Yo ___ {{name}}.", "answers": ["soy"], "en": "I'm {{name}}." },
+        { "kind": "gapfill", "skill": "grammar", "prompt": "Doña Lupe ___ del Valle.", "answers": ["es"], "en": "Doña Lupe is from the Valley." },
+        { "kind": "gapfill", "skill": "grammar", "prompt": "Javier y yo ___ compañeros de trabajo.", "answers": ["somos"], "en": "Javier and I are coworkers." },
+        { "kind": "gapfill", "skill": "grammar", "prompt": "Mis vecinos ___ de Monterrey.", "answers": ["son"], "en": "My neighbours are from Monterrey." },
+        { "kind": "mcq", "skill": "grammar", "q": "Don Ramón, ¿usted ___ de Monterrey?", "options": ["eres", "es", "son"], "answer": 1, "say": "Don Ramón, ¿usted es de Monterrey?" },
+        { "kind": "mcq", "skill": "grammar", "q": "Which sentence is correct?", "options": ["Javier es un taquero.", "Javier es taquero.", "Javier eres taquero."], "answer": 1, "say": "Javier es taquero.", "explain": "No *un* before a job, and a name takes *es*." },
+        { "kind": "fix", "skill": "grammar", "wrong": "Nosotros son de Inglaterra.", "answers": ["Nosotros somos de Inglaterra.", "Somos de Inglaterra."], "en": "We're from England.", "explain": "*Nosotros* takes *somos*." },
+        { "kind": "grid", "skill": "grammar", "title": "ser (to be), present tense", "rows": [["yo", "soy"], ["tú", "eres"], ["usted", "es"], ["nosotros", "somos"], ["ustedes", "son"], ["ellos", "son"]] },
+
+        { "kind": "mcq", "skill": "vocab", "q": "What does *igualmente* mean?", "options": ["goodbye", "likewise", "please"], "answer": 1, "say": "Igualmente." },
+        { "kind": "mcq", "skill": "vocab", "q": "How do you say “see you later”?", "options": ["Hasta luego", "De nada", "Mucho gusto"], "answer": 0, "say": "Hasta luego." },
+        { "kind": "match", "skill": "vocab", "pairs": [["la vecina", "neighbour (a woman)"], ["el compañero de trabajo", "coworker"], ["también", "also"], ["pero", "but"], ["de aquí", "from here"]] },
+        { "kind": "gapfill", "skill": "vocab", "prompt": "Mucho ___, doña Lupe.", "answers": ["gusto"], "en": "Nice to meet you, doña Lupe." },
+
+        { "kind": "listen", "skill": "listening", "audio": "Me llamo Ramón y soy de Monterrey.", "q": "Where is Ramón from?", "options": ["Reynosa", "Monterrey", "Brownsville"], "answer": 1 },
+        { "kind": "listen", "skill": "listening", "audio": "Buenas noches, señora. ¿Cómo se llama usted?", "q": "Is the speaker being formal or informal?", "options": ["Formal", "Informal"], "answer": 0, "explain": "*Señora*, *se llama* and *usted* are all formal." },
+        { "kind": "dictation", "skill": "listening", "es": "Soy de Inglaterra.", "en": "I'm from England." },
+        { "kind": "dictation", "skill": "listening", "es": "¿De dónde es usted?", "en": "Where are you from? (formal)" },
+
+        { "kind": "tr-es", "skill": "translation", "en": "Hello, I'm {{name}}. Nice to meet you.", "answers": ["Hola, soy {{name}}. Mucho gusto.", "Hola, me llamo {{name}}. Mucho gusto.", "Hola, yo soy {{name}}. Mucho gusto.", "Hola. Soy {{name}}. Mucho gusto."] },
+        { "kind": "tr-es", "skill": "translation", "en": "I'm not from here. I'm from England.", "answers": ["No soy de aquí. Soy de Inglaterra.", "Yo no soy de aquí. Soy de Inglaterra.", "No soy de aquí, soy de Inglaterra."] },
+        { "kind": "tr-es", "skill": "translation", "en": "Javier is my friend. He's from Reynosa.", "answers": ["Javier es mi amigo. Es de Reynosa.", "Javier es mi amigo. Él es de Reynosa.", "Javier es mi amigo, es de Reynosa."] },
+        { "kind": "tr-en", "skill": "translation", "es": "Somos vecinos, pero no somos de aquí.", "model": "We're neighbours, but we're not from here." }
+      ],
+      "targets": {
+        "grammar": "Open Wednesday's lesson again and fill in the ser grid until you can do it in under a minute.",
+        "vocab": "Do your flashcards every day next week, Sunday included. The greetings stick fast with daily review.",
+        "listening": "Replay Tuesday's conversation at Natural speed with the text hidden, twice.",
+        "translation": "Run the week 1 Build drill in Speak once more: English to Spanish, out loud."
+      },
+      "exit": [
+        { "kind": "mcq", "q": "*¿De dónde son ustedes?* is asked to…", "options": ["one friend", "one older person", "a group of people"], "answer": 2, "say": "¿De dónde son ustedes?" },
+        { "kind": "gapfill", "prompt": "¿Tú ___ de Texas?", "answers": ["eres"], "en": "Are you from Texas?" },
+        { "kind": "tr-es", "en": "Thank you very much. See you later!", "answers": ["Muchas gracias. ¡Hasta luego!", "Muchas gracias, hasta luego."] }
+      ],
+      "homework": "If you haven't done this week's mission yet, today's the day: introduce yourself to one person in Spanish. Name, *Mucho gusto*, and where you're from."
+    }
+  },
+
+  "speak": [
+    { "en": "Hello, good morning.", "es": "Hola, buenos días." },
+    { "en": "I'm {{name}}.", "es": "Soy {{name}}." },
+    { "en": "My name is {{name}}.", "es": "Me llamo {{name}}." },
+    { "en": "Nice to meet you.", "es": "Mucho gusto." },
+    { "en": "Likewise.", "es": "Igualmente." },
+    { "en": "What's your name? (informal)", "es": "¿Cómo te llamas?" },
+    { "en": "What's your name? (formal)", "es": "¿Cómo se llama usted?" },
+    { "en": "Where are you from? (informal)", "es": "¿De dónde eres?" },
+    { "en": "Where are you from? (formal)", "es": "¿De dónde es usted?" },
+    { "en": "I'm from England.", "es": "Soy de Inglaterra." },
+    { "en": "I'm English.", "es": "Soy {inglés|inglesa}." },
+    { "en": "I'm not from here.", "es": "No soy de aquí." },
+    { "en": "Are you from here? (informal)", "es": "¿Eres de aquí?" },
+    { "en": "She's my neighbour.", "es": "Es mi vecina." },
+    { "en": "He's my coworker.", "es": "Es mi compañero de trabajo." },
+    { "en": "We're friends.", "es": "Somos amigos." },
+    { "en": "We're neighbours.", "es": "Somos vecinos." },
+    { "en": "They're from Mexico.", "es": "Son de México." },
+    { "en": "Are you all from the Valley?", "es": "¿Ustedes son del Valle?" },
+    { "en": "I'm not a teacher.", "es": "No soy {maestro|maestra}." },
+    { "en": "Now I live in {{town}}.", "es": "Ahora vivo en {{town}}." },
+    { "en": "Thank you very much.", "es": "Muchas gracias." },
+    { "en": "You're welcome.", "es": "De nada." },
+    { "en": "And you? (formal)", "es": "¿Y usted?" },
+    { "en": "See you later.", "es": "Hasta luego." },
+    { "en": "I'm learning Spanish.", "es": "Estoy aprendiendo español." }
+  ],
+
+  "saturday": {
+    "topic": "Meeting someone: names and where you're from",
+    "questions": [
+      { "es": "¿Cómo te llamas?", "en": "What's your name?" },
+      { "es": "¿De dónde eres?", "en": "Where are you from?" },
+      { "es": "¿Eres del Valle?", "en": "Are you from the Valley?" },
+      { "es": "¿De dónde es tu familia?", "en": "Where is your family from?" },
+      { "es": "¿Tus amigos son de aquí también?", "en": "Are your friends from here too?" }
+    ],
+    "phrases": [
+      { "es": "Mucho gusto.", "en": "Nice to meet you." },
+      { "es": "Igualmente.", "en": "Likewise." },
+      { "es": "Soy de Inglaterra.", "en": "I'm from England." },
+      { "es": "Ahora vivo en {{town}}.", "en": "Now I live in {{town}}." },
+      { "es": "Estoy aprendiendo español.", "en": "I'm learning Spanish." },
+      { "es": "Hablo un poco de español.", "en": "I speak a little Spanish." },
+      { "es": "¿Y tú?", "en": "And you?" },
+      { "es": "¡Qué bien!", "en": "How nice!" },
+      { "es": "Muchas gracias.", "en": "Thank you very much." },
+      { "es": "Nos vemos.", "en": "See you." }
+    ],
+    "rescue": [
+      { "es": "¿Cómo se dice … en español?", "en": "How do you say … in Spanish?" },
+      { "es": "Más despacio, por favor.", "en": "Slower, please." },
+      { "es": "¿Mande?", "en": "Sorry? Pardon?" },
+      { "es": "No entiendo.", "en": "I don't understand." },
+      { "es": "Otra vez, por favor.", "en": "Again, please." },
+      { "es": "¿Qué significa …?", "en": "What does … mean?" }
+    ]
+  },
+
+  "pool": [
+    { "kind": "mcq", "q": "Marisol ___ de Reynosa.", "options": ["es", "eres", "son"], "answer": 0, "say": "Marisol es de Reynosa." },
+    { "kind": "mcq", "q": "Ana y Luis ___ mis compañeros de trabajo.", "options": ["es", "somos", "son"], "answer": 2, "say": "Ana y Luis son mis compañeros de trabajo." },
+    { "kind": "mcq", "q": "¿Ustedes ___ vecinos?", "options": ["son", "eres", "soy"], "answer": 0, "say": "¿Ustedes son vecinos?" },
+    { "kind": "mcq", "q": "Yo ___ {{name}}. ¿Y tú?", "options": ["es", "soy", "somos"], "answer": 1, "say": "Yo soy {{name}}. ¿Y tú?" },
+    { "kind": "mcq", "q": "Where's the stress in *español*?", "options": ["es-PA-ñol", "es-pa-ÑOL"], "answer": 1, "say": "español", "explain": "It ends in l, so the last syllable is stressed." },
+    { "kind": "match", "pairs": [["gracias", "thank you"], ["por favor", "please"], ["perdón", "sorry"], ["adiós", "goodbye"], ["igualmente", "likewise"], ["nos vemos", "see you"]] },
+    { "kind": "gapfill", "prompt": "Mariana ___ mi maestra de español.", "answers": ["es"], "en": "Mariana is my Spanish teacher." },
+    { "kind": "gapfill", "prompt": "Tú y yo ___ amigos.", "answers": ["somos"], "en": "You and I are friends." },
+    { "kind": "gapfill", "prompt": "Don Ramón no ___ de aquí.", "answers": ["es"], "en": "Don Ramón isn't from here." },
+    { "kind": "gapfill", "prompt": "¿Ellos ___ de Estados Unidos?", "answers": ["son"], "en": "Are they from the United States?" },
+    { "kind": "gapfill", "prompt": "¿De dónde ___ tú?", "answers": ["eres"], "en": "Where are you from?" },
+    { "kind": "gapfill", "prompt": "Yo no ___ estudiante.", "answers": ["soy"], "en": "I'm not a student." },
+    { "kind": "builder", "en": "Doña Lupe is very kind.", "answer": "Doña Lupe es muy amable", "extra": ["son"] },
+    { "kind": "builder", "en": "Are you from here? (informal)", "answer": "¿Eres de aquí?", "extra": ["es"] },
+    { "kind": "builder", "en": "My friends are from Mexico.", "answer": "Mis amigos son de México", "extra": ["es"] },
+    { "kind": "builder", "en": "He is not my neighbour.", "answer": "Él no es mi vecino", "alts": ["No es mi vecino"] },
+    { "kind": "fix", "wrong": "Javier y yo son amigos.", "answers": ["Javier y yo somos amigos."], "en": "Javier and I are friends.", "explain": "A name plus *yo* is “we”: *somos*." },
+    { "kind": "fix", "wrong": "Ella es una maestra.", "answers": ["Ella es maestra.", "Es maestra."], "en": "She's a teacher.", "explain": "No *una* before a job." },
+    { "kind": "fix", "wrong": "Mis vecinos es de Monterrey.", "answers": ["Mis vecinos son de Monterrey."], "en": "My neighbours are from Monterrey.", "explain": "More than one neighbour: *son*." },
+    { "kind": "tr-es", "en": "We're from England.", "answers": ["Somos de Inglaterra.", "Nosotros somos de Inglaterra."] },
+    { "kind": "tr-es", "en": "Is he your friend?", "answers": ["¿Es tu amigo?", "¿Él es tu amigo?", "¿Es él tu amigo?"] },
+    { "kind": "tr-es", "en": "Doña Lupe is my neighbour.", "answers": ["Doña Lupe es mi vecina.", "Lupe es mi vecina."] },
+    { "kind": "tr-en", "es": "¿Ustedes son de aquí?", "model": "Are you all from here?" },
+    { "kind": "dictation", "es": "Mucho gusto, señor.", "en": "Nice to meet you, sir." }
+  ]
+}
