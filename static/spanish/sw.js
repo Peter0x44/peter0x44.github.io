@@ -1,6 +1,6 @@
 /* Service worker. vite.config.ts fills in the precache list and version below at build time. */
-const VERSION = 'bea637c9ba19';
-const SHELL = ["./assets/alfa-slab-one-latin-400-normal-CbTZiZTW.woff2","./assets/alfa-slab-one-latin-ext-400-normal-DZhSYPC8.woff2","./assets/alfa-slab-one-vietnamese-400-normal-C0oZnEo7.woff2","./assets/atkinson-hyperlegible-latin-400-normal-BrHNak5F.woff2","./assets/atkinson-hyperlegible-latin-700-normal-GZI4o3u0.woff2","./assets/atkinson-hyperlegible-latin-ext-400-normal-DRk46D-x.woff2","./assets/atkinson-hyperlegible-latin-ext-700-normal-BoVPHkS0.woff2","./assets/index-C4oQI9Wb.js","./assets/index-omns6NNm.css","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./index.html","./manifest.webmanifest"];
+const VERSION = '340ae05e0366';
+const SHELL = ["./assets/alfa-slab-one-latin-400-normal-CbTZiZTW.woff2","./assets/alfa-slab-one-latin-ext-400-normal-DZhSYPC8.woff2","./assets/alfa-slab-one-vietnamese-400-normal-C0oZnEo7.woff2","./assets/atkinson-hyperlegible-latin-400-normal-BrHNak5F.woff2","./assets/atkinson-hyperlegible-latin-700-normal-GZI4o3u0.woff2","./assets/atkinson-hyperlegible-latin-ext-400-normal-DRk46D-x.woff2","./assets/atkinson-hyperlegible-latin-ext-700-normal-BoVPHkS0.woff2","./assets/index-CLRClL7C.css","./assets/index-D2t3plvY.js","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./index.html","./manifest.webmanifest"];
 const SHELL_CACHE = 'shell-' + VERSION;
 const CONTENT_CACHE = 'content-v1';
 const AUDIO_CACHE = 'audio-v1';
