@@ -1,0 +1,92 @@
+{
+ "themes": [
+  {
+   "id": "basics",
+   "title": "The basics"
+  },
+  {
+   "id": "eating",
+   "title": "Eating and going out"
+  },
+  {
+   "id": "you",
+   "title": "You and your free time"
+  },
+  {
+   "id": "world",
+   "title": "The world around you"
+  }
+ ],
+ "packs": [
+  {
+   "id": "counting",
+   "title": "Counting",
+   "theme": "basics",
+   "blurb": "Zero to a thousand, for prices, ages and phone numbers.",
+   "week": 2
+  },
+  {
+   "id": "days-months",
+   "title": "Days, months and seasons",
+   "theme": "basics",
+   "blurb": "For making plans and saying when.",
+   "week": 4
+  },
+  {
+   "id": "telling-time",
+   "title": "Telling the time",
+   "theme": "basics",
+   "blurb": "Ask the time, say the time, and fix a time to meet."
+  },
+  {
+   "id": "eating-out",
+   "title": "Ordering at a restaurant",
+   "theme": "eating",
+   "blurb": "From walking in to paying, at a taquería or a sit-down place.",
+   "week": 1
+  },
+  {
+   "id": "food-drink",
+   "title": "Food and drink",
+   "theme": "eating",
+   "blurb": "What is on the plate and in the glass, with the Mexican words."
+  },
+  {
+   "id": "around-town",
+   "title": "Around town",
+   "theme": "eating",
+   "blurb": "Places, and how to find them."
+  },
+  {
+   "id": "hobbies",
+   "title": "Hobbies and free time",
+   "theme": "you",
+   "blurb": "Say what you like doing, and ask other people."
+  },
+  {
+   "id": "clothes",
+   "title": "Clothes",
+   "theme": "you",
+   "blurb": "What people wear here, and how to buy it.",
+   "week": 3
+  },
+  {
+   "id": "body-health",
+   "title": "The body and health",
+   "theme": "you",
+   "blurb": "Say what hurts and get help."
+  },
+  {
+   "id": "animals",
+   "title": "Animals",
+   "theme": "world",
+   "blurb": "Pets, farm animals, and what lives in the Valley."
+  },
+  {
+   "id": "weather",
+   "title": "Weather",
+   "theme": "world",
+   "blurb": "The easiest small talk there is."
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "id": "eating-out",
+ "title": "Ordering at a restaurant",
+ "intro": "Everything you need at a taquería or a sit-down restaurant, from walking in to paying. In Mexico you order with *¿Me da…?*, literally “will you give me…?”, which is perfectly polite.",
+ "words": [
+  {
+   "id": "tp-eating-out-01",
+   "es": "una mesa para dos",
+   "en": "a table for two",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-02",
+   "es": "el menú",
+   "en": "the menu",
+   "note": "You will also hear la carta.",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-03",
+   "es": "¿Qué me recomienda?",
+   "en": "What do you recommend? (formal)",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-04",
+   "es": "¿Me da dos tacos de pollo, por favor?",
+   "en": "Can I have two chicken tacos, please?",
+   "note": "The standard way to order in Mexico.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-eating-out-05",
+   "es": "Para mí…",
+   "en": "For me…",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-06",
+   "es": "para tomar",
+   "en": "to drink",
+   "note": "¿Y para tomar? is how you are asked what you want to drink.",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-07",
+   "es": "¿Algo más?",
+   "en": "Anything else?",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-08",
+   "es": "Es todo, gracias.",
+   "en": "That's all, thanks.",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-09",
+   "es": "con todo",
+   "en": "with everything",
+   "note": "On tacos this means with onion and coriander.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-eating-out-10",
+   "es": "sin",
+   "en": "without",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-11",
+   "es": "¿Pica mucho?",
+   "en": "Is it very spicy?",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-eating-out-12",
+   "es": "la orden",
+   "en": "an order, a portion",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-eating-out-13",
+   "es": "¿Para aquí o para llevar?",
+   "en": "For here or to take away?",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-14",
+   "es": "el mesero",
+   "en": "waiter",
+   "note": "A waitress is la mesera. In Spain: camarero.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-eating-out-15",
+   "es": "¿Me trae la cuenta, por favor?",
+   "en": "Could you bring me the bill, please? (formal)",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-16",
+   "es": "la propina",
+   "en": "tip",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-17",
+   "es": "¿Aceptan tarjeta?",
+   "en": "Do you take cards?",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-18",
+   "es": "Está muy rico.",
+   "en": "It's delicious.",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-19",
+   "es": "otro / otra",
+   "en": "another",
+   "note": "Otro taco, otra cerveza.",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-20",
+   "es": "un vaso de agua",
+   "en": "a glass of water",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-21",
+   "es": "el plato",
+   "en": "plate; dish",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-22",
+   "es": "el tenedor",
+   "en": "fork",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-23",
+   "es": "la cuchara",
+   "en": "spoon",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-24",
+   "es": "el cuchillo",
+   "en": "knife",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-25",
+   "es": "la servilleta",
+   "en": "napkin",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-26",
+   "es": "el desayuno",
+   "en": "breakfast",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-27",
+   "es": "la cena",
+   "en": "dinner, supper",
+   "region": "general"
+  },
+  {
+   "id": "tp-eating-out-28",
+   "es": "Tengo una reservación.",
+   "en": "I have a reservation.",
+   "note": "In Spain: una reserva.",
+   "region": "mexico"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Buenas tardes. Una mesa para dos, por favor.",
+   "en": "Good afternoon. A table for two, please."
+  },
+  {
+   "es": "¿Me da tres tacos de bistec con todo?",
+   "en": "Can I have three steak tacos with everything?"
+  },
+  {
+   "es": "Para mí, una quesadilla sin cebolla.",
+   "en": "For me, a quesadilla without onion."
+  },
+  {
+   "es": "Para tomar, un vaso de agua, por favor.",
+   "en": "To drink, a glass of water, please."
+  },
+  {
+   "es": "¿Pica mucho la salsa verde?",
+   "en": "Is the green salsa very spicy?"
+  },
+  {
+   "es": "Es todo, gracias.",
+   "en": "That's all, thanks."
+  },
+  {
+   "es": "Está muy rico. Muchas gracias.",
+   "en": "It's delicious. Thank you very much."
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Qué me recomienda?",
+   "en": "What do you recommend?"
+  },
+  {
+   "es": "¿Pica mucho?",
+   "en": "Is it very spicy?"
+  },
+  {
+   "es": "¿Aceptan tarjeta?",
+   "en": "Do you take cards?"
+  }
+ ]
+}

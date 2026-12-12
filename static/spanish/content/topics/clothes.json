@@ -1,0 +1,214 @@
+{
+ "id": "clothes",
+ "title": "Clothes",
+ "intro": "What people wear in the Valley, with the Mexican words: *playera*, *chamarra*, *tenis*. The colours and endings from week 3 get a workout here: *una camisa blanca*, *unos tenis nuevos*.",
+ "words": [
+  {
+   "id": "tp-clothes-01",
+   "es": "la ropa",
+   "en": "clothes",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-02",
+   "es": "la camisa",
+   "en": "shirt",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-03",
+   "es": "la playera",
+   "en": "T-shirt",
+   "note": "In Spain: la camiseta.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-clothes-04",
+   "es": "los pantalones",
+   "en": "trousers",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-05",
+   "es": "los jeans",
+   "en": "jeans",
+   "note": "Also el pantalón de mezclilla in Mexico.",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-06",
+   "es": "el short",
+   "en": "shorts",
+   "note": "Singular in Mexico: un short.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-clothes-07",
+   "es": "la falda",
+   "en": "skirt",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-08",
+   "es": "el vestido",
+   "en": "dress",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-09",
+   "es": "la chamarra",
+   "en": "jacket",
+   "note": "In Spain: la chaqueta.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-clothes-10",
+   "es": "el suéter",
+   "en": "jumper",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-11",
+   "es": "la sudadera",
+   "en": "sweatshirt, hoodie",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-12",
+   "es": "los zapatos",
+   "en": "shoes",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-13",
+   "es": "los tenis",
+   "en": "trainers",
+   "note": "In Spain: las zapatillas.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-clothes-14",
+   "es": "las botas",
+   "en": "boots",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-15",
+   "es": "las chanclas",
+   "en": "flip-flops",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-16",
+   "es": "los calcetines",
+   "en": "socks",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-17",
+   "es": "la gorra",
+   "en": "cap",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-18",
+   "es": "el sombrero",
+   "en": "hat",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-19",
+   "es": "el cinto",
+   "en": "belt",
+   "note": "Northern Mexico and the border. Elsewhere: el cinturón.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-clothes-20",
+   "es": "los lentes",
+   "en": "glasses",
+   "note": "In Spain: las gafas.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-clothes-21",
+   "es": "la bolsa",
+   "en": "bag",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-clothes-22",
+   "es": "la talla",
+   "en": "size",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-23",
+   "es": "la tienda de ropa",
+   "en": "clothes shop",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-24",
+   "es": "¿Tiene otra talla?",
+   "en": "Do you have another size? (formal)",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-25",
+   "es": "Me queda bien.",
+   "en": "It fits me well.",
+   "region": "general"
+  },
+  {
+   "id": "tp-clothes-26",
+   "es": "Me queda grande.",
+   "en": "It's too big for me.",
+   "region": "general"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Necesito una camisa blanca.",
+   "en": "I need a white shirt."
+  },
+  {
+   "es": "Tengo unos tenis nuevos.",
+   "en": "I have some new trainers."
+  },
+  {
+   "es": "Las botas son muy caras.",
+   "en": "The boots are very expensive."
+  },
+  {
+   "es": "¿Cuánto cuesta la gorra roja?",
+   "en": "How much is the red cap?"
+  },
+  {
+   "es": "¿Tiene otra talla? Me queda grande.",
+   "en": "Do you have another size? It's too big for me."
+  },
+  {
+   "es": "La chamarra negra es bonita.",
+   "en": "The black jacket is nice."
+  },
+  {
+   "es": "No necesito suéter. Tengo calor.",
+   "en": "I don't need a jumper. I'm hot."
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Cuánto cuesta la playera?",
+   "en": "How much is the T-shirt?"
+  },
+  {
+   "es": "¿Tiene otra talla?",
+   "en": "Do you have another size?"
+  },
+  {
+   "es": "¿Dónde hay una tienda de ropa?",
+   "en": "Where is there a clothes shop?"
+  }
+ ]
+}

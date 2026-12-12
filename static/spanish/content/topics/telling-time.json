@@ -1,0 +1,234 @@
+{
+ "id": "telling-time",
+ "title": "Telling the time",
+ "intro": "Asking the time, saying it, and arranging when to meet. The Mexican way of saying “ten to four” is different from the one in most textbooks, so this pack teaches the one you'll hear here.",
+ "explain": [
+  {
+   "title": "Asking and telling the time",
+   "body": "Ask *¿Qué hora es?*\n\nOne o'clock is singular: *Es la una.* Every other hour is plural: *Son las dos, son las tres…*\n\nFor minutes past, add *y* and the number: *Son las tres y diez.* Quarter past is *y cuarto*; half past is *y media*.",
+   "table": {
+    "rows": [
+     [
+      "1:00",
+      "*Es la una.*"
+     ],
+     [
+      "2:00",
+      "*Son las dos.*"
+     ],
+     [
+      "3:10",
+      "*Son las tres y diez.*"
+     ],
+     [
+      "3:15",
+      "*Son las tres y cuarto.*"
+     ],
+     [
+      "3:30",
+      "*Son las tres y media.*"
+     ]
+    ]
+   }
+  },
+  {
+   "title": "Minutes to the hour, and parts of the day",
+   "body": "For minutes **to** the hour, Mexican Spanish counts down with *para*: *Son diez para las cuatro* is ten to four. Quarter to is *cuarto para las cuatro*. (In Spain: *las cuatro menos diez*. Recognise it; you won't need it here.)\n\nAdd the part of the day when it matters: *de la mañana*, *de la tarde*, *de la noche*.\n\nTo say **at** a time, use *a las*: *a las ocho*. At one o'clock is *a la una*.",
+   "examples": [
+    {
+     "es": "Son diez para las cuatro.",
+     "en": "It's ten to four."
+    },
+    {
+     "es": "Son las nueve de la noche.",
+     "en": "It's nine at night."
+    },
+    {
+     "es": "La fiesta es a las siete.",
+     "en": "The party is at seven."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "id": "tp-telling-time-01",
+   "es": "la hora",
+   "en": "hour; time of day",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-02",
+   "es": "el minuto",
+   "en": "minute",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-03",
+   "es": "¿Qué hora es?",
+   "en": "What time is it?",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-04",
+   "es": "Es la una.",
+   "en": "It's one o'clock.",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-05",
+   "es": "Son las dos.",
+   "en": "It's two o'clock.",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-06",
+   "es": "y cuarto",
+   "en": "quarter past",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-07",
+   "es": "y media",
+   "en": "half past",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-08",
+   "es": "cuarto para las tres",
+   "en": "quarter to three",
+   "note": "In Spain you would hear las tres menos cuarto.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-telling-time-09",
+   "es": "en punto",
+   "en": "on the dot, o'clock exactly",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-10",
+   "es": "de la mañana",
+   "en": "in the morning, a.m.",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-11",
+   "es": "de la tarde",
+   "en": "in the afternoon or evening, p.m.",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-12",
+   "es": "de la noche",
+   "en": "at night, p.m.",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-13",
+   "es": "el mediodía",
+   "en": "midday",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-14",
+   "es": "la medianoche",
+   "en": "midnight",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-15",
+   "es": "¿A qué hora?",
+   "en": "At what time?",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-16",
+   "es": "a las ocho",
+   "en": "at eight",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-17",
+   "es": "temprano",
+   "en": "early",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-18",
+   "es": "tarde",
+   "en": "late",
+   "note": "Also la tarde, the afternoon.",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-19",
+   "es": "a tiempo",
+   "en": "on time",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-20",
+   "es": "el reloj",
+   "en": "clock, watch",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-21",
+   "es": "la mañana",
+   "en": "morning",
+   "note": "Also mañana, tomorrow.",
+   "region": "general"
+  },
+  {
+   "id": "tp-telling-time-22",
+   "es": "la noche",
+   "en": "night",
+   "region": "general"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "¿Qué hora es?",
+   "en": "What time is it?"
+  },
+  {
+   "es": "Son las tres y media.",
+   "en": "It's half past three."
+  },
+  {
+   "es": "Es la una y cuarto.",
+   "en": "It's quarter past one."
+  },
+  {
+   "es": "Son las ocho de la mañana.",
+   "en": "It's eight in the morning."
+  },
+  {
+   "es": "¿A qué hora es la fiesta?",
+   "en": "What time is the party?"
+  },
+  {
+   "es": "Es a las seis de la tarde.",
+   "en": "It's at six in the evening."
+  },
+  {
+   "es": "Es tarde. Tengo prisa.",
+   "en": "It's late. I'm in a hurry."
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Qué hora es?",
+   "en": "What time is it?"
+  },
+  {
+   "es": "¿A qué hora estás en casa?",
+   "en": "What time are you at home?"
+  },
+  {
+   "es": "¿A qué hora es la comida?",
+   "en": "What time is lunch?"
+  }
+ ]
+}

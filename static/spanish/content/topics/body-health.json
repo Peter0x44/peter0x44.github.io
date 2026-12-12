@@ -1,0 +1,244 @@
+{
+ "id": "body-health",
+ "title": "The body and health",
+ "intro": "For the pharmacy, the doctor, or just explaining why you're not at work. *Me duele* plus a body part says what hurts. Spanish says “the head”, not “my head”: *Me duele la cabeza.*",
+ "explain": [
+  {
+   "title": "Me duele…",
+   "body": "*Me duele* means “it hurts me”. Follow it with *el* or *la* and the body part: *Me duele la espalda.*\n\nIf more than one thing hurts, it becomes *me duelen*: *Me duelen los pies.*\n\nFor illnesses, use *tengo*, as with hunger and thirst: *Tengo tos. Tengo fiebre. Tengo gripa.*",
+   "examples": [
+    {
+     "es": "Me duele el estómago.",
+     "en": "My stomach hurts."
+    },
+    {
+     "es": "Me duelen los ojos.",
+     "en": "My eyes hurt."
+    },
+    {
+     "es": "Tengo gripa.",
+     "en": "I have the flu."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "id": "tp-body-health-01",
+   "es": "el cuerpo",
+   "en": "body",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-02",
+   "es": "la cabeza",
+   "en": "head",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-03",
+   "es": "el ojo",
+   "en": "eye",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-04",
+   "es": "la oreja",
+   "en": "ear",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-05",
+   "es": "la nariz",
+   "en": "nose",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-06",
+   "es": "la boca",
+   "en": "mouth",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-07",
+   "es": "el diente",
+   "en": "tooth",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-08",
+   "es": "la muela",
+   "en": "back tooth",
+   "note": "Me duele la muela: I have toothache.",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-09",
+   "es": "el cuello",
+   "en": "neck",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-10",
+   "es": "el hombro",
+   "en": "shoulder",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-11",
+   "es": "el brazo",
+   "en": "arm",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-12",
+   "es": "el dedo",
+   "en": "finger",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-13",
+   "es": "la espalda",
+   "en": "back",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-14",
+   "es": "el pecho",
+   "en": "chest",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-15",
+   "es": "el estómago",
+   "en": "stomach",
+   "note": "Informally in Mexico: la panza.",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-16",
+   "es": "la pierna",
+   "en": "leg",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-17",
+   "es": "la rodilla",
+   "en": "knee",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-18",
+   "es": "el pie",
+   "en": "foot",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-19",
+   "es": "el corazón",
+   "en": "heart",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-20",
+   "es": "Me duele…",
+   "en": "My … hurts.",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-21",
+   "es": "el dolor",
+   "en": "pain",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-22",
+   "es": "la medicina",
+   "en": "medicine",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-23",
+   "es": "la gripa",
+   "en": "flu, a bad cold",
+   "note": "In Spain: la gripe.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-body-health-24",
+   "es": "la tos",
+   "en": "cough",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-25",
+   "es": "la fiebre",
+   "en": "fever",
+   "note": "In Mexico you will also hear la calentura.",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-26",
+   "es": "la cita",
+   "en": "appointment",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-27",
+   "es": "la doctora",
+   "en": "doctor (a woman)",
+   "note": "A man: el doctor.",
+   "region": "general"
+  },
+  {
+   "id": "tp-body-health-28",
+   "es": "la receta",
+   "en": "prescription",
+   "region": "general"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Me duele la cabeza.",
+   "en": "I have a headache."
+  },
+  {
+   "es": "Me duele mucho la espalda.",
+   "en": "My back hurts a lot."
+  },
+  {
+   "es": "Me duelen los pies.",
+   "en": "My feet hurt."
+  },
+  {
+   "es": "Tengo tos y fiebre.",
+   "en": "I have a cough and a fever."
+  },
+  {
+   "es": "Tengo una cita con la doctora.",
+   "en": "I have an appointment with the doctor."
+  },
+  {
+   "es": "Necesito medicina para la gripa.",
+   "en": "I need medicine for the flu."
+  },
+  {
+   "es": "¿Dónde le duele?",
+   "en": "Where does it hurt? (what a doctor asks)"
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Estás bien?",
+   "en": "Are you all right?"
+  },
+  {
+   "es": "¿Te duele la cabeza?",
+   "en": "Does your head hurt?"
+  },
+  {
+   "es": "¿Tienes gripa?",
+   "en": "Do you have the flu?"
+  }
+ ]
+}

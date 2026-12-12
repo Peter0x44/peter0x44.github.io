@@ -1,0 +1,282 @@
+{
+ "id": "counting",
+ "title": "Counting",
+ "intro": "Numbers come up everywhere: prices, ages, phone numbers, addresses. This pack takes you from zero to a thousand. Week 4 of the course then uses them in real situations.",
+ "explain": [
+  {
+   "title": "How the numbers are built",
+   "body": "**0 to 15** each have their own word.\n\n**16 to 19** are “ten and six”, “ten and seven”…, written as one word: *dieciséis*.\n\n**21 to 29** are one word too: *veintiuno, veintidós…*\n\n**From 31 up** it's tens, *y*, unit: *treinta y cinco*.\n\n**100** is *cien*. For 101 to 199 it becomes *ciento*: *ciento veinte* is 120. **1,000** is *mil*.",
+   "table": {
+    "head": [
+     "Tens",
+     "",
+     "Example"
+    ],
+    "rows": [
+     [
+      "20",
+      "*veinte*",
+      "22 *veintidós*"
+     ],
+     [
+      "30",
+      "*treinta*",
+      "33 *treinta y tres*"
+     ],
+     [
+      "40",
+      "*cuarenta*",
+      "44 *cuarenta y cuatro*"
+     ],
+     [
+      "50",
+      "*cincuenta*",
+      "55 *cincuenta y cinco*"
+     ],
+     [
+      "60",
+      "*sesenta*",
+      "66 *sesenta y seis*"
+     ],
+     [
+      "70",
+      "*setenta*",
+      "77 *setenta y siete*"
+     ],
+     [
+      "80",
+      "*ochenta*",
+      "88 *ochenta y ocho*"
+     ],
+     [
+      "90",
+      "*noventa*",
+      "99 *noventa y nueve*"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "id": "tp-counting-01",
+   "es": "cero",
+   "en": "0",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-02",
+   "es": "uno",
+   "en": "1",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-03",
+   "es": "dos",
+   "en": "2",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-04",
+   "es": "tres",
+   "en": "3",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-05",
+   "es": "cuatro",
+   "en": "4",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-06",
+   "es": "cinco",
+   "en": "5",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-07",
+   "es": "seis",
+   "en": "6",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-08",
+   "es": "siete",
+   "en": "7",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-09",
+   "es": "ocho",
+   "en": "8",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-10",
+   "es": "nueve",
+   "en": "9",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-11",
+   "es": "diez",
+   "en": "10",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-12",
+   "es": "once",
+   "en": "11",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-13",
+   "es": "doce",
+   "en": "12",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-14",
+   "es": "trece",
+   "en": "13",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-15",
+   "es": "catorce",
+   "en": "14",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-16",
+   "es": "quince",
+   "en": "15",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-17",
+   "es": "dieciséis",
+   "en": "16",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-18",
+   "es": "diecisiete",
+   "en": "17",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-19",
+   "es": "dieciocho",
+   "en": "18",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-20",
+   "es": "diecinueve",
+   "en": "19",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-21",
+   "es": "veinte",
+   "en": "20",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-22",
+   "es": "treinta",
+   "en": "30",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-23",
+   "es": "cuarenta",
+   "en": "40",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-24",
+   "es": "cincuenta",
+   "en": "50",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-25",
+   "es": "sesenta",
+   "en": "60",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-26",
+   "es": "setenta",
+   "en": "70",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-27",
+   "es": "ochenta",
+   "en": "80",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-28",
+   "es": "noventa",
+   "en": "90",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-29",
+   "es": "cien",
+   "en": "100",
+   "region": "general"
+  },
+  {
+   "id": "tp-counting-30",
+   "es": "mil",
+   "en": "1,000",
+   "region": "general"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Tengo dos hermanos y tres primos.",
+   "en": "I have two brothers and sisters and three cousins."
+  },
+  {
+   "es": "Son quince dólares.",
+   "en": "That's fifteen dollars."
+  },
+  {
+   "es": "Mi hija tiene once años.",
+   "en": "My daughter is eleven."
+  },
+  {
+   "es": "Hay veinte personas en la fiesta.",
+   "en": "There are twenty people at the party."
+  },
+  {
+   "es": "Cuesta cien pesos.",
+   "en": "It costs a hundred pesos."
+  },
+  {
+   "es": "Mi número es nueve, cinco, seis…",
+   "en": "My number is nine, five, six…"
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Cuántos años tienes?",
+   "en": "How old are you?"
+  },
+  {
+   "es": "¿Cuántos hermanos tienes?",
+   "en": "How many brothers and sisters do you have?"
+  },
+  {
+   "es": "¿Cuánto cuesta?",
+   "en": "How much does it cost?"
+  }
+ ]
+}

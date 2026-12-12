@@ -1,0 +1,224 @@
+{
+ "id": "around-town",
+ "title": "Around town",
+ "intro": "The places you go every week, and the handful of words that get you there. Directions here are given in blocks: *a dos cuadras*, two blocks away.",
+ "words": [
+  {
+   "id": "tp-around-town-01",
+   "es": "el centro",
+   "en": "town centre, downtown",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-02",
+   "es": "el súper",
+   "en": "supermarket",
+   "note": "Short for el supermercado.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-around-town-03",
+   "es": "el banco",
+   "en": "bank",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-04",
+   "es": "la farmacia",
+   "en": "pharmacy",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-05",
+   "es": "el hospital",
+   "en": "hospital",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-06",
+   "es": "la clínica",
+   "en": "clinic",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-07",
+   "es": "la iglesia",
+   "en": "church",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-08",
+   "es": "la gasolinera",
+   "en": "petrol station",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-around-town-09",
+   "es": "el restaurante",
+   "en": "restaurant",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-10",
+   "es": "la panadería",
+   "en": "bakery",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-11",
+   "es": "la carnicería",
+   "en": "butcher's",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-12",
+   "es": "la lavandería",
+   "en": "launderette",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-13",
+   "es": "la biblioteca",
+   "en": "library",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-14",
+   "es": "la oficina",
+   "en": "office",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-15",
+   "es": "el correo",
+   "en": "post office",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-16",
+   "es": "el estacionamiento",
+   "en": "car park",
+   "note": "In Spain: el aparcamiento.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-around-town-17",
+   "es": "la esquina",
+   "en": "corner",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-18",
+   "es": "la cuadra",
+   "en": "block",
+   "note": "In Spain: la manzana.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-around-town-19",
+   "es": "el semáforo",
+   "en": "traffic light",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-20",
+   "es": "el puente",
+   "en": "bridge",
+   "note": "Around here it usually means one of the international bridges into Mexico.",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-21",
+   "es": "la frontera",
+   "en": "border",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-22",
+   "es": "la playa",
+   "en": "beach",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-23",
+   "es": "el aeropuerto",
+   "en": "airport",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-24",
+   "es": "a la derecha",
+   "en": "on the right, to the right",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-25",
+   "es": "a la izquierda",
+   "en": "on the left, to the left",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-26",
+   "es": "derecho",
+   "en": "straight ahead",
+   "note": "Often todo derecho.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-around-town-27",
+   "es": "enfrente de",
+   "en": "opposite",
+   "region": "general"
+  },
+  {
+   "id": "tp-around-town-28",
+   "es": "al lado de",
+   "en": "next to",
+   "region": "general"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "¿Dónde está la farmacia?",
+   "en": "Where's the pharmacy?"
+  },
+  {
+   "es": "Está cerca, a dos cuadras.",
+   "en": "It's close, two blocks away."
+  },
+  {
+   "es": "El banco está a la derecha.",
+   "en": "The bank is on the right."
+  },
+  {
+   "es": "La panadería está al lado del súper.",
+   "en": "The bakery is next to the supermarket."
+  },
+  {
+   "es": "Hay una gasolinera en la esquina.",
+   "en": "There's a petrol station on the corner."
+  },
+  {
+   "es": "La playa está lejos de aquí.",
+   "en": "The beach is far from here."
+  },
+  {
+   "es": "¿Hay un banco cerca de aquí?",
+   "en": "Is there a bank near here?"
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Dónde está el súper?",
+   "en": "Where's the supermarket?"
+  },
+  {
+   "es": "¿Hay una farmacia cerca de aquí?",
+   "en": "Is there a pharmacy near here?"
+  },
+  {
+   "es": "¿Está lejos?",
+   "en": "Is it far?"
+  }
+ ]
+}

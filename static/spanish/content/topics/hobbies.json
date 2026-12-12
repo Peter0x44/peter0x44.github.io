@@ -1,0 +1,270 @@
+{
+ "id": "hobbies",
+ "title": "Hobbies and free time",
+ "intro": "This is the pack for making friends. *Me gusta* plus a verb says what you like doing: *Me gusta nadar.* You'll study *gustar* properly in week 7. For now, use it as a ready-made frame.",
+ "explain": [
+  {
+   "title": "Me gusta…",
+   "body": "*Me gusta* means “I like”. Put a verb straight after it in its dictionary form, the infinitive, which ends in -ar, -er or -ir: *Me gusta bailar.*\n\nFor “I don't like”, put *no* first: *No me gusta correr.*\n\nTo ask a friend: *¿Te gusta…?* or the open question *¿Qué te gusta hacer?*\n\nAdd *mucho* for “a lot”: *Me gusta mucho cocinar.*",
+   "examples": [
+    {
+     "es": "Me gusta nadar.",
+     "en": "I like swimming."
+    },
+    {
+     "es": "No me gusta ver la tele.",
+     "en": "I don't like watching TV."
+    },
+    {
+     "es": "¿Te gusta pescar?",
+     "en": "Do you like fishing?"
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "id": "tp-hobbies-01",
+   "es": "Me gusta…",
+   "en": "I like (to)…",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-02",
+   "es": "No me gusta…",
+   "en": "I don't like (to)…",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-03",
+   "es": "¿Qué te gusta hacer?",
+   "en": "What do you like to do?",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-04",
+   "es": "el tiempo libre",
+   "en": "free time",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-05",
+   "es": "nadar",
+   "en": "to swim",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-06",
+   "es": "correr",
+   "en": "to run",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-07",
+   "es": "caminar",
+   "en": "to walk",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-08",
+   "es": "bailar",
+   "en": "to dance",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-09",
+   "es": "cantar",
+   "en": "to sing",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-10",
+   "es": "cocinar",
+   "en": "to cook",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-11",
+   "es": "leer",
+   "en": "to read",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-12",
+   "es": "pescar",
+   "en": "to fish, to go fishing",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-13",
+   "es": "viajar",
+   "en": "to travel",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-14",
+   "es": "descansar",
+   "en": "to rest",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-15",
+   "es": "dormir",
+   "en": "to sleep",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-16",
+   "es": "ver la tele",
+   "en": "to watch TV",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-17",
+   "es": "ver películas",
+   "en": "to watch films",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-18",
+   "es": "escuchar música",
+   "en": "to listen to music",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-19",
+   "es": "tocar la guitarra",
+   "en": "to play the guitar",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-20",
+   "es": "jugar videojuegos",
+   "en": "to play video games",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-21",
+   "es": "jugar futbol",
+   "en": "to play football (soccer)",
+   "note": "In Mexico it is written futbol, with the stress at the end. In Spain: fútbol.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-hobbies-22",
+   "es": "el futbol americano",
+   "en": "American football",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-hobbies-23",
+   "es": "el béisbol",
+   "en": "baseball",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-24",
+   "es": "el deporte",
+   "en": "sport",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-25",
+   "es": "el gimnasio",
+   "en": "gym",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-26",
+   "es": "ir al cine",
+   "en": "to go to the cinema",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-27",
+   "es": "ir a la playa",
+   "en": "to go to the beach",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-28",
+   "es": "ir de compras",
+   "en": "to go shopping",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-29",
+   "es": "salir con amigos",
+   "en": "to go out with friends",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-30",
+   "es": "la película",
+   "en": "film",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-31",
+   "es": "el partido",
+   "en": "match, game",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-32",
+   "es": "la fiesta",
+   "en": "party",
+   "region": "general"
+  },
+  {
+   "id": "tp-hobbies-33",
+   "es": "el equipo",
+   "en": "team",
+   "region": "general"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Me gusta escuchar música.",
+   "en": "I like listening to music."
+  },
+  {
+   "es": "No me gusta correr.",
+   "en": "I don't like running."
+  },
+  {
+   "es": "Me gusta mucho cocinar.",
+   "en": "I really like cooking."
+  },
+  {
+   "es": "Los sábados me gusta ir a la playa.",
+   "en": "On Saturdays I like going to the beach."
+  },
+  {
+   "es": "¿Te gusta el futbol?",
+   "en": "Do you like football?"
+  },
+  {
+   "es": "¿Cuál es tu equipo favorito?",
+   "en": "What's your favourite team?"
+  },
+  {
+   "es": "En mi tiempo libre me gusta leer y descansar.",
+   "en": "In my free time I like reading and resting."
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Qué te gusta hacer?",
+   "en": "What do you like to do?"
+  },
+  {
+   "es": "¿Te gusta bailar?",
+   "en": "Do you like dancing?"
+  },
+  {
+   "es": "¿Cuál es tu equipo favorito?",
+   "en": "What's your favourite team?"
+  }
+ ]
+}

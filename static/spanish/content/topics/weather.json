@@ -1,0 +1,224 @@
+{
+ "id": "weather",
+ "title": "Weather",
+ "intro": "Weather is the easiest small talk there is, and the Valley supplies plenty of it. Most weather phrases use *hace*, literally “it makes”: *Hace calor.*",
+ "explain": [
+  {
+   "title": "Hace, está and tengo",
+   "body": "Three verbs share the weather.\n\n- *Hace* + a noun for what the weather is doing: *Hace calor. Hace frío. Hace sol. Hace viento.*\n- *Está* for the state of the sky right now: *Está nublado. Está lloviendo.*\n- *Hay* for what there is: *Hay tormenta.*\n\nAnd remember week 2: when **you** feel hot, it's *Tengo calor*. When the **day** is hot, it's *Hace calor*.",
+   "examples": [
+    {
+     "es": "Hace calor.",
+     "en": "It's hot (out)."
+    },
+    {
+     "es": "Tengo calor.",
+     "en": "I'm hot."
+    },
+    {
+     "es": "Está nublado.",
+     "en": "It's cloudy."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "id": "tp-weather-01",
+   "es": "el clima",
+   "en": "weather",
+   "note": "You will also hear el tiempo.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-weather-02",
+   "es": "¿Cómo está el clima?",
+   "en": "What's the weather like?",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-weather-03",
+   "es": "Hace calor.",
+   "en": "It's hot.",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-04",
+   "es": "Hace frío.",
+   "en": "It's cold.",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-05",
+   "es": "Hace sol.",
+   "en": "It's sunny.",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-06",
+   "es": "Hace viento.",
+   "en": "It's windy.",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-07",
+   "es": "Está nublado.",
+   "en": "It's cloudy.",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-08",
+   "es": "Está lloviendo.",
+   "en": "It's raining.",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-09",
+   "es": "Está húmedo.",
+   "en": "It's humid.",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-10",
+   "es": "la lluvia",
+   "en": "rain",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-11",
+   "es": "la tormenta",
+   "en": "storm",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-12",
+   "es": "el huracán",
+   "en": "hurricane",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-13",
+   "es": "el norte",
+   "en": "a norther: a cold front from the north",
+   "note": "Used along the Gulf coast and in South Texas. Viene un norte: a cold front is coming.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-weather-14",
+   "es": "el sol",
+   "en": "sun",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-15",
+   "es": "la nube",
+   "en": "cloud",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-16",
+   "es": "el viento",
+   "en": "wind",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-17",
+   "es": "el cielo",
+   "en": "sky",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-18",
+   "es": "la temperatura",
+   "en": "temperature",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-19",
+   "es": "los grados",
+   "en": "degrees",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-20",
+   "es": "fresco",
+   "en": "cool",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-21",
+   "es": "la nieve",
+   "en": "snow",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-22",
+   "es": "el hielo",
+   "en": "ice",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-23",
+   "es": "el aire acondicionado",
+   "en": "air conditioning",
+   "note": "People often just say el aire.",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-24",
+   "es": "el pronóstico",
+   "en": "forecast",
+   "region": "general"
+  },
+  {
+   "id": "tp-weather-25",
+   "es": "¡Qué calor!",
+   "en": "It's so hot!",
+   "region": "general"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "¿Cómo está el clima hoy?",
+   "en": "What's the weather like today?"
+  },
+  {
+   "es": "Hace mucho calor.",
+   "en": "It's very hot."
+  },
+  {
+   "es": "Hoy está nublado, pero no hace frío.",
+   "en": "It's cloudy today, but it isn't cold."
+  },
+  {
+   "es": "Está lloviendo mucho.",
+   "en": "It's raining a lot."
+  },
+  {
+   "es": "Mañana hay tormenta.",
+   "en": "There's a storm tomorrow."
+  },
+  {
+   "es": "¡Qué calor! Necesito el aire.",
+   "en": "It's so hot! I need the air conditioning."
+  },
+  {
+   "es": "En Inglaterra hace frío y hay mucha lluvia.",
+   "en": "In England it's cold and there's a lot of rain."
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Cómo está el clima?",
+   "en": "What's the weather like?"
+  },
+  {
+   "es": "¿Hace calor en tu ciudad?",
+   "en": "Is it hot in your town?"
+  },
+  {
+   "es": "¿Te gusta el calor?",
+   "en": "Do you like the heat?"
+  }
+ ]
+}

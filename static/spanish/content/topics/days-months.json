@@ -1,0 +1,226 @@
+{
+ "id": "days-months",
+ "title": "Days, months and seasons",
+ "intro": "Days, months and seasons, for making plans and talking about when. In Spanish none of them takes a capital letter.",
+ "words": [
+  {
+   "id": "tp-days-months-01",
+   "es": "lunes",
+   "en": "Monday",
+   "note": "On Monday: el lunes. On Mondays: los lunes.",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-02",
+   "es": "martes",
+   "en": "Tuesday",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-03",
+   "es": "miércoles",
+   "en": "Wednesday",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-04",
+   "es": "jueves",
+   "en": "Thursday",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-05",
+   "es": "viernes",
+   "en": "Friday",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-06",
+   "es": "sábado",
+   "en": "Saturday",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-07",
+   "es": "domingo",
+   "en": "Sunday",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-08",
+   "es": "enero",
+   "en": "January",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-09",
+   "es": "febrero",
+   "en": "February",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-10",
+   "es": "marzo",
+   "en": "March",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-11",
+   "es": "abril",
+   "en": "April",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-12",
+   "es": "mayo",
+   "en": "May",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-13",
+   "es": "junio",
+   "en": "June",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-14",
+   "es": "julio",
+   "en": "July",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-15",
+   "es": "agosto",
+   "en": "August",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-16",
+   "es": "septiembre",
+   "en": "September",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-17",
+   "es": "octubre",
+   "en": "October",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-18",
+   "es": "noviembre",
+   "en": "November",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-19",
+   "es": "diciembre",
+   "en": "December",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-20",
+   "es": "la semana",
+   "en": "week",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-21",
+   "es": "el fin de semana",
+   "en": "weekend",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-22",
+   "es": "el mes",
+   "en": "month",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-23",
+   "es": "el año",
+   "en": "year",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-24",
+   "es": "ayer",
+   "en": "yesterday",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-25",
+   "es": "la fecha",
+   "en": "date",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-26",
+   "es": "la primavera",
+   "en": "spring",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-27",
+   "es": "el verano",
+   "en": "summer",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-28",
+   "es": "el otoño",
+   "en": "autumn",
+   "region": "general"
+  },
+  {
+   "id": "tp-days-months-29",
+   "es": "el invierno",
+   "en": "winter",
+   "region": "general"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "¿Qué día es hoy?",
+   "en": "What day is it today?"
+  },
+  {
+   "es": "Hoy es viernes.",
+   "en": "Today is Friday."
+  },
+  {
+   "es": "Mañana es sábado.",
+   "en": "Tomorrow is Saturday."
+  },
+  {
+   "es": "Mi cumpleaños es en mayo.",
+   "en": "My birthday is in May."
+  },
+  {
+   "es": "Los domingos estoy con mi familia.",
+   "en": "On Sundays I'm with my family."
+  },
+  {
+   "es": "El lunes estoy en el trabajo.",
+   "en": "On Monday I'm at work."
+  },
+  {
+   "es": "En verano tengo mucho calor.",
+   "en": "In summer I'm very hot."
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Qué día es hoy?",
+   "en": "What day is it today?"
+  },
+  {
+   "es": "¿Cuándo es tu cumpleaños?",
+   "en": "When is your birthday?"
+  },
+  {
+   "es": "¿Cuál es tu mes favorito?",
+   "en": "What's your favourite month?"
+  }
+ ]
+}

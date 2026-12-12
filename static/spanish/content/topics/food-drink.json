@@ -1,0 +1,244 @@
+{
+ "id": "food-drink",
+ "title": "Food and drink",
+ "intro": "The everyday food words, in their Mexican form. Several differ from the Spanish of Spain: here it's *jugo*, *papa* and *frijoles*. And a *limón* in Mexico is the small green lime.",
+ "words": [
+  {
+   "id": "tp-food-drink-01",
+   "es": "el pollo",
+   "en": "chicken",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-02",
+   "es": "la carne",
+   "en": "meat",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-03",
+   "es": "el pescado",
+   "en": "fish (to eat)",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-04",
+   "es": "el camarón",
+   "en": "prawn, shrimp",
+   "note": "In Spain: la gamba.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-food-drink-05",
+   "es": "el huevo",
+   "en": "egg",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-06",
+   "es": "el queso",
+   "en": "cheese",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-07",
+   "es": "el arroz",
+   "en": "rice",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-08",
+   "es": "los frijoles",
+   "en": "beans",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-food-drink-09",
+   "es": "la tortilla",
+   "en": "tortilla",
+   "note": "In Mexico a flat corn or flour bread. In Spain the same word means an omelette.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-food-drink-10",
+   "es": "el pan",
+   "en": "bread",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-11",
+   "es": "la sopa",
+   "en": "soup",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-12",
+   "es": "la ensalada",
+   "en": "salad",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-13",
+   "es": "la papa",
+   "en": "potato",
+   "note": "In Spain: la patata.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-food-drink-14",
+   "es": "el tomate",
+   "en": "tomato",
+   "note": "In central Mexico you will also hear el jitomate.",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-15",
+   "es": "la cebolla",
+   "en": "onion",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-16",
+   "es": "el chile",
+   "en": "chilli pepper",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-food-drink-17",
+   "es": "el aguacate",
+   "en": "avocado",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-18",
+   "es": "el limón",
+   "en": "lime",
+   "note": "In Mexico this is the small green lime.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-food-drink-19",
+   "es": "la fruta",
+   "en": "fruit",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-20",
+   "es": "la manzana",
+   "en": "apple",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-21",
+   "es": "la naranja",
+   "en": "orange",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-22",
+   "es": "el plátano",
+   "en": "banana",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-23",
+   "es": "el agua",
+   "en": "water",
+   "note": "A feminine word that takes el: el agua fría.",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-24",
+   "es": "el café",
+   "en": "coffee",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-25",
+   "es": "la leche",
+   "en": "milk",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-26",
+   "es": "el jugo",
+   "en": "juice",
+   "note": "In Spain: el zumo.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-food-drink-27",
+   "es": "el refresco",
+   "en": "fizzy drink",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-food-drink-28",
+   "es": "la cerveza",
+   "en": "beer",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-29",
+   "es": "el azúcar",
+   "en": "sugar",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-30",
+   "es": "la sal",
+   "en": "salt",
+   "region": "general"
+  },
+  {
+   "id": "tp-food-drink-31",
+   "es": "picante",
+   "en": "spicy, hot",
+   "region": "general"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "La salsa es muy picante.",
+   "en": "The salsa is very spicy."
+  },
+  {
+   "es": "No hay leche.",
+   "en": "There's no milk."
+  },
+  {
+   "es": "Necesito pan, huevos y queso.",
+   "en": "I need bread, eggs and cheese."
+  },
+  {
+   "es": "El café está caliente.",
+   "en": "The coffee is hot."
+  },
+  {
+   "es": "Los tacos de pollo son baratos.",
+   "en": "Chicken tacos are cheap."
+  },
+  {
+   "es": "¿Hay jugo de naranja?",
+   "en": "Is there any orange juice?"
+  },
+  {
+   "es": "El aguacate está muy rico.",
+   "en": "The avocado is really good."
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Cuál es tu comida favorita?",
+   "en": "What's your favourite food?"
+  },
+  {
+   "es": "¿Es picante?",
+   "en": "Is it spicy?"
+  },
+  {
+   "es": "¿Hay café?",
+   "en": "Is there any coffee?"
+  }
+ ]
+}

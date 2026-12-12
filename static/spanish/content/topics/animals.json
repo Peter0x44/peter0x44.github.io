@@ -1,0 +1,227 @@
+{
+ "id": "animals",
+ "title": "Animals",
+ "intro": "Pets, farm animals, and the wildlife you'll actually meet in South Texas, from *zancudos* at dusk to the green *pericos* that fly over in noisy flocks. You already know *el perro* and *el gato*.",
+ "words": [
+  {
+   "id": "tp-animals-01",
+   "es": "la mascota",
+   "en": "pet",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-02",
+   "es": "el pájaro",
+   "en": "bird",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-03",
+   "es": "el perico",
+   "en": "parrot",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-animals-04",
+   "es": "el pez",
+   "en": "fish (alive)",
+   "note": "On a plate it is el pescado.",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-05",
+   "es": "el caballo",
+   "en": "horse",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-06",
+   "es": "la vaca",
+   "en": "cow",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-07",
+   "es": "el toro",
+   "en": "bull",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-08",
+   "es": "el puerco",
+   "en": "pig",
+   "note": "Also el cerdo and el marrano.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-animals-09",
+   "es": "la gallina",
+   "en": "hen",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-10",
+   "es": "el gallo",
+   "en": "rooster",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-11",
+   "es": "el pato",
+   "en": "duck",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-12",
+   "es": "el burro",
+   "en": "donkey",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-13",
+   "es": "la cabra",
+   "en": "goat",
+   "note": "In northern Mexico also la chiva.",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-14",
+   "es": "el borrego",
+   "en": "sheep",
+   "note": "In Spain: la oveja.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-animals-15",
+   "es": "el conejo",
+   "en": "rabbit",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-16",
+   "es": "el ratón",
+   "en": "mouse",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-17",
+   "es": "la víbora",
+   "en": "snake",
+   "note": "Also la serpiente and la culebra.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-animals-18",
+   "es": "la araña",
+   "en": "spider",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-19",
+   "es": "la hormiga",
+   "en": "ant",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-20",
+   "es": "el zancudo",
+   "en": "mosquito",
+   "note": "Also el mosquito and el mosco.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-animals-21",
+   "es": "la mosca",
+   "en": "fly",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-22",
+   "es": "la abeja",
+   "en": "bee",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-23",
+   "es": "la mariposa",
+   "en": "butterfly",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-24",
+   "es": "el venado",
+   "en": "deer",
+   "note": "In Spain: el ciervo.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-animals-25",
+   "es": "el coyote",
+   "en": "coyote",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-26",
+   "es": "el armadillo",
+   "en": "armadillo",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-27",
+   "es": "la tortuga",
+   "en": "turtle, tortoise",
+   "region": "general"
+  },
+  {
+   "id": "tp-animals-28",
+   "es": "el alacrán",
+   "en": "scorpion",
+   "note": "In Spain: el escorpión.",
+   "region": "mexico"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "¿Tienes mascotas?",
+   "en": "Do you have pets?"
+  },
+  {
+   "es": "Tengo un perro y dos gatos.",
+   "en": "I have a dog and two cats."
+  },
+  {
+   "es": "Hay muchos zancudos hoy.",
+   "en": "There are a lot of mosquitoes today."
+  },
+  {
+   "es": "Mi tío tiene caballos y vacas.",
+   "en": "My uncle has horses and cows."
+  },
+  {
+   "es": "¡Cuidado! Hay una víbora.",
+   "en": "Careful! There's a snake."
+  },
+  {
+   "es": "Los pericos son verdes.",
+   "en": "The parrots are green."
+  },
+  {
+   "es": "Me gustan los animales.",
+   "en": "I like animals."
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Tienes mascotas?",
+   "en": "Do you have pets?"
+  },
+  {
+   "es": "¿Cómo se llama tu perro?",
+   "en": "What's your dog's name?"
+  },
+  {
+   "es": "¿Te gustan los gatos?",
+   "en": "Do you like cats?"
+  }
+ ]
+}
