@@ -240,5 +240,67 @@
    "es": "¿Hay café?",
    "en": "Is there any coffee?"
   }
- ]
+ ],
+ "test": {
+  "passage": {
+   "es": "En mi casa el desayuno es sencillo: huevos con frijoles, tortillas y café con leche. A mediodía me gusta el pollo con arroz y ensalada. No me gusta mucho el pescado, pero los tacos de camarón son muy ricos. Siempre hay fruta en la mesa: manzanas, naranjas y plátanos. Los domingos hay carne asada con aguacate, cebolla y mucho limón.",
+   "en": "At my house breakfast is simple: eggs with beans, tortillas and coffee with milk. At midday I like chicken with rice and salad. I don't like fish much, but shrimp tacos are delicious. There is always fruit on the table: apples, oranges and bananas. On Sundays there's carne asada with avocado, onion and lots of lime."
+  },
+  "roleplay": {
+   "setting": "You are eating at a friend's house. Your friend's mother speaks first. Be polite: use *usted* with her.",
+   "turns": [
+    {
+     "hear": "¿Tienes hambre? Hay pollo, arroz y frijoles.",
+     "cue": "Say yes, you're very hungry, and you like chicken a lot.",
+     "model": "Sí, tengo mucha hambre. Me gusta mucho el pollo."
+    },
+    {
+     "hear": "¿Quieres salsa? Es picante.",
+     "cue": "Say yes, a little, please.",
+     "model": "Sí, un poco, por favor."
+    },
+    {
+     "hear": "¿Qué quieres tomar? Hay agua, jugo y refresco.",
+     "cue": "Ask if there is orange juice.",
+     "model": "¿Hay jugo de naranja?"
+    },
+    {
+     "hear": "Sí, claro. Aquí tienes.",
+     "cue": "Thank her and say the food is delicious.",
+     "model": "Gracias. La comida está muy rica."
+    },
+    {
+     "hear": "¿Quieres más arroz?",
+     "cue": "Say no thank you, you're fine. Then ask if she likes cooking (*¿Le gusta…?*).",
+     "model": "No, gracias, estoy bien. ¿Le gusta cocinar?"
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Cuál es tu comida favorita?",
+    "en": "What's your favourite food?",
+    "model": "Mi comida favorita es la carne asada con frijoles.",
+    "modelEn": "My favourite food is carne asada with beans."
+   },
+   {
+    "es": "¿Qué te gusta para el desayuno?",
+    "en": "What do you like for breakfast?",
+    "model": "Para el desayuno me gustan los huevos con pan y un café.",
+    "modelEn": "For breakfast I like eggs with bread and a coffee."
+   },
+   {
+    "es": "¿Qué comida no te gusta?",
+    "en": "What food don't you like?",
+    "model": "No me gusta el pescado.",
+    "modelEn": "I don't like fish."
+   },
+   {
+    "es": "¿Qué te gusta tomar?",
+    "en": "What do you like to drink?",
+    "model": "Me gusta el café en la mañana y el agua con la comida.",
+    "modelEn": "I like coffee in the morning and water with my food."
+   }
+  ]
+ }
 }

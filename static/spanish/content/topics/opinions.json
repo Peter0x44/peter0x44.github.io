@@ -1,0 +1,339 @@
+{
+ "id": "opinions",
+ "title": "Saying what you think",
+ "intro": "Conversation is mostly reacting. This pack has the phrases for giving an opinion, agreeing and disagreeing, and the describing words that go with them. *Me encanta* works exactly like *me gusta*.",
+ "explain": [
+  {
+   "title": "Me too, me neither",
+   "body": "After someone says what they like, agree with *A mí también*: “me too”.\n\nAfter someone says what they **don't** like, agree with *A mí tampoco*: “me neither”.\n\n*Me encanta* is a stronger *me gusta*, and works the same way: *Me encanta bailar. Me encantan los tacos.*\n\nFor “not at all”, add *nada*: *No me gusta nada.*",
+   "examples": [
+    {
+     "es": "—Me gusta el café. —A mí también.",
+     "en": "“I like coffee.” “Me too.”"
+    },
+    {
+     "es": "—No me gusta el frío. —A mí tampoco.",
+     "en": "“I don't like the cold.” “Me neither.”"
+    },
+    {
+     "es": "Me encanta la playa.",
+     "en": "I love the beach."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "id": "tp-opinions-01",
+   "es": "Creo que…",
+   "en": "I think (that)…",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-02",
+   "es": "En mi opinión…",
+   "en": "In my opinion…",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-03",
+   "es": "Me encanta…",
+   "en": "I love…",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-04",
+   "es": "Me gusta más…",
+   "en": "I like … better",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-05",
+   "es": "Prefiero…",
+   "en": "I prefer…",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-06",
+   "es": "No me gusta nada.",
+   "en": "I don't like it at all.",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-07",
+   "es": "Me da igual.",
+   "en": "I don't mind, it's all the same to me.",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-08",
+   "es": "Depende.",
+   "en": "It depends.",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-09",
+   "es": "Estoy de acuerdo.",
+   "en": "I agree.",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-10",
+   "es": "No estoy de acuerdo.",
+   "en": "I disagree.",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-11",
+   "es": "Tienes razón.",
+   "en": "You're right.",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-12",
+   "es": "¿Qué opinas?",
+   "en": "What do you think?",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-13",
+   "es": "¿Qué te parece?",
+   "en": "What do you think of it? How does it seem to you?",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-14",
+   "es": "Me parece bien.",
+   "en": "It seems fine to me.",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-15",
+   "es": "Vale la pena.",
+   "en": "It's worth it.",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-16",
+   "es": "A mí también.",
+   "en": "Me too.",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-17",
+   "es": "A mí tampoco.",
+   "en": "Me neither.",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-18",
+   "es": "interesante",
+   "en": "interesting",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-19",
+   "es": "aburrido",
+   "en": "boring",
+   "note": "Es aburrido: it's boring. Estoy aburrido: I'm bored.",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-20",
+   "es": "divertido",
+   "en": "fun",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-21",
+   "es": "Está padre.",
+   "en": "It's cool, it's great.",
+   "note": "Mexican. You already know ¡Qué padre!",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-opinions-22",
+   "es": "increíble",
+   "en": "incredible, amazing",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-23",
+   "es": "pésimo",
+   "en": "terrible, awful",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-24",
+   "es": "raro",
+   "en": "strange, odd",
+   "note": "It does not mean rare.",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-25",
+   "es": "mejor",
+   "en": "better",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-26",
+   "es": "peor",
+   "en": "worse",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-27",
+   "es": "demasiado",
+   "en": "too, too much",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-28",
+   "es": "bastante",
+   "en": "quite, fairly",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-29",
+   "es": "La verdad…",
+   "en": "To be honest…",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-30",
+   "es": "por ejemplo",
+   "en": "for example",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-31",
+   "es": "sobre todo",
+   "en": "above all, especially",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-32",
+   "es": "¡Qué lástima!",
+   "en": "What a pity!",
+   "region": "general"
+  },
+  {
+   "id": "tp-opinions-33",
+   "es": "¡No manches!",
+   "en": "No way! You're kidding!",
+   "note": "Informal and very Mexican. Fine with friends, not with your boss.",
+   "region": "mexico"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Me encanta la comida mexicana.",
+   "en": "I love Mexican food."
+  },
+  {
+   "es": "Creo que la película es muy aburrida.",
+   "en": "I think the film is very boring."
+  },
+  {
+   "es": "Prefiero el café sin azúcar.",
+   "en": "I prefer coffee without sugar."
+  },
+  {
+   "es": "La playa está padre, pero está demasiado lejos.",
+   "en": "The beach is great, but it's too far."
+  },
+  {
+   "es": "Estoy de acuerdo: vale la pena.",
+   "en": "I agree: it's worth it."
+  },
+  {
+   "es": "¿Qué te parece el restaurante nuevo?",
+   "en": "What do you think of the new restaurant?"
+  },
+  {
+   "es": "La verdad, me da igual.",
+   "en": "To be honest, I don't mind."
+  },
+  {
+   "es": "A mí tampoco me gusta el frío.",
+   "en": "I don't like the cold either."
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Qué opinas?",
+   "en": "What do you think?"
+  },
+  {
+   "es": "¿Qué te parece?",
+   "en": "What do you think of it?"
+  },
+  {
+   "es": "¿Cuál te gusta más?",
+   "en": "Which one do you like better?"
+  }
+ ],
+ "test": {
+  "passage": {
+   "es": "Me encanta vivir en el Valle, pero no todo es perfecto. La comida es increíble y la gente es muy amable. En mi opinión, los tacos de aquí son los mejores de Texas. La verdad, el verano es demasiado largo y no me gusta nada el calor. Mi amigo dice que el invierno de Inglaterra es peor, y creo que tiene razón. Sobre todo, aquí la vida es tranquila.",
+   "en": "I love living in the Valley, but not everything is perfect. The food is amazing and the people are very kind. In my opinion, the tacos here are the best in Texas. To be honest, the summer is too long and I don't like the heat at all. My friend says the English winter is worse, and I think he's right. Above all, life here is calm."
+  },
+  "roleplay": {
+   "setting": "You and a friend are deciding what to do on Saturday. Your friend speaks first.",
+   "turns": [
+    {
+     "hear": "¿Qué te parece ir al cine el sábado?",
+     "cue": "Say it seems fine to you, and ask which film.",
+     "model": "Me parece bien. ¿Qué película?"
+    },
+    {
+     "hear": "Una de terror. Dicen que es muy buena.",
+     "cue": "Say that, to be honest, you don't like horror films at all.",
+     "model": "La verdad, no me gustan nada las películas de terror."
+    },
+    {
+     "hear": "A mí me encantan. ¿Qué prefieres?",
+     "cue": "Say you prefer something fun.",
+     "model": "Prefiero algo divertido."
+    },
+    {
+     "hear": "Bueno. ¿Y la playa? Está lejos, pero vale la pena.",
+     "cue": "Say you agree, and that the beach is great.",
+     "model": "Estoy de acuerdo. La playa está padre."
+    },
+    {
+     "hear": "¿En tu carro o en el mío?",
+     "cue": "Say you don't mind.",
+     "model": "Me da igual."
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Qué te parece el Valle?",
+    "en": "What do you think of the Valley?",
+    "model": "Me gusta mucho. La gente es amable y la comida es increíble.",
+    "modelEn": "I like it a lot. The people are kind and the food is amazing."
+   },
+   {
+    "es": "¿Qué prefieres: la playa o la ciudad?",
+    "en": "Which do you prefer: the beach or the city?",
+    "model": "Prefiero la playa, sobre todo en invierno.",
+    "modelEn": "I prefer the beach, especially in winter."
+   },
+   {
+    "es": "¿Qué opinas de la comida picante?",
+    "en": "What do you think of spicy food?",
+    "model": "Me encanta, pero no demasiado picante.",
+    "modelEn": "I love it, but not too spicy."
+   },
+   {
+    "es": "¿Qué no te gusta nada?",
+    "en": "What don't you like at all?",
+    "model": "No me gusta nada el tráfico.",
+    "modelEn": "I don't like traffic at all."
+   }
+  ]
+ }
+}

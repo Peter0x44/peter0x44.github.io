@@ -9,8 +9,16 @@
    "title": "Eating and going out"
   },
   {
+   "id": "people",
+   "title": "People and talk"
+  },
+  {
    "id": "you",
    "title": "You and your free time"
+  },
+  {
+   "id": "life",
+   "title": "Home, work and travel"
   },
   {
    "id": "world",
@@ -87,6 +95,48 @@
    "title": "Weather",
    "theme": "world",
    "blurb": "The easiest small talk there is."
+  },
+  {
+   "id": "family",
+   "title": "Family and describing people",
+   "theme": "people",
+   "blurb": "In-laws, godparents, and what people look like."
+  },
+  {
+   "id": "house-home",
+   "title": "House and home",
+   "theme": "life",
+   "blurb": "Rooms, appliances, and telling the landlord what's broken."
+  },
+  {
+   "id": "travel",
+   "title": "Travel and getting around",
+   "theme": "life",
+   "blurb": "Tickets, the highway, and crossing the bridge."
+  },
+  {
+   "id": "work-jobs",
+   "title": "Work and jobs",
+   "theme": "life",
+   "blurb": "Say what you do, and ask other people."
+  },
+  {
+   "id": "opinions",
+   "title": "Saying what you think",
+   "theme": "people",
+   "blurb": "React, agree, disagree, and say what you prefer."
+  },
+  {
+   "id": "technology",
+   "title": "Phones and technology",
+   "theme": "life",
+   "blurb": "Numbers, messages, wifi and dead batteries."
+  },
+  {
+   "id": "celebrations",
+   "title": "Celebrations and holidays",
+   "theme": "people",
+   "blurb": "Birthdays, weddings, and the Mexican calendar."
   }
  ]
 }

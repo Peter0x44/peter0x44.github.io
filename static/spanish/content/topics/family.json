@@ -1,0 +1,345 @@
+{
+ "id": "family",
+ "title": "Family and describing people",
+ "intro": "Week 2 gave you the close family. This pack adds the rest: in-laws, nephews and nieces, godparents (who matter a lot here), and the words for saying what someone looks like and what they are like.",
+ "explain": [
+  {
+   "title": "Describing someone",
+   "body": "Use *ser* for what a person is like: *Es alto. Es muy amable.*\n\nUse *tener* for features: *Tiene barba. Tiene el pelo corto.*\n\nThe describing word matches the person: *Mi hermano es chistoso. Mi hermana es chistosa.* Words ending in -e or a consonant, like *amable* or *mayor*, don't change.\n\nTo say who someone takes after: *Se parece a su mamá.*",
+   "examples": [
+    {
+     "es": "Mi tío es alto y tiene bigote.",
+     "en": "My uncle is tall and has a moustache."
+    },
+    {
+     "es": "Mi suegra es muy platicadora.",
+     "en": "My mother-in-law is very talkative."
+    },
+    {
+     "es": "Me parezco a mi papá.",
+     "en": "I look like my dad."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "id": "tp-family-01",
+   "es": "los parientes",
+   "en": "relatives",
+   "note": "Careful: parents are los papás, not los parientes.",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-02",
+   "es": "el novio / la novia",
+   "en": "boyfriend / girlfriend",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-03",
+   "es": "el suegro / la suegra",
+   "en": "father-in-law / mother-in-law",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-04",
+   "es": "el cuñado / la cuñada",
+   "en": "brother-in-law / sister-in-law",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-05",
+   "es": "el sobrino / la sobrina",
+   "en": "nephew / niece",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-06",
+   "es": "el nieto / la nieta",
+   "en": "grandson / granddaughter",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-07",
+   "es": "el bebé",
+   "en": "baby",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-08",
+   "es": "el padrino / la madrina",
+   "en": "godfather / godmother",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-09",
+   "es": "el compadre",
+   "en": "your child's godfather; a close friend",
+   "note": "Parents and godparents call each other compadre and comadre. Men also say it to a close friend.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-family-10",
+   "es": "casado",
+   "en": "married",
+   "note": "A woman is casada. Estoy casado: I'm married.",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-11",
+   "es": "soltero",
+   "en": "single",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-12",
+   "es": "mayor",
+   "en": "older",
+   "note": "Mi hermano mayor: my older brother.",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-13",
+   "es": "menor",
+   "en": "younger",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-14",
+   "es": "el pelo",
+   "en": "hair",
+   "note": "Also el cabello.",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-15",
+   "es": "los ojos cafés",
+   "en": "brown eyes",
+   "note": "In Mexico brown is café. In Spain: marrón.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-family-16",
+   "es": "largo",
+   "en": "long",
+   "note": "It does not mean large. That is grande.",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-17",
+   "es": "corto",
+   "en": "short (in length)",
+   "note": "A short person is bajo or chaparro.",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-18",
+   "es": "chino",
+   "en": "curly (hair)",
+   "note": "Pelo chino is curly hair in Mexico. Elsewhere: rizado.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-family-19",
+   "es": "lacio",
+   "en": "straight (hair)",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-20",
+   "es": "la barba",
+   "en": "beard",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-21",
+   "es": "el bigote",
+   "en": "moustache",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-22",
+   "es": "güero",
+   "en": "fair-haired, fair-skinned",
+   "note": "Very common, and a friendly way to address a light-skinned person at a shop or stall.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-family-23",
+   "es": "moreno",
+   "en": "dark-haired, dark-skinned",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-24",
+   "es": "delgado",
+   "en": "slim",
+   "note": "More informal: flaco.",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-25",
+   "es": "gordito",
+   "en": "chubby",
+   "note": "The -ito softens it. Often affectionate.",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-26",
+   "es": "chaparro",
+   "en": "short (person)",
+   "note": "Also bajo.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-family-27",
+   "es": "guapo",
+   "en": "good-looking",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-28",
+   "es": "amable",
+   "en": "kind",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-29",
+   "es": "chistoso",
+   "en": "funny",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-30",
+   "es": "serio",
+   "en": "serious",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-31",
+   "es": "tímido",
+   "en": "shy",
+   "region": "general"
+  },
+  {
+   "id": "tp-family-32",
+   "es": "platicador",
+   "en": "talkative",
+   "note": "From platicar, to chat.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-family-33",
+   "es": "Se parece a…",
+   "en": "He or she looks like…",
+   "region": "general"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Mi suegra es muy amable.",
+   "en": "My mother-in-law is very kind."
+  },
+  {
+   "es": "Mi hermano mayor está casado.",
+   "en": "My older brother is married."
+  },
+  {
+   "es": "Tengo dos sobrinos y una sobrina.",
+   "en": "I have two nephews and a niece."
+  },
+  {
+   "es": "Mi novia tiene el pelo largo y chino.",
+   "en": "My girlfriend has long curly hair."
+  },
+  {
+   "es": "Mi papá es alto y tiene barba.",
+   "en": "My dad is tall and has a beard."
+  },
+  {
+   "es": "El bebé se parece a su mamá.",
+   "en": "The baby looks like his mum."
+  },
+  {
+   "es": "Mi cuñado es muy chistoso y platicador.",
+   "en": "My brother-in-law is very funny and talkative."
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Tienes familia aquí?",
+   "en": "Do you have family here?"
+  },
+  {
+   "es": "¿Cómo es tu mamá?",
+   "en": "What is your mum like?"
+  },
+  {
+   "es": "¿Tienes hermanos mayores o menores?",
+   "en": "Do you have older or younger brothers and sisters?"
+  }
+ ],
+ "test": {
+  "passage": {
+   "es": "Mi familia es grande. Mi hermana mayor está casada y tiene dos hijos, mis sobrinos. Mi cuñado es alto, moreno y muy chistoso. Mi sobrina tiene el pelo largo y chino, y se parece mucho a su mamá. Mi hermano menor es soltero; es serio y un poco tímido. Mis suegros viven cerca y son muy amables. Los domingos todos los parientes estamos en casa de mi abuela.",
+   "en": "My family is big. My older sister is married and has two children, my nephew and niece. My brother-in-law is tall, dark and very funny. My niece has long curly hair and looks a lot like her mum. My younger brother is single; he's serious and a bit shy. My in-laws live nearby and are very kind. On Sundays all the relatives are at my grandmother's house."
+  },
+  "roleplay": {
+   "setting": "A neighbour is looking at a family photo on your phone. She speaks first.",
+   "turns": [
+    {
+     "hear": "¡Qué bonita foto! ¿Quién es él?",
+     "cue": "Say he is your older brother.",
+     "model": "Es mi hermano mayor."
+    },
+    {
+     "hear": "Se parece a ti. ¿Está casado?",
+     "cue": "Say yes, he's married, and his wife is called Ana.",
+     "model": "Sí, está casado. Su esposa se llama Ana."
+    },
+    {
+     "hear": "¿Y tienen hijos?",
+     "cue": "Say yes, they have a baby: your nephew.",
+     "model": "Sí, tienen un bebé: mi sobrino."
+    },
+    {
+     "hear": "¡Qué lindo! ¿Y cómo es tu hermano?",
+     "cue": "Say he is tall and very funny.",
+     "model": "Es alto y muy chistoso."
+    },
+    {
+     "hear": "Como tú.",
+     "cue": "Thank her, and ask if she has family here.",
+     "model": "Gracias. ¿Tienes familia aquí?"
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Cómo es tu familia?",
+    "en": "What is your family like?",
+    "model": "Mi familia es pequeña: mis papás, mi hermano y yo.",
+    "modelEn": "My family is small: my parents, my brother and me."
+   },
+   {
+    "es": "¿Tienes hermanos mayores o menores?",
+    "en": "Do you have older or younger brothers and sisters?",
+    "model": "Tengo un hermano menor. No tengo hermanas.",
+    "modelEn": "I have a younger brother. I have no sisters."
+   },
+   {
+    "es": "¿Cómo es tu mejor amigo?",
+    "en": "What is your best friend like?",
+    "model": "Mi mejor amigo es alto, delgado y muy platicador.",
+    "modelEn": "My best friend is tall, slim and very talkative."
+   },
+   {
+    "es": "¿A quién te pareces?",
+    "en": "Who do you look like?",
+    "model": "Me parezco a mi papá.",
+    "modelEn": "I look like my dad."
+   }
+  ]
+ }
+}

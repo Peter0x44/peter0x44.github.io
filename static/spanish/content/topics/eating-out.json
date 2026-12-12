@@ -222,5 +222,67 @@
    "es": "¿Aceptan tarjeta?",
    "en": "Do you take cards?"
   }
- ]
+ ],
+ "test": {
+  "passage": {
+   "es": "Los viernes mi familia y yo vamos a una taquería del centro. No es elegante, pero la comida está muy rica y no es cara. Yo siempre pido tres tacos de bistec con todo y un vaso de agua de horchata. Mi esposa pide una quesadilla sin cebolla. La salsa roja pica mucho. Al final pagamos la cuenta y dejamos propina.",
+   "en": "On Fridays my family and I go to a taquería downtown. It isn't fancy, but the food is delicious and it isn't expensive. I always order three steak tacos with everything and a glass of horchata. My wife orders a quesadilla without onion. The red salsa is very spicy. At the end we pay the bill and leave a tip."
+  },
+  "roleplay": {
+   "setting": "You are at a taquería. The waiter speaks first.",
+   "turns": [
+    {
+     "hear": "Buenas tardes. ¿Cuántos son?",
+     "cue": "Greet him and ask for a table for two.",
+     "model": "Buenas tardes. Una mesa para dos, por favor."
+    },
+    {
+     "hear": "Claro, por aquí. ¿Qué les doy?",
+     "cue": "Order three chicken tacos with everything.",
+     "model": "¿Me da tres tacos de pollo con todo, por favor?"
+    },
+    {
+     "hear": "¿Y para tomar?",
+     "cue": "Order a glass of water, and ask if the green salsa is very spicy.",
+     "model": "Para tomar, un vaso de agua. ¿Pica mucho la salsa verde?"
+    },
+    {
+     "hear": "Sí, pica bastante. ¿Algo más?",
+     "cue": "Say that's all, thank you.",
+     "model": "Es todo, gracias."
+    },
+    {
+     "hear": "¿Todo bien?",
+     "cue": "Say yes, it's delicious. Ask for the bill, and ask if they take cards.",
+     "model": "Sí, está muy rico. ¿Me trae la cuenta, por favor? ¿Aceptan tarjeta?"
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Cuál es tu restaurante favorito?",
+    "en": "What's your favourite restaurant?",
+    "model": "Mi restaurante favorito es una taquería del centro.",
+    "modelEn": "My favourite restaurant is a taquería downtown."
+   },
+   {
+    "es": "¿Qué te gusta comer en un restaurante?",
+    "en": "What do you like to eat at a restaurant?",
+    "model": "Me gustan los tacos de bistec con todo.",
+    "modelEn": "I like steak tacos with everything."
+   },
+   {
+    "es": "¿Te gusta la comida picante?",
+    "en": "Do you like spicy food?",
+    "model": "Sí, me gusta, pero no muy picante.",
+    "modelEn": "Yes, I like it, but not very spicy."
+   },
+   {
+    "es": "¿Prefieres comer en casa o en un restaurante?",
+    "en": "Do you prefer eating at home or at a restaurant?",
+    "model": "Prefiero comer en casa, pero los viernes me gusta ir a un restaurante.",
+    "modelEn": "I prefer eating at home, but on Fridays I like going to a restaurant."
+   }
+  ]
+ }
 }

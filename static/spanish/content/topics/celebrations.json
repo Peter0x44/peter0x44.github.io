@@ -1,0 +1,319 @@
+{
+ "id": "celebrations",
+ "title": "Celebrations and holidays",
+ "intro": "You will be invited to things: birthdays with a piñata, a *quinceañera*, a *posada* in December. This pack has what to say when you get there, and the dates that matter in the Valley.",
+ "words": [
+  {
+   "id": "tp-fiestas-01",
+   "es": "¡Feliz cumpleaños!",
+   "en": "Happy birthday!",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-02",
+   "es": "¡Felicidades!",
+   "en": "Congratulations!",
+   "note": "Also said for a birthday.",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-03",
+   "es": "el regalo",
+   "en": "present, gift",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-04",
+   "es": "el pastel",
+   "en": "cake",
+   "note": "In Spain: la tarta.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-fiestas-05",
+   "es": "la vela",
+   "en": "candle",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-06",
+   "es": "la piñata",
+   "en": "piñata",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-07",
+   "es": "los dulces",
+   "en": "candy, sweets",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-08",
+   "es": "el globo",
+   "en": "balloon",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-09",
+   "es": "las mañanitas",
+   "en": "the Mexican birthday song",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-fiestas-10",
+   "es": "el invitado",
+   "en": "guest",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-11",
+   "es": "invitar",
+   "en": "to invite",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-12",
+   "es": "Estás invitado.",
+   "en": "You're invited.",
+   "note": "To a woman: Estás invitada.",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-13",
+   "es": "festejar",
+   "en": "to celebrate",
+   "note": "Also celebrar.",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-14",
+   "es": "la boda",
+   "en": "wedding",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-15",
+   "es": "la quinceañera",
+   "en": "a girl's fifteenth-birthday celebration",
+   "note": "Also the girl herself. A big event, close to a wedding in scale.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-fiestas-16",
+   "es": "el bautizo",
+   "en": "christening",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-17",
+   "es": "la Navidad",
+   "en": "Christmas",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-18",
+   "es": "¡Feliz Navidad!",
+   "en": "Merry Christmas!",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-19",
+   "es": "la Nochebuena",
+   "en": "Christmas Eve",
+   "note": "The main family celebration, with a late dinner on the 24th.",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-20",
+   "es": "la posada",
+   "en": "a Christmas party in the days before Christmas",
+   "note": "Traditionally the nine nights from 16 to 24 December.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-fiestas-21",
+   "es": "los tamales",
+   "en": "tamales",
+   "note": "The Christmas food of the Valley.",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-22",
+   "es": "el Año Nuevo",
+   "en": "New Year",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-23",
+   "es": "los Reyes Magos",
+   "en": "the Three Kings",
+   "note": "6 January, when people share a rosca de reyes.",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-24",
+   "es": "el Día de la Virgen de Guadalupe",
+   "en": "the feast of Our Lady of Guadalupe",
+   "note": "12 December.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-fiestas-25",
+   "es": "el Día de Muertos",
+   "en": "the Day of the Dead",
+   "note": "1 and 2 November.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-fiestas-26",
+   "es": "la Semana Santa",
+   "en": "Holy Week, Easter week",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-27",
+   "es": "la Pascua",
+   "en": "Easter",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-28",
+   "es": "el Día de las Madres",
+   "en": "Mother's Day",
+   "note": "Always 10 May in Mexico.",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-29",
+   "es": "el Día de Acción de Gracias",
+   "en": "Thanksgiving",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-30",
+   "es": "el Día de la Independencia",
+   "en": "Independence Day",
+   "note": "Mexico's is 16 September.",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-31",
+   "es": "los fuegos artificiales",
+   "en": "fireworks",
+   "note": "Firecrackers are los cuetes.",
+   "region": "general"
+  },
+  {
+   "id": "tp-fiestas-32",
+   "es": "el desfile",
+   "en": "parade",
+   "region": "general"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Hay pastel, piñata y muchos dulces.",
+   "en": "There's cake, a piñata and lots of candy."
+  },
+  {
+   "es": "El sábado es la boda de mi prima.",
+   "en": "Saturday is my cousin's wedding."
+  },
+  {
+   "es": "En Nochebuena hay tamales en casa de mi abuela.",
+   "en": "On Christmas Eve there are tamales at my grandmother's house."
+  },
+  {
+   "es": "Necesito un regalo para mi mamá.",
+   "en": "I need a present for my mum."
+  },
+  {
+   "es": "Estás invitado a la fiesta.",
+   "en": "You're invited to the party."
+  },
+  {
+   "es": "¿Cómo festejas tu cumpleaños?",
+   "en": "How do you celebrate your birthday?"
+  },
+  {
+   "es": "¡Feliz Navidad y feliz Año Nuevo!",
+   "en": "Merry Christmas and happy New Year!"
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Cómo festejas tu cumpleaños?",
+   "en": "How do you celebrate your birthday?"
+  },
+  {
+   "es": "¿Qué hay de comer en Nochebuena?",
+   "en": "What is there to eat on Christmas Eve?"
+  },
+  {
+   "es": "¿Hay posada este año?",
+   "en": "Is there a posada this year?"
+  }
+ ],
+ "test": {
+  "passage": {
+   "es": "En el Valle hay fiestas todo el año. En diciembre hay posadas, y en Nochebuena toda la familia está en casa de la abuela con tamales y regalos. El seis de enero es el día de los Reyes Magos. En los cumpleaños hay pastel, piñata y dulces para los niños, y todos cantan las mañanitas. Este mes estoy invitado a una boda y a una quinceañera.",
+   "en": "In the Valley there are parties all year. In December there are posadas, and on Christmas Eve the whole family is at grandmother's house with tamales and presents. The sixth of January is Three Kings' Day. At birthdays there's cake, a piñata and candy for the children, and everyone sings las mañanitas. This month I'm invited to a wedding and a quinceañera."
+  },
+  "roleplay": {
+   "setting": "A coworker invites you to her daughter's birthday party. She speaks first.",
+   "turns": [
+    {
+     "hear": "El sábado es el cumpleaños de mi hija. ¡Estás invitado!",
+     "cue": "Thank her very much and ask what time the party is.",
+     "model": "Muchas gracias. ¿A qué hora es la fiesta?"
+    },
+    {
+     "hear": "A las cuatro, en mi casa. Hay piñata y pastel.",
+     "cue": "Say “Great!” and ask how old her daughter is.",
+     "model": "¡Qué bien! ¿Cuántos años tiene tu hija?"
+    },
+    {
+     "hear": "Cumple siete.",
+     "cue": "Ask what she likes, and say you need a present.",
+     "model": "¿Qué le gusta? Necesito un regalo."
+    },
+    {
+     "hear": "Ay, no es necesario. Pero le gustan los libros y los animales.",
+     "cue": "Say “Perfect” and ask if there are tamales too.",
+     "model": "Perfecto. ¿Hay tamales también?"
+    },
+    {
+     "hear": "¡Claro que sí! Nos vemos el sábado.",
+     "cue": "Say “See you on Saturday” and “Congratulations to your daughter.”",
+     "model": "Nos vemos el sábado. ¡Felicidades a tu hija!"
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Cómo festejas tu cumpleaños?",
+    "en": "How do you celebrate your birthday?",
+    "model": "Festejo con una cena con mis amigos y un pastel.",
+    "modelEn": "I celebrate with a dinner with my friends and a cake."
+   },
+   {
+    "es": "¿Cuál es tu fiesta favorita del año?",
+    "en": "What's your favourite celebration of the year?",
+    "model": "Mi fiesta favorita es la Navidad, porque estoy con mi familia.",
+    "modelEn": "My favourite is Christmas, because I'm with my family."
+   },
+   {
+    "es": "¿Qué hay en una fiesta de cumpleaños aquí?",
+    "en": "What is there at a birthday party here?",
+    "model": "Hay pastel, piñata, música y mucha comida.",
+    "modelEn": "There's cake, a piñata, music and lots of food."
+   },
+   {
+    "es": "¿Con quién estás en Navidad?",
+    "en": "Who are you with at Christmas?",
+    "model": "En Navidad estoy con mi familia, en Inglaterra o aquí.",
+    "modelEn": "At Christmas I'm with my family, in England or here."
+   }
+  ]
+ }
+}

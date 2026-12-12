@@ -223,5 +223,67 @@
    "es": "¿Te gustan los gatos?",
    "en": "Do you like cats?"
   }
- ]
+ ],
+ "test": {
+  "passage": {
+   "es": "Mi familia tiene muchos animales. En casa tenemos dos perros, un gato y un perico verde. Mi tío tiene un rancho con caballos, vacas, gallinas y un burro viejo. En el Valle también hay venados, coyotes y armadillos. En verano hay muchos zancudos, y no me gustan nada. Tampoco me gustan las víboras ni los alacranes. Mi animal favorito es el caballo.",
+   "en": "My family has lots of animals. At home we have two dogs, a cat and a green parrot. My uncle has a ranch with horses, cows, hens and an old donkey. In the Valley there are also deer, coyotes and armadillos. In summer there are lots of mosquitoes, and I don't like them at all. I don't like snakes or scorpions either. My favourite animal is the horse."
+  },
+  "roleplay": {
+   "setting": "You are visiting a friend's ranch. Your friend speaks first.",
+   "turns": [
+    {
+     "hear": "¿Te gustan los animales?",
+     "cue": "Say yes, you like animals a lot.",
+     "model": "Sí, me gustan mucho los animales."
+    },
+    {
+     "hear": "¿Tienes mascotas?",
+     "cue": "Say you have a dog and you don't have cats.",
+     "model": "Tengo un perro y no tengo gatos."
+    },
+    {
+     "hear": "Aquí tenemos vacas, gallinas y dos caballos.",
+     "cue": "Ask what the horses are called.",
+     "model": "¿Cómo se llaman los caballos?"
+    },
+    {
+     "hear": "Se llaman Rayo y Canela. ¡Cuidado! Hay hormigas.",
+     "cue": "Ask if there are snakes here too.",
+     "model": "¿Hay víboras aquí también?"
+    },
+    {
+     "hear": "A veces, pero no muchas.",
+     "cue": "Say you don't like snakes, but the horses are very beautiful.",
+     "model": "No me gustan las víboras, pero los caballos son muy bonitos."
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Tienes mascotas?",
+    "en": "Do you have pets?",
+    "model": "Sí, tengo un gato. Se llama Tigre.",
+    "modelEn": "Yes, I have a cat. He's called Tigre."
+   },
+   {
+    "es": "¿Cuál es tu animal favorito?",
+    "en": "What's your favourite animal?",
+    "model": "Mi animal favorito es el perro.",
+    "modelEn": "My favourite animal is the dog."
+   },
+   {
+    "es": "¿Qué animales no te gustan?",
+    "en": "Which animals don't you like?",
+    "model": "No me gustan las arañas ni los zancudos.",
+    "modelEn": "I don't like spiders or mosquitoes."
+   },
+   {
+    "es": "¿Qué animales hay en el Valle?",
+    "en": "What animals are there in the Valley?",
+    "model": "Hay muchos pájaros, venados y coyotes.",
+    "modelEn": "There are lots of birds, deer and coyotes."
+   }
+  ]
+ }
 }

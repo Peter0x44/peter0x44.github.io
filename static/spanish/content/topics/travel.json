@@ -1,0 +1,316 @@
+{
+ "id": "travel",
+ "title": "Travel and getting around",
+ "intro": "Buses, flights, driving and the bridge to Mexico. Note the Mexican words: a bus is *el camión* and a ticket is *el boleto*.",
+ "words": [
+  {
+   "id": "tp-travel-01",
+   "es": "el viaje",
+   "en": "trip, journey",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-02",
+   "es": "el boleto",
+   "en": "ticket",
+   "note": "In Spain: el billete.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-travel-03",
+   "es": "el camión",
+   "en": "bus",
+   "note": "In Mexico. Elsewhere el autobús, and camión means truck.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-travel-04",
+   "es": "la central de autobuses",
+   "en": "bus station",
+   "note": "People just say la central.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-travel-05",
+   "es": "la parada",
+   "en": "bus stop",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-06",
+   "es": "el asiento",
+   "en": "seat",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-07",
+   "es": "el avión",
+   "en": "plane",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-08",
+   "es": "el vuelo",
+   "en": "flight",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-09",
+   "es": "la carretera",
+   "en": "highway, main road",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-10",
+   "es": "la salida",
+   "en": "exit, departure",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-11",
+   "es": "el tráfico",
+   "en": "traffic",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-12",
+   "es": "la gasolina",
+   "en": "gas, petrol",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-13",
+   "es": "la llanta",
+   "en": "tire",
+   "note": "In Spain: el neumático.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-travel-14",
+   "es": "la licencia",
+   "en": "driver's license",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-15",
+   "es": "manejar",
+   "en": "to drive",
+   "note": "In Spain: conducir.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-travel-16",
+   "es": "el pasaporte",
+   "en": "passport",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-17",
+   "es": "la visa",
+   "en": "visa",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-18",
+   "es": "la maleta",
+   "en": "suitcase",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-19",
+   "es": "el equipaje",
+   "en": "luggage",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-20",
+   "es": "la aduana",
+   "en": "customs",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-21",
+   "es": "cruzar",
+   "en": "to cross",
+   "note": "Cruzar el puente: to cross the bridge into Mexico.",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-22",
+   "es": "la fila",
+   "en": "line, queue",
+   "note": "At the bridge people also say la línea, from English.",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-23",
+   "es": "llegar",
+   "en": "to arrive",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-24",
+   "es": "ida y vuelta",
+   "en": "round trip, return",
+   "note": "In Mexico also viaje redondo. One way is sencillo.",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-25",
+   "es": "¿A qué hora sale?",
+   "en": "What time does it leave?",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-26",
+   "es": "¿Cuánto tiempo se hace?",
+   "en": "How long does it take?",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-travel-27",
+   "es": "de vacaciones",
+   "en": "on vacation, on holiday",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-28",
+   "es": "el mapa",
+   "en": "map",
+   "note": "El mapa, even though it ends in -a.",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-29",
+   "es": "Estoy perdido.",
+   "en": "I'm lost.",
+   "note": "A woman says Estoy perdida.",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-30",
+   "es": "a pie",
+   "en": "on foot",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-31",
+   "es": "en carro",
+   "en": "by car",
+   "region": "general"
+  },
+  {
+   "id": "tp-travel-32",
+   "es": "¿Me das un raite?",
+   "en": "Can you give me a ride?",
+   "note": "Border and northern Mexican Spanish, from English “ride”. Standard: ¿Me llevas?",
+   "region": "mexico"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Necesito un boleto de ida y vuelta a Monterrey.",
+   "en": "I need a round-trip ticket to Monterrey."
+  },
+  {
+   "es": "¿A qué hora sale el camión?",
+   "en": "What time does the bus leave?"
+  },
+  {
+   "es": "Hay mucho tráfico en la carretera.",
+   "en": "There's a lot of traffic on the highway."
+  },
+  {
+   "es": "Hay mucha fila en el puente hoy.",
+   "en": "There's a long line at the bridge today."
+  },
+  {
+   "es": "Me gusta manejar, pero no en la ciudad.",
+   "en": "I like driving, but not in the city."
+  },
+  {
+   "es": "El vuelo llega a las ocho de la noche.",
+   "en": "The flight arrives at eight at night."
+  },
+  {
+   "es": "¿Tienes tu pasaporte?",
+   "en": "Do you have your passport?"
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Te gusta viajar?",
+   "en": "Do you like travelling?"
+  },
+  {
+   "es": "¿Cuánto tiempo se hace a Monterrey?",
+   "en": "How long does it take to Monterrey?"
+  },
+  {
+   "es": "¿Hay mucha fila en el puente?",
+   "en": "Is there a long line at the bridge?"
+  }
+ ],
+ "test": {
+  "passage": {
+   "es": "Este fin de semana mi amigo y yo vamos a Monterrey. Es un viaje de tres horas en carro, pero a mí no me gusta manejar en la carretera, así que vamos en camión. El boleto de ida y vuelta cuesta cincuenta dólares. El camión sale de la central a las siete de la mañana. Necesito mi pasaporte, una maleta pequeña y mucha paciencia para la fila en el puente.",
+   "en": "This weekend my friend and I are going to Monterrey. It's a three-hour trip by car, but I don't like driving on the highway, so we're going by bus. The round-trip ticket costs fifty dollars. The bus leaves the station at seven in the morning. I need my passport, a small suitcase and a lot of patience for the line at the bridge."
+  },
+  "roleplay": {
+   "setting": "You are at the ticket window in the bus station. The clerk speaks first.",
+   "turns": [
+    {
+     "hear": "Buenos días. ¿A dónde va?",
+     "cue": "Say you need a ticket to Monterrey.",
+     "model": "Necesito un boleto a Monterrey."
+    },
+    {
+     "hear": "¿Sencillo o de ida y vuelta?",
+     "cue": "Say round trip, please.",
+     "model": "De ida y vuelta, por favor."
+    },
+    {
+     "hear": "Muy bien. Son cincuenta dólares.",
+     "cue": "Ask what time the bus leaves.",
+     "model": "¿A qué hora sale el camión?"
+    },
+    {
+     "hear": "Sale a las siete y media.",
+     "cue": "Ask how long it takes.",
+     "model": "¿Cuánto tiempo se hace?"
+    },
+    {
+     "hear": "Tres horas, más o menos. ¿Tiene su pasaporte?",
+     "cue": "Say yes, here it is, and thank her very much.",
+     "model": "Sí, aquí está. Muchas gracias."
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Te gusta viajar?",
+    "en": "Do you like travelling?",
+    "model": "Sí, me gusta mucho viajar, pero no me gustan los aviones.",
+    "modelEn": "Yes, I like travelling a lot, but I don't like planes."
+   },
+   {
+    "es": "¿Tienes carro?",
+    "en": "Do you have a car?",
+    "model": "Sí, tengo un carro viejo, pero bueno.",
+    "modelEn": "Yes, I have an old car, but a good one."
+   },
+   {
+    "es": "¿Cómo vas al trabajo?",
+    "en": "How do you get to work?",
+    "model": "Voy en carro. Son veinte minutos.",
+    "modelEn": "I go by car. It's twenty minutes."
+   },
+   {
+    "es": "¿Cruzas a México a veces?",
+    "en": "Do you cross into Mexico sometimes?",
+    "model": "Sí, a veces cruzo a pie para comer.",
+    "modelEn": "Yes, sometimes I cross on foot to eat."
+   }
+  ]
+ }
+}

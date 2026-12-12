@@ -1,0 +1,318 @@
+{
+ "id": "house-home",
+ "title": "House and home",
+ "intro": "Week 3 gave you the main rooms. This pack fills the house: what is in each room, the Mexican words you'll hear here (*la recámara*, *la estufa*, *la regadera*), and how to say something isn't working.",
+ "words": [
+  {
+   "id": "tp-home-01",
+   "es": "el departamento",
+   "en": "apartment",
+   "note": "In Spain: el piso.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-home-02",
+   "es": "la renta",
+   "en": "rent",
+   "note": "Se renta: for rent.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-home-03",
+   "es": "la recámara",
+   "en": "bedroom",
+   "note": "Also el cuarto.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-home-04",
+   "es": "el comedor",
+   "en": "dining room",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-05",
+   "es": "la cochera",
+   "en": "garage, carport",
+   "note": "Also el garaje.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-home-06",
+   "es": "el jardín",
+   "en": "garden",
+   "note": "On the border you will also hear la yarda, from English.",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-07",
+   "es": "el techo",
+   "en": "roof, ceiling",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-08",
+   "es": "el piso",
+   "en": "floor",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-09",
+   "es": "la pared",
+   "en": "wall",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-10",
+   "es": "la escalera",
+   "en": "stairs",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-11",
+   "es": "la llave",
+   "en": "key",
+   "note": "Also the tap, or faucet.",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-12",
+   "es": "la luz",
+   "en": "light, electricity",
+   "note": "El recibo de la luz: the electricity bill.",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-13",
+   "es": "la cama",
+   "en": "bed",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-14",
+   "es": "el sofá",
+   "en": "sofa",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-15",
+   "es": "el refrigerador",
+   "en": "fridge",
+   "note": "People often say el refri.",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-16",
+   "es": "la estufa",
+   "en": "stove, cooker",
+   "note": "In Spain: la cocina.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-home-17",
+   "es": "el microondas",
+   "en": "microwave",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-18",
+   "es": "la lavadora",
+   "en": "washing machine",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-19",
+   "es": "la regadera",
+   "en": "shower",
+   "note": "In Spain: la ducha.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-home-20",
+   "es": "el espejo",
+   "en": "mirror",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-21",
+   "es": "la toalla",
+   "en": "towel",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-22",
+   "es": "el jabón",
+   "en": "soap",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-23",
+   "es": "la basura",
+   "en": "trash, rubbish",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-24",
+   "es": "el clóset",
+   "en": "closet, wardrobe",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-home-25",
+   "es": "el abanico",
+   "en": "fan",
+   "note": "The usual word here for an electric fan. Elsewhere: el ventilador.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-home-26",
+   "es": "la colonia",
+   "en": "neighbourhood",
+   "note": "In Mexico, a named part of town.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-home-27",
+   "es": "el dueño",
+   "en": "owner, landlord",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-28",
+   "es": "limpiar",
+   "en": "to clean",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-29",
+   "es": "lavar",
+   "en": "to wash",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-30",
+   "es": "arreglar",
+   "en": "to fix",
+   "region": "general"
+  },
+  {
+   "id": "tp-home-31",
+   "es": "Está descompuesto.",
+   "en": "It's broken, it isn't working.",
+   "note": "For machines. A broken plate is roto.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-home-32",
+   "es": "cómodo",
+   "en": "comfortable",
+   "region": "general"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Mi departamento tiene dos recámaras y un baño.",
+   "en": "My apartment has two bedrooms and one bathroom."
+  },
+  {
+   "es": "La renta es cara, pero la colonia es tranquila.",
+   "en": "The rent is expensive, but the neighbourhood is quiet."
+  },
+  {
+   "es": "No hay luz en la cocina.",
+   "en": "There's no light in the kitchen."
+  },
+  {
+   "es": "El refrigerador está descompuesto.",
+   "en": "The fridge is broken."
+  },
+  {
+   "es": "Necesito lavar la ropa y limpiar el baño.",
+   "en": "I need to wash the clothes and clean the bathroom."
+  },
+  {
+   "es": "Las llaves están en la mesa.",
+   "en": "The keys are on the table."
+  },
+  {
+   "es": "Me gusta mi casa porque es cómoda.",
+   "en": "I like my house because it's comfortable."
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Vives en casa o en departamento?",
+   "en": "Do you live in a house or an apartment?"
+  },
+  {
+   "es": "¿Cuántas recámaras tiene tu casa?",
+   "en": "How many bedrooms does your house have?"
+  },
+  {
+   "es": "¿Te gusta tu colonia?",
+   "en": "Do you like your neighbourhood?"
+  }
+ ],
+ "test": {
+  "passage": {
+   "es": "Vivo en un departamento pequeño en una colonia tranquila. Tiene dos recámaras, una sala con comedor, una cocina y un baño con regadera. En la cocina hay una estufa, un refrigerador nuevo y un microondas. No tengo lavadora, pero hay una lavandería cerca. La renta no es muy cara. El dueño es amable y arregla todo rápido. En verano necesito el abanico día y noche.",
+   "en": "I live in a small apartment in a quiet neighbourhood. It has two bedrooms, a living room with a dining area, a kitchen and a bathroom with a shower. In the kitchen there's a stove, a new fridge and a microwave. I don't have a washing machine, but there's a laundromat nearby. The rent isn't very expensive. The landlord is kind and fixes everything quickly. In summer I need the fan day and night."
+  },
+  "roleplay": {
+   "setting": "Something is broken in your apartment, and you phone the landlord. He answers the phone.",
+   "turns": [
+    {
+     "hear": "¿Bueno?",
+     "cue": "Say good morning and that you are from apartment four.",
+     "model": "Buenos días. Soy del departamento cuatro."
+    },
+    {
+     "hear": "Ah, sí. ¿Qué pasa?",
+     "cue": "Say there is a problem: the fridge is broken.",
+     "model": "Hay un problema: el refrigerador está descompuesto."
+    },
+    {
+     "hear": "¿Es nuevo el refrigerador?",
+     "cue": "Say no, it's very old.",
+     "model": "No, es muy viejo."
+    },
+    {
+     "hear": "Bueno, voy mañana.",
+     "cue": "Ask what time.",
+     "model": "¿A qué hora?"
+    },
+    {
+     "hear": "A las diez de la mañana. ¿Está bien?",
+     "cue": "Say yes, tomorrow you're at home, and thank him very much.",
+     "model": "Sí, mañana estoy en casa. Muchas gracias."
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Vives en casa o en departamento?",
+    "en": "Do you live in a house or an apartment?",
+    "model": "Vivo en un departamento con dos recámaras.",
+    "modelEn": "I live in an apartment with two bedrooms."
+   },
+   {
+    "es": "¿Cómo es tu casa?",
+    "en": "What is your house like?",
+    "model": "Es pequeña, pero cómoda. Tiene un patio bonito.",
+    "modelEn": "It's small but comfortable. It has a nice patio."
+   },
+   {
+    "es": "¿Qué hay en tu cocina?",
+    "en": "What is there in your kitchen?",
+    "model": "Hay una estufa, un refrigerador y una mesa con cuatro sillas.",
+    "modelEn": "There's a stove, a fridge and a table with four chairs."
+   },
+   {
+    "es": "¿Te gusta tu colonia?",
+    "en": "Do you like your neighbourhood?",
+    "model": "Sí, me gusta. Es tranquila y los vecinos son amables.",
+    "modelEn": "Yes, I like it. It's quiet and the neighbours are kind."
+   }
+  ]
+ }
+}

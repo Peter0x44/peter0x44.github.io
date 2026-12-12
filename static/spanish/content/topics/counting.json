@@ -278,5 +278,67 @@
    "es": "¿Cuánto cuesta?",
    "en": "How much does it cost?"
   }
- ]
+ ],
+ "test": {
+  "passage": {
+   "es": "Me llamo Ana y tengo treinta y dos años. En mi familia somos cinco: mis papás, mis dos hermanos y yo. Mi hermano Luis tiene veinte años y mi hermana Rosa tiene quince. Vivo en la calle Diez, número cuarenta y ocho. Mi número de teléfono es nueve, cinco, seis, tres, uno, cero, siete.",
+   "en": "My name is Ana and I'm thirty-two. There are five of us in my family: my parents, my two siblings and me. My brother Luis is twenty and my sister Rosa is fifteen. I live at number forty-eight, Tenth Street. My phone number is nine, five, six, three, one, zero, seven."
+  },
+  "roleplay": {
+   "setting": "You are at a fruit stall at the pulga. The seller speaks first.",
+   "turns": [
+    {
+     "hear": "Buenos días. ¿Qué le doy?",
+     "cue": "Greet her and ask how much the oranges cost.",
+     "model": "Buenos días. ¿Cuánto cuestan las naranjas?"
+    },
+    {
+     "hear": "Diez por dos dólares.",
+     "cue": "Ask for twenty.",
+     "model": "Me da veinte, por favor."
+    },
+    {
+     "hear": "Claro. ¿Algo más?",
+     "cue": "Say yes, six avocados as well, please.",
+     "model": "Sí, seis aguacates también, por favor."
+    },
+    {
+     "hear": "Son nueve dólares en total.",
+     "cue": "Check the price (“Nine dollars?”) and say you have a ten-dollar bill.",
+     "model": "¿Nueve dólares? Tengo un billete de diez."
+    },
+    {
+     "hear": "Muy bien. Aquí tiene un dólar de cambio.",
+     "cue": "Thank her very much and say goodbye.",
+     "model": "Muchas gracias. Hasta luego."
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Cuántos años tienes?",
+    "en": "How old are you?",
+    "model": "Tengo treinta años.",
+    "modelEn": "I'm thirty."
+   },
+   {
+    "es": "¿Cuántas personas hay en tu familia?",
+    "en": "How many people are there in your family?",
+    "model": "En mi familia hay cuatro personas.",
+    "modelEn": "There are four people in my family."
+   },
+   {
+    "es": "¿Cuántos hermanos tienes?",
+    "en": "How many brothers and sisters do you have?",
+    "model": "Tengo un hermano y no tengo hermanas.",
+    "modelEn": "I have one brother and no sisters."
+   },
+   {
+    "es": "¿Cuál es tu número de teléfono?",
+    "en": "What's your phone number?",
+    "model": "Es el nueve, cinco, seis, cinco, cinco, cinco, cero, uno, dos, tres.",
+    "modelEn": "It's nine, five, six, five, five, five, zero, one, two, three."
+   }
+  ]
+ }
 }

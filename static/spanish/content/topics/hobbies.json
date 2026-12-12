@@ -266,5 +266,67 @@
    "es": "¿Cuál es tu equipo favorito?",
    "en": "What's your favourite team?"
   }
- ]
+ ],
+ "test": {
+  "passage": {
+   "es": "En mi tiempo libre me gusta estar con mis amigos. Los sábados nos gusta ir a la playa o ver un partido de futbol americano. También me gusta cocinar y escuchar música, pero no me gusta bailar. Mi hermana es diferente: le gusta correr, nadar y jugar videojuegos. Los domingos por la noche me gusta ver una película y descansar.",
+   "en": "In my free time I like being with my friends. On Saturdays we like going to the beach or watching a football game. I also like cooking and listening to music, but I don't like dancing. My sister is different: she likes running, swimming and playing video games. On Sunday nights I like watching a film and resting."
+  },
+  "roleplay": {
+   "setting": "You are chatting with a new coworker at lunch. He speaks first.",
+   "turns": [
+    {
+     "hear": "¿Qué te gusta hacer en tu tiempo libre?",
+     "cue": "Say you like reading and listening to music.",
+     "model": "Me gusta leer y escuchar música."
+    },
+    {
+     "hear": "¿Te gustan los deportes?",
+     "cue": "Say yes, you like soccer, but you don't like running.",
+     "model": "Sí, me gusta el futbol, pero no me gusta correr."
+    },
+    {
+     "hear": "A mí me gusta el futbol americano.",
+     "cue": "Ask what his favourite team is.",
+     "model": "¿Cuál es tu equipo favorito?"
+    },
+    {
+     "hear": "Los Vaqueros de Dallas, claro. Oye, el sábado hay partido.",
+     "cue": "Say “Great!” and ask what time the game is.",
+     "model": "¡Qué bien! ¿A qué hora es el partido?"
+    },
+    {
+     "hear": "A las tres. ¿Quieres ver el partido en mi casa?",
+     "cue": "Say yes, thank you, and that you like watching games with friends.",
+     "model": "Sí, gracias. Me gusta ver los partidos con amigos."
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Qué te gusta hacer en tu tiempo libre?",
+    "en": "What do you like doing in your free time?",
+    "model": "En mi tiempo libre me gusta leer y caminar.",
+    "modelEn": "In my free time I like reading and walking."
+   },
+   {
+    "es": "¿Qué no te gusta hacer?",
+    "en": "What don't you like doing?",
+    "model": "No me gusta bailar ni cantar.",
+    "modelEn": "I don't like dancing or singing."
+   },
+   {
+    "es": "¿Cuál es tu deporte favorito?",
+    "en": "What's your favourite sport?",
+    "model": "Mi deporte favorito es el futbol.",
+    "modelEn": "My favourite sport is soccer."
+   },
+   {
+    "es": "¿Qué te gusta hacer los fines de semana?",
+    "en": "What do you like doing at weekends?",
+    "model": "Los fines de semana me gusta ir a la playa y salir con amigos.",
+    "modelEn": "At weekends I like going to the beach and going out with friends."
+   }
+  ]
+ }
 }

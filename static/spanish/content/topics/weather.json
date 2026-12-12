@@ -220,5 +220,67 @@
    "es": "¿Te gusta el calor?",
    "en": "Do you like the heat?"
   }
- ]
+ ],
+ "test": {
+  "passage": {
+   "es": "En el Valle hace calor casi todo el año. En verano la temperatura es de cien grados y está muy húmedo. Necesito el aire acondicionado día y noche. En otoño hay tormentas y, a veces, un huracán. En invierno hace sol y está fresco, pero cuando hay un norte hace frío y mucho viento. Aquí no hay nieve. En Inglaterra el cielo casi siempre está nublado.",
+   "en": "In the Valley it's hot nearly all year. In summer the temperature is a hundred degrees and it's very humid. I need the air conditioning day and night. In autumn there are storms and, sometimes, a hurricane. In winter it's sunny and cool, but when a norther comes it's cold and very windy. There's no snow here. In England the sky is nearly always cloudy."
+  },
+  "roleplay": {
+   "setting": "You are chatting with a neighbour outside. She speaks first.",
+   "turns": [
+    {
+     "hear": "¡Buenos días! ¡Qué calor!, ¿verdad?",
+     "cue": "Agree: say yes, it's very hot today.",
+     "model": "Sí, hace mucho calor hoy."
+    },
+    {
+     "hear": "¿Cómo está el clima en Inglaterra?",
+     "cue": "Say it's cold and there is a lot of rain.",
+     "model": "Hace frío y hay mucha lluvia."
+    },
+    {
+     "hear": "¿Hay nieve en invierno?",
+     "cue": "Say yes, a little, but not much.",
+     "model": "Sí, un poco, pero no mucha."
+    },
+    {
+     "hear": "Aquí no hay nieve, pero mañana hay un norte.",
+     "cue": "Ask if it's cold tomorrow.",
+     "model": "¿Hace frío mañana?"
+    },
+    {
+     "hear": "Sí, y mucho viento.",
+     "cue": "Say you like the cold, and say “See you later.”",
+     "model": "Me gusta el frío. ¡Hasta luego!"
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Cómo está el clima hoy?",
+    "en": "What's the weather like today?",
+    "model": "Hoy hace sol y está fresco.",
+    "modelEn": "Today it's sunny and cool."
+   },
+   {
+    "es": "¿Te gusta el calor?",
+    "en": "Do you like the heat?",
+    "model": "No mucho. Me gusta el clima fresco.",
+    "modelEn": "Not much. I like cool weather."
+   },
+   {
+    "es": "¿Cómo es el clima en tu país?",
+    "en": "What's the weather like in your country?",
+    "model": "En Inglaterra hace frío y está nublado casi siempre.",
+    "modelEn": "In England it's cold and nearly always cloudy."
+   },
+   {
+    "es": "¿Te gusta más el verano o el invierno?",
+    "en": "Do you like summer or winter better?",
+    "model": "Me gusta más el invierno, porque en verano hace mucho calor.",
+    "modelEn": "I like winter better, because in summer it's very hot."
+   }
+  ]
+ }
 }

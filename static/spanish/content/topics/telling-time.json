@@ -230,5 +230,67 @@
    "es": "¿A qué hora es la comida?",
    "en": "What time is lunch?"
   }
- ]
+ ],
+ "test": {
+  "passage": {
+   "es": "Mi día es muy largo. A las seis y media de la mañana tomo café. El trabajo es de ocho a cinco. A mediodía como con mis compañeros, casi siempre a las doce en punto. A las seis de la tarde estoy en casa. La cena es a las siete y cuarto, y a las once de la noche ya tengo sueño.",
+   "en": "My day is very long. At half past six in the morning I have coffee. Work is from eight to five. At midday I eat with my coworkers, nearly always at twelve on the dot. At six in the evening I'm at home. Dinner is at a quarter past seven, and by eleven at night I'm sleepy."
+  },
+  "roleplay": {
+   "setting": "You are arranging to watch a game with a friend. Your friend speaks first.",
+   "turns": [
+    {
+     "hear": "Oye, ¿qué hora es?",
+     "cue": "Say it's a quarter past four.",
+     "model": "Son las cuatro y cuarto."
+    },
+    {
+     "hear": "¿A qué hora es el partido?",
+     "cue": "Say it's at seven at night.",
+     "model": "Es a las siete de la noche."
+    },
+    {
+     "hear": "¿Y a qué hora nos vemos?",
+     "cue": "Say at half past six, at your house.",
+     "model": "A las seis y media, en mi casa."
+    },
+    {
+     "hear": "Está bien.",
+     "cue": "Ask whether that is very early for him.",
+     "model": "¿Es muy temprano para ti?"
+    },
+    {
+     "hear": "No, está perfecto. Salgo del trabajo a las cinco.",
+     "cue": "Say “OK. On time, please!” and “See you later.”",
+     "model": "Bueno. ¡A tiempo, por favor! Hasta luego."
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Qué hora es?",
+    "en": "What time is it?",
+    "model": "Son las ocho y diez de la noche.",
+    "modelEn": "It's ten past eight at night."
+   },
+   {
+    "es": "¿De qué hora a qué hora es tu trabajo?",
+    "en": "From what time to what time is your work?",
+    "model": "Mi trabajo es de nueve a cinco.",
+    "modelEn": "My work is from nine to five."
+   },
+   {
+    "es": "¿A qué hora es la cena en tu casa?",
+    "en": "What time is dinner at your house?",
+    "model": "La cena es a las siete y media.",
+    "modelEn": "Dinner is at half past seven."
+   },
+   {
+    "es": "¿A qué hora tienes sueño?",
+    "en": "What time do you get sleepy?",
+    "model": "Tengo sueño a las once de la noche.",
+    "modelEn": "I get sleepy at eleven at night."
+   }
+  ]
+ }
 }

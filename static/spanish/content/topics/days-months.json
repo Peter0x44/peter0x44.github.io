@@ -222,5 +222,67 @@
    "es": "¿Cuál es tu mes favorito?",
    "en": "What's your favourite month?"
   }
- ]
+ ],
+ "test": {
+  "passage": {
+   "es": "Trabajo de lunes a viernes. Los sábados descanso y los domingos estoy con mi familia. Mi mes favorito es diciembre porque hay muchas fiestas. Mi cumpleaños es el doce de marzo, en primavera. En el Valle el verano es muy largo: de mayo a septiembre hace mucho calor. El invierno es corto y no hace mucho frío.",
+   "en": "I work Monday to Friday. On Saturdays I rest and on Sundays I'm with my family. My favourite month is December because there are lots of parties. My birthday is the twelfth of March, in spring. In the Valley summer is very long: from May to September it's very hot. Winter is short and it isn't very cold."
+  },
+  "roleplay": {
+   "setting": "You are planning a carne asada with a friend. Your friend speaks first.",
+   "turns": [
+    {
+     "hear": "Oye, ¿qué día es la carne asada?",
+     "cue": "Say it's on Saturday.",
+     "model": "Es el sábado."
+    },
+    {
+     "hear": "¿Este sábado o el próximo?",
+     "cue": "Say this Saturday, the nineteenth of December.",
+     "model": "Este sábado, el diecinueve de diciembre."
+    },
+    {
+     "hear": "Ay, el sábado trabajo. ¿Y el domingo?",
+     "cue": "Say Sunday is fine, and that on Sundays you are free (*libre*).",
+     "model": "El domingo está bien. Los domingos estoy libre."
+    },
+    {
+     "hear": "Perfecto.",
+     "cue": "Ask when his birthday is.",
+     "model": "¿Cuándo es tu cumpleaños?"
+    },
+    {
+     "hear": "Es el cinco de enero.",
+     "cue": "Say “In January! Very good,” and “See you on Sunday.”",
+     "model": "¡En enero! Muy bien. Nos vemos el domingo."
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Qué día es hoy?",
+    "en": "What day is it today?",
+    "model": "Hoy es viernes.",
+    "modelEn": "Today is Friday."
+   },
+   {
+    "es": "¿Cuándo es tu cumpleaños?",
+    "en": "When is your birthday?",
+    "model": "Mi cumpleaños es el ocho de junio.",
+    "modelEn": "My birthday is the eighth of June."
+   },
+   {
+    "es": "¿Cuál es tu mes favorito y por qué?",
+    "en": "What's your favourite month, and why?",
+    "model": "Mi mes favorito es octubre porque no hace mucho calor.",
+    "modelEn": "My favourite month is October because it isn't very hot."
+   },
+   {
+    "es": "¿Qué días trabajas?",
+    "en": "Which days do you work?",
+    "model": "Trabajo de lunes a viernes. El fin de semana descanso.",
+    "modelEn": "I work Monday to Friday. At the weekend I rest."
+   }
+  ]
+ }
 }

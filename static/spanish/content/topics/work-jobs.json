@@ -1,0 +1,333 @@
+{
+ "id": "work-jobs",
+ "title": "Work and jobs",
+ "intro": "“What do you do?” is the second question anyone asks you. Here it is *¿A qué te dedicas?* This pack has the jobs you'll meet in the Valley and the words for talking about work.",
+ "explain": [
+  {
+   "title": "Saying your job",
+   "body": "Spanish leaves out “a” before a job: *Soy mecánico.* Not *soy un mecánico*.\n\nFor a woman, -o becomes -a and -or becomes -ora: *la abogada*, *la contadora*, *la programadora*. Jobs ending in -ista stay the same: *el dentista*, *la dentista*.\n\nSay where you work with *Trabajo en…*: *Trabajo en una clínica.*",
+   "examples": [
+    {
+     "es": "Soy programador.",
+     "en": "I'm a programmer."
+    },
+    {
+     "es": "Mi hermana es abogada.",
+     "en": "My sister is a lawyer."
+    },
+    {
+     "es": "Trabajo en una compañía grande.",
+     "en": "I work at a big company."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "id": "tp-work-01",
+   "es": "¿A qué te dedicas?",
+   "en": "What do you do for a living?",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-02",
+   "es": "Trabajo en…",
+   "en": "I work at…, I work in…",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-03",
+   "es": "el jefe / la jefa",
+   "en": "boss",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-04",
+   "es": "el empleado",
+   "en": "employee",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-05",
+   "es": "el cliente",
+   "en": "customer, client",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-06",
+   "es": "el policía",
+   "en": "police officer",
+   "note": "La policía is the police force, or a policewoman.",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-07",
+   "es": "el bombero",
+   "en": "firefighter",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-08",
+   "es": "el cocinero",
+   "en": "cook",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-09",
+   "es": "el chofer",
+   "en": "driver",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-10",
+   "es": "el troquero",
+   "en": "truck driver",
+   "note": "Border Spanish, from troca. In Mexico also el trailero.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-work-11",
+   "es": "el mecánico",
+   "en": "mechanic",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-12",
+   "es": "el albañil",
+   "en": "builder, bricklayer",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-13",
+   "es": "el electricista",
+   "en": "electrician",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-14",
+   "es": "el plomero",
+   "en": "plumber",
+   "note": "In Spain: el fontanero.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-work-15",
+   "es": "el abogado",
+   "en": "lawyer",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-16",
+   "es": "el contador",
+   "en": "accountant",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-17",
+   "es": "el dentista",
+   "en": "dentist",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-18",
+   "es": "el programador",
+   "en": "programmer",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-19",
+   "es": "el campo",
+   "en": "the fields, the countryside",
+   "note": "Trabaja en el campo: he works in the fields.",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-20",
+   "es": "la fábrica",
+   "en": "factory",
+   "note": "A foreign-owned factory on the border is una maquiladora.",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-21",
+   "es": "la compañía",
+   "en": "company",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-22",
+   "es": "el negocio",
+   "en": "business",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-23",
+   "es": "el sueldo",
+   "en": "salary, pay",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-24",
+   "es": "el horario",
+   "en": "schedule, working hours",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-25",
+   "es": "el turno",
+   "en": "shift",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-26",
+   "es": "la junta",
+   "en": "meeting",
+   "note": "In Spain: la reunión.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-work-27",
+   "es": "el descanso",
+   "en": "break, day off",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-28",
+   "es": "la chamba",
+   "en": "job, work (slang)",
+   "note": "Very common and friendly. Tengo mucha chamba: I've got a lot of work.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-work-29",
+   "es": "jubilado",
+   "en": "retired",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-30",
+   "es": "Busco trabajo.",
+   "en": "I'm looking for work.",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-31",
+   "es": "de tiempo completo",
+   "en": "full-time",
+   "note": "Part-time is de medio tiempo.",
+   "region": "general"
+  },
+  {
+   "id": "tp-work-32",
+   "es": "desde casa",
+   "en": "from home",
+   "region": "general"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Soy programador. Trabajo desde casa.",
+   "en": "I'm a programmer. I work from home."
+  },
+  {
+   "es": "Mi vecino es mecánico y tiene su negocio.",
+   "en": "My neighbour is a mechanic and has his own business."
+  },
+  {
+   "es": "Mi jefa es muy amable.",
+   "en": "My boss is very kind."
+  },
+  {
+   "es": "Tengo una junta a las diez.",
+   "en": "I have a meeting at ten."
+  },
+  {
+   "es": "El sueldo es bueno, pero el horario es difícil.",
+   "en": "The pay is good, but the hours are hard."
+  },
+  {
+   "es": "Mi papá está jubilado.",
+   "en": "My dad is retired."
+  },
+  {
+   "es": "Hoy es mi día de descanso.",
+   "en": "Today is my day off."
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿A qué te dedicas?",
+   "en": "What do you do for a living?"
+  },
+  {
+   "es": "¿Dónde trabajas?",
+   "en": "Where do you work?"
+  },
+  {
+   "es": "¿Te gusta tu trabajo?",
+   "en": "Do you like your job?"
+  }
+ ],
+ "test": {
+  "passage": {
+   "es": "Soy programador y trabajo desde casa para una compañía de Inglaterra. Mi horario es de ocho a cuatro, de lunes a viernes. Tengo muchas juntas, pero mi jefa es muy amable. Mi vecino es mecánico y tiene su negocio en la esquina. Su esposa es enfermera y trabaja el turno de la noche. Su papá ya está jubilado, pero todavía trabaja en el campo.",
+   "en": "I'm a programmer and I work from home for a company in England. My hours are eight to four, Monday to Friday. I have lots of meetings, but my boss is very kind. My neighbour is a mechanic and has his business on the corner. His wife is a nurse and works the night shift. His dad is retired now, but he still works in the fields."
+  },
+  "roleplay": {
+   "setting": "You are at a carne asada and meet a friend of a friend. He speaks first.",
+   "turns": [
+    {
+     "hear": "Mucho gusto. ¿A qué te dedicas?",
+     "cue": "Say you're a programmer (or your real job) and you work from home.",
+     "model": "Soy programador. Trabajo desde casa."
+    },
+    {
+     "hear": "¡Qué padre! ¿Te gusta tu trabajo?",
+     "cue": "Say yes, you like it a lot, but you have a lot of meetings.",
+     "model": "Sí, me gusta mucho, pero tengo muchas juntas."
+    },
+    {
+     "hear": "Ah, las juntas…",
+     "cue": "Ask him what he does.",
+     "model": "¿Y tú? ¿A qué te dedicas?"
+    },
+    {
+     "hear": "Soy electricista. Tengo mi negocio aquí en el Valle.",
+     "cue": "Ask if he has a lot of work.",
+     "model": "¿Tienes mucho trabajo?"
+    },
+    {
+     "hear": "Sí, mucho, sobre todo en verano. ¿Necesitas un electricista?",
+     "cue": "Say not today, thanks, but you need his phone number.",
+     "model": "Hoy no, gracias, pero necesito tu número de teléfono."
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿A qué te dedicas?",
+    "en": "What do you do for a living?",
+    "model": "Soy programador.",
+    "modelEn": "I'm a programmer."
+   },
+   {
+    "es": "¿Dónde trabajas?",
+    "en": "Where do you work?",
+    "model": "Trabajo desde casa, para una compañía de Inglaterra.",
+    "modelEn": "I work from home, for a company in England."
+   },
+   {
+    "es": "¿Cuál es tu horario?",
+    "en": "What are your hours?",
+    "model": "Trabajo de nueve a cinco, de lunes a viernes.",
+    "modelEn": "I work nine to five, Monday to Friday."
+   },
+   {
+    "es": "¿Te gusta tu trabajo? ¿Por qué?",
+    "en": "Do you like your job? Why?",
+    "model": "Sí, me gusta porque es interesante y el sueldo es bueno.",
+    "modelEn": "Yes, I like it because it's interesting and the pay is good."
+   }
+  ]
+ }
+}

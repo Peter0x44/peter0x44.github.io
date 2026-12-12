@@ -220,5 +220,66 @@
    "es": "¿Está lejos?",
    "en": "Is it far?"
   }
- ]
+ ],
+ "test": {
+  "passage": {
+   "es": "Vivo cerca del centro. En mi calle hay una panadería, una farmacia y un banco. El súper está a tres cuadras, al lado de la gasolinera. Enfrente de mi casa hay una iglesia pequeña. La biblioteca está un poco lejos, pero la playa está más lejos: a una hora y media. El puente a México está a veinte minutos de aquí.",
+   "en": "I live near downtown. On my street there's a bakery, a pharmacy and a bank. The supermarket is three blocks away, next to the gas station. Opposite my house there's a small church. The library is a bit far, but the beach is further: an hour and a half away. The bridge to Mexico is twenty minutes from here."
+  },
+  "roleplay": {
+   "setting": "You are downtown looking for a pharmacy, and you stop a woman in the street. You speak first.",
+   "turns": [
+    {
+     "cue": "Say “Excuse me” and ask where the pharmacy is.",
+     "model": "Disculpe, ¿dónde está la farmacia?"
+    },
+    {
+     "hear": "Está cerca. Derecho dos cuadras y luego a la derecha.",
+     "cue": "Check you understood: repeat “Straight on two blocks and then right?”",
+     "model": "¿Derecho dos cuadras y luego a la derecha?"
+    },
+    {
+     "hear": "Sí, exacto. Está al lado del banco.",
+     "cue": "Ask if there is a supermarket near here as well.",
+     "model": "¿Hay un súper cerca de aquí también?"
+    },
+    {
+     "hear": "Sí, enfrente de la farmacia, en la esquina.",
+     "cue": "Repeat it back: “Opposite the pharmacy, on the corner. Very good.”",
+     "model": "Enfrente de la farmacia, en la esquina. Muy bien."
+    },
+    {
+     "hear": "¿No es de aquí?",
+     "cue": "Say no, you're from England, and thank her very much.",
+     "model": "No, soy de Inglaterra. Muchas gracias."
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Dónde vives?",
+    "en": "Where do you live?",
+    "model": "Vivo en McAllen, cerca del centro.",
+    "modelEn": "I live in McAllen, near downtown."
+   },
+   {
+    "es": "¿Qué hay cerca de tu casa?",
+    "en": "What is there near your house?",
+    "model": "Cerca de mi casa hay un súper, una gasolinera y una iglesia.",
+    "modelEn": "Near my house there's a supermarket, a gas station and a church."
+   },
+   {
+    "es": "¿Dónde está el súper?",
+    "en": "Where is the supermarket?",
+    "model": "Está a cinco minutos de mi casa, al lado del banco.",
+    "modelEn": "It's five minutes from my house, next to the bank."
+   },
+   {
+    "es": "¿Está lejos la playa?",
+    "en": "Is the beach far?",
+    "model": "Sí, está lejos: a una hora y media.",
+    "modelEn": "Yes, it's far: an hour and a half away."
+   }
+  ]
+ }
 }

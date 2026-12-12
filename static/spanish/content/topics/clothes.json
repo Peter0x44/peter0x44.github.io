@@ -210,5 +210,67 @@
    "es": "¿Dónde hay una tienda de ropa?",
    "en": "Where is there a clothes shop?"
   }
- ]
+ ],
+ "test": {
+  "passage": {
+   "es": "En el Valle casi siempre hace calor, y mi ropa es sencilla: una playera, un short y unas chanclas. Para el trabajo necesito pantalones, camisa y zapatos negros. En invierno tengo una chamarra y un suéter, pero no son necesarios muchos días. Mi tío siempre usa botas, sombrero y un cinto grande. Los sábados hay ropa muy barata en la pulga.",
+   "en": "In the Valley it's nearly always hot, and my clothes are simple: a T-shirt, shorts and flip-flops. For work I need trousers, a shirt and black shoes. In winter I have a jacket and a sweater, but they aren't needed many days. My uncle always wears boots, a hat and a big belt. On Saturdays there are very cheap clothes at the pulga."
+  },
+  "roleplay": {
+   "setting": "You are in a clothes shop. The assistant speaks first.",
+   "turns": [
+    {
+     "hear": "Buenas tardes. ¿Qué busca?",
+     "cue": "Greet her and say you need a white shirt.",
+     "model": "Buenas tardes. Necesito una camisa blanca."
+    },
+    {
+     "hear": "¿Qué talla es usted?",
+     "cue": "Say size medium (*mediana*).",
+     "model": "Talla mediana."
+    },
+    {
+     "hear": "Aquí tiene. ¿Cómo le queda?",
+     "cue": "Say it's too big on you, and ask if she has another size.",
+     "model": "Me queda grande. ¿Tiene otra talla?"
+    },
+    {
+     "hear": "Sí, aquí hay una chica. ¿Mejor?",
+     "cue": "Say yes, it fits well, and ask how much it costs.",
+     "model": "Sí, me queda bien. ¿Cuánto cuesta?"
+    },
+    {
+     "hear": "Veinte dólares.",
+     "cue": "Say “Very good” and ask if they take cards.",
+     "model": "Muy bien. ¿Aceptan tarjeta?"
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Qué ropa te gusta?",
+    "en": "What clothes do you like?",
+    "model": "Me gusta la ropa cómoda: jeans, playera y tenis.",
+    "modelEn": "I like comfortable clothes: jeans, a T-shirt and sneakers."
+   },
+   {
+    "es": "¿Cuál es tu color favorito para la ropa?",
+    "en": "What's your favourite colour for clothes?",
+    "model": "Mi color favorito es el azul. Tengo muchas camisas azules.",
+    "modelEn": "My favourite colour is blue. I have lots of blue shirts."
+   },
+   {
+    "es": "¿Qué ropa necesitas para el trabajo?",
+    "en": "What clothes do you need for work?",
+    "model": "Para el trabajo necesito pantalones y una camisa.",
+    "modelEn": "For work I need trousers and a shirt."
+   },
+   {
+    "es": "¿Te gusta ir de compras?",
+    "en": "Do you like going shopping?",
+    "model": "No mucho, pero necesito unos zapatos nuevos.",
+    "modelEn": "Not much, but I need some new shoes."
+   }
+  ]
+ }
 }

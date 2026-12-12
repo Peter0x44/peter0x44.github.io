@@ -1,0 +1,309 @@
+{
+ "id": "technology",
+ "title": "Phones and technology",
+ "intro": "Swapping numbers is how a chat becomes a friendship, and here that means WhatsApp. This pack covers phones, messages and what to say when something doesn't work.",
+ "words": [
+  {
+   "id": "tp-tech-01",
+   "es": "la computadora",
+   "en": "computer",
+   "note": "In Spain: el ordenador.",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-02",
+   "es": "la laptop",
+   "en": "laptop",
+   "note": "Often just la lap.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-tech-03",
+   "es": "la pantalla",
+   "en": "screen",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-04",
+   "es": "el teclado",
+   "en": "keyboard",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-05",
+   "es": "el cargador",
+   "en": "charger",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-06",
+   "es": "la pila",
+   "en": "battery",
+   "note": "No tengo pila: my battery is dead. Also la batería.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-tech-07",
+   "es": "el internet",
+   "en": "internet",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-08",
+   "es": "la contraseña",
+   "en": "password",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-09",
+   "es": "la señal",
+   "en": "signal",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-10",
+   "es": "el mensaje",
+   "en": "message, text",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-11",
+   "es": "el correo electrónico",
+   "en": "email",
+   "note": "People also say el correo or el mail.",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-12",
+   "es": "la llamada",
+   "en": "call",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-13",
+   "es": "la videollamada",
+   "en": "video call",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-14",
+   "es": "llamar",
+   "en": "to call",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-15",
+   "es": "marcar",
+   "en": "to dial, to ring someone",
+   "note": "Te marco al rato: I'll call you in a bit.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-tech-16",
+   "es": "mandar",
+   "en": "to send",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-17",
+   "es": "la foto",
+   "en": "photo",
+   "note": "La foto, even though it ends in -o. It is short for la fotografía.",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-18",
+   "es": "la aplicación",
+   "en": "app",
+   "note": "People also say la app.",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-19",
+   "es": "las redes sociales",
+   "en": "social media",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-20",
+   "es": "descargar",
+   "en": "to download",
+   "note": "Informally: bajar.",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-21",
+   "es": "buscar",
+   "en": "to search, to look for",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-22",
+   "es": "prender",
+   "en": "to turn on",
+   "note": "In Spain: encender.",
+   "region": "mexico"
+  },
+  {
+   "id": "tp-tech-23",
+   "es": "apagar",
+   "en": "to turn off",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-24",
+   "es": "No funciona.",
+   "en": "It doesn't work.",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-25",
+   "es": "cargar",
+   "en": "to charge",
+   "note": "Also: to carry.",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-26",
+   "es": "los audífonos",
+   "en": "headphones",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-27",
+   "es": "en línea",
+   "en": "online",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-28",
+   "es": "gratis",
+   "en": "free (no cost)",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-29",
+   "es": "¿Me pasas tu número?",
+   "en": "Can you give me your number?",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-30",
+   "es": "Te mando un mensaje.",
+   "en": "I'll send you a message.",
+   "region": "general"
+  },
+  {
+   "id": "tp-tech-31",
+   "es": "No tengo señal.",
+   "en": "I have no signal.",
+   "region": "general"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "¿Me pasas tu número?",
+   "en": "Can you give me your number?"
+  },
+  {
+   "es": "Te mando un mensaje más tarde.",
+   "en": "I'll send you a message later."
+  },
+  {
+   "es": "No tengo señal aquí.",
+   "en": "I have no signal here."
+  },
+  {
+   "es": "¿Cuál es la contraseña del wifi?",
+   "en": "What's the wifi password?"
+  },
+  {
+   "es": "Mi celular no funciona.",
+   "en": "My phone doesn't work."
+  },
+  {
+   "es": "Necesito un cargador. No tengo pila.",
+   "en": "I need a charger. My battery is dead."
+  },
+  {
+   "es": "Me gusta ver videos en mi laptop.",
+   "en": "I like watching videos on my laptop."
+  }
+ ],
+ "ask": [
+  {
+   "es": "¿Me pasas tu número?",
+   "en": "Can you give me your number?"
+  },
+  {
+   "es": "¿Tienes WhatsApp?",
+   "en": "Do you have WhatsApp?"
+  },
+  {
+   "es": "¿Cuál es la contraseña del wifi?",
+   "en": "What's the wifi password?"
+  }
+ ],
+ "test": {
+  "passage": {
+   "es": "Mi celular es muy importante para mí. En la mañana veo mis mensajes y mi correo electrónico. Trabajo todo el día con la computadora y tengo muchas llamadas. Con mi familia de Inglaterra hablo por videollamada los domingos. No me gustan mucho las redes sociales, pero mando muchas fotos a mis papás. En la noche apago la pantalla temprano. Bueno, casi siempre.",
+   "en": "My phone is very important to me. In the morning I look at my messages and my email. I work all day on the computer and I have lots of calls. I talk to my family in England by video call on Sundays. I don't like social media much, but I send lots of photos to my parents. At night I turn the screen off early. Well, nearly always."
+  },
+  "roleplay": {
+   "setting": "You are in a café with your laptop, and you go up to the counter. The barista speaks first.",
+   "turns": [
+    {
+     "hear": "Hola. ¿Qué le doy?",
+     "cue": "Order a coffee, and ask if there is wifi.",
+     "model": "¿Me da un café, por favor? ¿Hay wifi?"
+    },
+    {
+     "hear": "Sí, claro. Es gratis.",
+     "cue": "Ask what the password is.",
+     "model": "¿Cuál es la contraseña?"
+    },
+    {
+     "hear": "Es «cafecito veinte».",
+     "cue": "Thank her. Say your battery is dead, and ask if she has a charger.",
+     "model": "Gracias. No tengo pila. ¿Tiene un cargador?"
+    },
+    {
+     "hear": "Sí, aquí tiene. ¿Funciona el internet?",
+     "cue": "Say no, it doesn't work: you have no signal.",
+     "model": "No, no funciona. No tengo señal."
+    },
+    {
+     "hear": "Un momento… Listo. ¿Ahora sí?",
+     "cue": "Say yes, now it works, and thank her very much.",
+     "model": "Sí, ahora sí funciona. Muchas gracias."
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Usas mucho tu celular?",
+    "en": "Do you use your phone a lot?",
+    "model": "Sí, mucho. Uso mi celular todo el día.",
+    "modelEn": "Yes, a lot. I use my phone all day."
+   },
+   {
+    "es": "¿Qué aplicaciones te gustan?",
+    "en": "Which apps do you like?",
+    "model": "Me gustan WhatsApp y las aplicaciones de música.",
+    "modelEn": "I like WhatsApp and music apps."
+   },
+   {
+    "es": "¿Te gustan las redes sociales?",
+    "en": "Do you like social media?",
+    "model": "No mucho. Prefiero hablar con la gente.",
+    "modelEn": "Not much. I prefer talking to people."
+   },
+   {
+    "es": "¿Cómo hablas con tu familia?",
+    "en": "How do you talk to your family?",
+    "model": "Hablo con mi familia por videollamada los domingos.",
+    "modelEn": "I talk to my family by video call on Sundays."
+   }
+  ]
+ }
+}

@@ -240,5 +240,67 @@
    "es": "¿Tienes gripa?",
    "en": "Do you have the flu?"
   }
- ]
+ ],
+ "test": {
+  "passage": {
+   "es": "Hoy no estoy bien. Me duele la cabeza, me duele la garganta y tengo mucha tos. Creo que tengo gripa. También tengo un poco de fiebre y me duelen los brazos y las piernas. Tengo una cita con la doctora a las cuatro de la tarde. Necesito una receta, medicina y dos días en casa para descansar.",
+   "en": "I'm not well today. My head hurts, my throat hurts and I have a bad cough. I think I have the flu. I also have a slight fever and my arms and legs ache. I have an appointment with the doctor at four in the afternoon. I need a prescription, medicine and two days at home to rest."
+  },
+  "roleplay": {
+   "setting": "You are at the clinic. The doctor speaks first.",
+   "turns": [
+    {
+     "hear": "Buenos días. ¿Cómo está?",
+     "cue": "Say you're not well: your head hurts.",
+     "model": "No estoy bien. Me duele la cabeza."
+    },
+    {
+     "hear": "¿Le duele algo más?",
+     "cue": "Say yes, your back hurts a lot too.",
+     "model": "Sí, también me duele mucho la espalda."
+    },
+    {
+     "hear": "¿Tiene fiebre o tos?",
+     "cue": "Say you have a cough but you don't have a fever.",
+     "model": "Tengo tos, pero no tengo fiebre."
+    },
+    {
+     "hear": "Bueno. Es gripa. Necesita descansar.",
+     "cue": "Ask if you need medicine.",
+     "model": "¿Necesito medicina?"
+    },
+    {
+     "hear": "Sí. Aquí tiene la receta.",
+     "cue": "Thank her and ask where the pharmacy is.",
+     "model": "Gracias, doctora. ¿Dónde está la farmacia?"
+    }
+   ]
+  },
+  "conversation": [
+   {
+    "es": "¿Cómo estás hoy?",
+    "en": "How are you today?",
+    "model": "Estoy bien, gracias, pero tengo un poco de sueño.",
+    "modelEn": "I'm fine, thanks, but I'm a bit sleepy."
+   },
+   {
+    "es": "¿Te duele algo?",
+    "en": "Does anything hurt?",
+    "model": "Sí, me duele un poco la espalda.",
+    "modelEn": "Yes, my back hurts a little."
+   },
+   {
+    "es": "¿Qué necesitas cuando tienes gripa?",
+    "en": "What do you need when you have the flu?",
+    "model": "Cuando tengo gripa necesito medicina, mucha agua y descansar.",
+    "modelEn": "When I have the flu I need medicine, lots of water and rest."
+   },
+   {
+    "es": "¿Tienes doctor o doctora aquí?",
+    "en": "Do you have a doctor here?",
+    "model": "Sí, tengo una doctora en la clínica del centro.",
+    "modelEn": "Yes, I have a doctor at the clinic downtown."
+   }
+  ]
+ }
 }
